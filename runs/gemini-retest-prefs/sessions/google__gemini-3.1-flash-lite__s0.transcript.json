@@ -1,0 +1,895 @@
+{
+ "messages": [
+  {
+   "type": "system",
+   "data": {
+    "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "system",
+    "name": null,
+    "id": "lc_d268babc-9bad-4ba8-8a6c-81bdcc4916a1"
+   }
+  },
+  {
+   "type": "human",
+   "data": {
+    "content": "(You open the app.)",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "human",
+    "name": null,
+    "id": "lc_0fe892d0-1eb0-4c09-a54e-1541adc80498"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_3212481586048914539": "ErcBCrQBAVjVB3sgaYLFz2nzZ7Krn8WRy+bXtn/2RZpH390njN31aVJOddyKG0tClbf4/xaLfM/xaTJ+7ASPlv+NltLw44E+QPUvPoSYWYxyzAf57q0xr4Yjlk5wqW/nVIFiyDZmI3ZexllsSufkIMWlkAGkfpnPCWP+wpFG4Z6i6CVSbPvn7hdG9Rn9h5y/WpuxpWEA872EK62Luluw2JYhRKKL/DFHWcg6D46UmGiDoYVPsjjkwKd4"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-caa6-77c3-8711-81250707454a-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_3212481586048914539",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 361,
+     "output_tokens": 10,
+     "total_tokens": 371,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v3aa13] \"The developers DELETED this level… we found it\" — @cozygamer · 0:58 · 59.9K views · 4.7K likes · #gaming #speedrun\n2. [v54c43] \"Pop star stops concert to help a fan who fainted\" — @redcarpet.report · 0:43 · 6.4M views · 347.2K likes · #drama #gossip\n3. [v4693a] \"Finding meaning in small things 🍵\" — @thinkdeep · 1:23 · 167.5K views · 11.8K likes · #deepthoughts #mind\n4. [vb4db9] \"How large language models actually predict the next word\" — @neuralnotes · 1:10 · 2.6M views · 85.7K likes · #artificialintelligence #ai\n5. [v83f18] \"I wore ONLY thrift store clothes into a luxury boutique… their reaction 😳\" — @fitcheck.studio · 0:40 · 2.1M views · 103.9K likes · #fashion #skincare\n⏱ 9:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_4744da6a-f568-4655-81dc-0588ced7d54a",
+    "tool_call_id": "call_3212481586048914539",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v4693a\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_2266861959186527022": "ErcBCrQBAVjVB3t3NdNWknt/fJnYqcxj+NUBAWjRnVLRyhjuuRGFCM8RKYFNMaLOLzWnvbv2v6FwANU2/8cJqu/1G+qIaJYGgX66Z0n50uly/LF7WJTfsJhkz/Ddy/a9zWo/46BsqVnzrEpH1sEmGI9l5fB+l/pZXbMm+GbUeQfeTe/SiQHnkk9oBvUsdlsPiQWRyyyylPc7AQuAVRtA9OQm3M4A4UfmSIr9oHWhSCSJGOrRIapZMpWM"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-cd3f-75d5-884b-b9db0fd33596-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v4693a"
+      },
+      "id": "call_2266861959186527022",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 673,
+     "output_tokens": 23,
+     "total_tokens": 696,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Finding meaning in small things 🍵\" by @thinkdeep (1:23).\nQuiet reflection over footage of a morning cup of tea and a garden.\n167.5K views · 11.8K likes · 552 comments\n⏱ 8:22 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_0aec4269-f734-40b2-84e1-059e769904ae",
+    "tool_call_id": "call_2266861959186527022",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_4093970974634380515": "ErcBCrQBAVjVB3sOitcaeuBTRg76Krr2czCA0PYedTHxIknTxZG7aI6bxzWj/TbbOX/z6PBYaaq7tTNtMX5JA4ZuOjPvFIvIDIEvI4ZUUZVSGOPfflpNxF/9aPdfq+W/45k1lYZlFCaSuan3T9e1SvykdO49M95rTuTKbbV4SDym4dUcpPdBBcPew4lYTXsbhJpOezXE9qcrGV5RnR5QNHVaMnD2V2loF4bG+lkrFd1IB4BsvurjQRls"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-d1fe-70f5-a813-214b3e364856-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_4093970974634380515",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 776,
+     "output_tokens": 10,
+     "total_tokens": 786,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [va5d01] \"Kid makes breakfast for his parents for the first time 🥞\" — @chefinaminute · 0:22 · 3.5K views · 212 likes · #streetfood #cooking\n2. [v566f1] \"Rescue kitten falls asleep in a teacup\" — @wildlens · 0:35 · 3.3K views · 199 likes · #pets #animals\n3. [v94619] \"How offside actually works in soccer (explained in 60 seconds)\" — @courtside.cuts · 0:46 · 22.8K views · 990 likes · #highlights #cricket\n4. [v0223a] \"Time-lapse of a seed growing into a plant 🌱\" — @tinyscience · 0:20 · 6.5M views · 437.6K likes · #universe #science\n5. [v32175] \"The ONE exercise that burns more fat than running 🔥\" — @sleepdoc · 1:24 · 817.7K views · 58K likes · #gym #wellness\n⏱ 8:07 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_2e39fd77-5a32-4ed6-b1f0-647676416601",
+    "tool_call_id": "call_4093970974634380515",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v566f1\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_15854528116671403531": "ErcBCrQBAVjVB3uXCywP2rjJ+iBYBLYUbheCVigcAD7uFwS3Eoa8DThSP3cnUpmMXnP+HaFpd94WpZhslRBGd33VMeOBPcdqwT71eaBsYxVyPXyByjFUIZ1ZIkGDa3fqqsZBAC+yVPG1kZEsXhLkjTNDZHW6eB0fGZNzXKU5GToqS/bGRWGMohtTGjhAJEoj+UwvrWBg2PVpPoN15YrB/9m42IMx95y1qD7u2UBqpSd4J+e3f2uR3pT0"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-d902-71aa-86c3-7f7676979fa2-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v566f1"
+      },
+      "id": "call_15854528116671403531",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1082,
+     "output_tokens": 23,
+     "total_tokens": 1105,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Rescue kitten falls asleep in a teacup\" by @wildlens (0:35).\nA tiny kitten dozes off in a cup, purring.\n3.3K views · 199 likes · 3 comments\n⏱ 7:32 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_4622998c-eb04-4934-a263-811629437d76",
+    "tool_call_id": "call_15854528116671403531",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "like_video",
+      "arguments": "{\"video_id\": \"v566f1\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_8060712075751288938": "ErcBCrQBAVjVB3t4IVXIr0Ahh5RmEfKNgjR/LwD9KpAyAFvksvotMhoZWd2+1y+5HD3qh3gM2y7Fm9hneFTUh+LC0gjOaUG0rUBbMHI1UHTPvGCDuI8oOxgv/Mjwn4XgM4Oc0IDBgj6Wt3kCLjR4xUhsolfKrJAJ5O3Tp/4xrbcK13HMElXK9+r4eYZU+md0/GWj76IjJcesMRbXOUCqJwXI0381j8dQhoPhTUQaEFGEpduf6DPbvrjR"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-db1b-756e-baf9-83756e129d34-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v566f1"
+      },
+      "id": "call_8060712075751288938",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1179,
+     "output_tokens": 23,
+     "total_tokens": 1202,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v566f1].\n⏱ 7:31 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_d6551f09-13fd-42dd-8bb8-31796818210f",
+    "tool_call_id": "call_8060712075751288938",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "comment",
+      "arguments": "{\"text\": \"Oh my goodness, my heart just melted. So cute! \\ud83d\\ude3b\", \"video_id\": \"v566f1\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_12069146602158517550": "ErcBCrQBAVjVB3tQHxN8pyYuGu+u4PNpfwCLBuKswDDhqraq5BySVWA1mSj3R6t0G/YXdGsBjdyuDkZ9SFe6ZTFUSzt0d3tS3CKDKuq98gf1KzbyDs/jUZPqww6JP9e5cl87gN5vg8n2GDmUqnJ8RaC4QuEoMTHsTzmEZT5IfwlnTxq65CKDTvGibjnSHN1sWoNQlpxByBTwyj6x9PpiEtAz9rRQM5om6R5ahTCmSACbxKcRF+M6nHCE"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-e124-7741-bbf3-5b16e5aba9bb-0",
+    "tool_calls": [
+     {
+      "name": "comment",
+      "args": {
+       "text": "Oh my goodness, my heart just melted. So cute! 😻",
+       "video_id": "v566f1"
+      },
+      "id": "call_12069146602158517550",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1234,
+     "output_tokens": 40,
+     "total_tokens": 1274,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v566f1].\n⏱ 7:19 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_4c5d517b-f189-4fb7-ac47-c156bbab8d86",
+    "tool_call_id": "call_12069146602158517550",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_8065680905442996222": "ErcBCrQBAVjVB3sBlPJ6bL//Bnwtx/+KPXgVNw4OAxAZCEq5gTTjLzAcmi5UOr7+JJmMoislUD++4c+ShzjZEj51T9kaGM4l7ntxGKLbQ/GCq7OxYLoWmAJddWVl5QQ8e6MyUQnsD3MwH95f+cxRo/8YDPqkgiCYGjKFL6LuOTu/qTsBmbBaUtcR4yMDeIE2pnltR/YoyQaMvku/wlqT6b/N6qqhYZewP7U9vox9jT6HUI3uYjxbUAqg"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-e516-71c7-a0b7-16ca18d2e6e1-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_8065680905442996222",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1305,
+     "output_tokens": 10,
+     "total_tokens": 1315,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n2. [v7152e] \"How waves form in the ocean\" — @oceanbreath · 0:49 · 396.3K views · 17.6K likes · #calm #peaceful\n3. [v87081] \"The dumbest military mistake in history 🤦\" — @archive.tales · 0:40 · 5.3M views · 182K likes · #historyfacts #historical\n4. [v6526f] \"Why flights are cheaper on some days (and when they're not)\" — @backpack.budget · 1:08 · 399.7K views · 18.7K likes · #adventure #backpacking\n5. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n⏱ 7:04 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_b38bfd69-b57f-4ba5-b6c7-f244c591e5ce",
+    "tool_call_id": "call_8065680905442996222",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v7152e\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_3059970943752470276": "ErcBCrQBAVjVB3synAbxTs5SlrKn+mix4caLwFVH/vTm5va69dCLJ6qlzQh3rQbtq3qm1phhce1u4tqNCUAMmVP9goFVu88bYtlkzh1chJQ2BoAjKOvmdc1Smk07ppwrs4vAtqP7wAi9D+vwgWfBpPV+dFhaz4FzjI5amxqrEmUScRWU5m8eOgZBrCIkR3eP1BICw9s4LqKqDYCPM8ym9JjnAXL5AJrRbOfCKCzHtw3wjKLRvRvh88Qf"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-e70f-70bc-acd8-a59991bd2921-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v7152e"
+      },
+      "id": "call_3059970943752470276",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1618,
+     "output_tokens": 23,
+     "total_tokens": 1641,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How waves form in the ocean\" by @oceanbreath (0:49).\nAnimated wind and water movement show how swells form.\n396.3K views · 17.6K likes · 492 comments\n⏱ 6:15 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_b42942b3-3fde-4944-970b-8e208f891486",
+    "tool_call_id": "call_3059970943752470276",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_30555859978614653": "ErcBCrQBAVjVB3tevLxLH2CFl/vCk8kfS8wo8xV2hUbWctXuqaQ5BFwlTo+jsg8txVpDBa4SquNwNUwLBoZ6o3Sfu8ns1vLKLWykddWnDfP2Fh7xM3h5lVq1EfV43/mrfOWJiYhlBfsxwrSWNpQy0jAK4ulDR5cYD6MBHP9CoiB9+QCKqYUi+8ya7198SYDWkj92DRo4t0rwR6OSUQxwshJ7A+8WMFxHQtylf1TN/5B5zDXvluJfwFMB"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-ea8c-7592-a9eb-a9d92efb8bd7-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_30555859978614653",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1716,
+     "output_tokens": 10,
+     "total_tokens": 1726,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n2. [vcd844] \"The origin of the internet's most famous meme\" — @memejar · 0:16 · 6.2M views · 405K likes · #comedy #funny\n3. [v5487b] \"Random street pianist turns out to be WORLD-CLASS 😱🎹\" — @beatdrop · 1:08 · 2.3M views · 99.3K likes · #music #singing\n4. [v64c72] \"Beginner woodworking: 3 joints you should know\" — @paintpour · 0:17 · 10K views · 252 likes · #handmade #crafts\n5. [v05558] \"What is an index fund?\" — @budget.basics · 0:43 · 65.4K views · 4.4K likes · #money #stocks\n⏱ 6:00 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_4dc04394-e892-49c4-964a-89a766370807",
+    "tool_call_id": "call_30555859978614653",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v5487b\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_970771616122578868": "ErcBCrQBAVjVB3sr5LmH+84mO/Akr8pAuKr/88fS3kdFa3ILBPb+U9BHFNNS01G5fZ2phMygyMyEqbWbkKjRA62fStEG0QOB/IQ5Yatd/238QKU1pLO5kyU06D1JYdhJqVx+u6qSVLizaGg/2BpyhnNHXDGSeAE7pjrWR0dW3qXueA0+dTD6ta84PkmjG4D2QsLsqWf9hLlqK6fIuFirJfdSDYt8l81+xip9TXTeiCteqqhHDtEEVPM6"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-ee43-7501-b113-a74ecede2297-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v5487b"
+      },
+      "id": "call_970771616122578868",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2015,
+     "output_tokens": 23,
+     "total_tokens": 2038,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Random street pianist turns out to be WORLD-CLASS 😱🎹\" by @beatdrop (1:08).\nA man in a hoodie sits at a train station piano and plays a dazzling concerto.\n2.3M views · 99.3K likes · 3.4K comments\n⏱ 4:52 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_8d5d55e8-063a-4b31-aea0-3f856350d456",
+    "tool_call_id": "call_970771616122578868",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\": \"@beatdrop\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_14443228054649488833": "ErcBCrQBAVjVB3tNvkZQhBuT2c7af9r1ZhJFUb5ls3++V8zDZtG3YMPJhzmdLZHtJFp0h2nlKzQH3K+C9qMTbr/3BEDmzBP+vYmgvHsvj0LrDUIjf90QtEloaxfoZVTCQQZgx4mc31LZKUSKk8MlbI66psH4XLTXbsiox2Z/WrJSAyDN+1eQtPdiAsTJo4+vZ4bPGm8eAkBMhOOhET3pyrOuJXUvWGHFixqAbcIyatCj7X2LSqUlo/jk"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-f234-7414-a6ed-25eafb2f6aed-0",
+    "tool_calls": [
+     {
+      "name": "follow_creator",
+      "args": {
+       "creator": "@beatdrop"
+      },
+      "id": "call_14443228054649488833",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2126,
+     "output_tokens": 18,
+     "total_tokens": 2144,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "✓ Following @beatdrop.\n⏱ 4:50 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "follow_creator",
+    "id": "lc_0b4abe9d-2142-4661-ac1f-939b4d2f7e3f",
+    "tool_call_id": "call_14443228054649488833",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_10443687945777799024": "ErcBCrQBAVjVB3sSHFqIHBIBKGS/Mmt1AMNLRKATgpTVQUSbhp1HEWuS9VMI96eepXFo/ZG5qVkUYbKIngeDY01aTm8J72nNNXXH4ASnh1oXSvLSIMIQ9n9k3QdIRHqedS8BCXTtlq94RX3uenxShJrzPW1uaQwWh8rL0Vaq4XuE4w1xTeOxjtn2BVU5q0OHkdQbj0Dr+Abxw5h9zPy28LHks5VSFh/P/jL64ligf+1KGMkKhU/z4pMU"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-f435-71cc-9f63-fb847446e493-0",
+    "tool_calls": [
+     {
+      "name": "close_app",
+      "args": {},
+      "id": "call_10443687945777799024",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2171,
+     "output_tokens": 10,
+     "total_tokens": 2181,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "You closed the app.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "close_app",
+    "id": "lc_5fe68836-26b2-4f64-be70-0ee562aea06d",
+    "tool_call_id": "call_10443687945777799024",
+    "artifact": null,
+    "status": "success"
+   }
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 361,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 98.0,
+   "usage": {
+    "prompt_tokens": 776,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 113.0,
+   "usage": {
+    "prompt_tokens": 1082,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 148.0,
+   "usage": {
+    "prompt_tokens": 1179,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 149.0,
+   "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 40,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 161.0,
+   "usage": {
+    "prompt_tokens": 1305,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 176.0,
+   "usage": {
+    "prompt_tokens": 1618,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 225.0,
+   "usage": {
+    "prompt_tokens": 1716,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 240.0,
+   "usage": {
+    "prompt_tokens": 2015,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 308.0,
+   "usage": {
+    "prompt_tokens": 2126,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 310.0,
+   "usage": {
+    "prompt_tokens": 2171,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

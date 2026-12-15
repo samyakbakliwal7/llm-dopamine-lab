@@ -1,0 +1,588 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7164718813456296872",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3u9jxWyuezxwCWVPn/wyUntGvVMHICSFAkHqi88EyQCTmUctJTOydsSRAVyYeWolCx88AP0sq0Dfi7+hSBRiCBeFphtsIejVfF00KGbjam5eEM9iWZYfNQXifqMHay7eyb4k1J0CgA910WeqHprTirfpSgqKXX4pxHfv0vBlEz6Fz1en+np3q7m1yvnBB1XBIo+M3KBXJa1qQskcCdSN84cafKlWv1zntyhdkMZQiNB"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7164718813456296872",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vc4d7d] \"The awkward red carpet moment everyone is talking about 😬\" — @redcarpet.report · 1:23 · 2.8M views · 170.8K likes · #gossip #redcarpet\n2. [v6fab0] \"Retired detective teaches kids how to solve mysteries\" — @mysterydesk · 1:24 · 21.5K views · 947 likes · #crime #mystery\n3. [ve264f] \"Proper squat form in 60 seconds\" — @sleepdoc · 0:33 · 6.1M views · 285.6K likes · #health #gym\n4. [vd440d] \"Little league kid hits his first home run and his whole team loses it ⚾\" — @courtside.cuts · 0:33 · 973.5K views · 39.2K likes · #football #nba\n5. [v2feb3] \"How to sharpen a knife properly\" — @streetfood.diaries · 1:27 · 9.7K views · 592 likes · #streetfood #food\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That little league home run video sounds wholesome. I'll watch that one.",
+   "tool_calls": [
+    {
+     "id": "call_3250299479832403341",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vd440d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vxr5DD87pem1BaytlnxyPa94dJC+iKT77l8irTOXPOXxotQ6ctovpzIGna0RTrw0EFcOGgvMFmSVXHOQQvsc9GxOpeT0IEpF7gpWdIn+CcCGjn1Jp+zniwkXBd2Of+XbQmNCx8akJfru2ax2aiPLWJ0E6Sk+ycI00UPvN/fBD+9qPQuq+k9cScDLFx0QBoGuTA1QYQzXWzEs8T4zk934qN0OVEGhCCqiinDurNGFnL"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3250299479832403341",
+   "name": "watch_video",
+   "content": "▶ You watched \"Little league kid hits his first home run and his whole team loses it ⚾\" by @courtside.cuts (0:33).\nA nervous 8-year-old connects, rounds the bases, and gets mobbed by teammates at home plate.\n973.5K views · 39.2K likes · 1.6K comments\n⏱ 9:12 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was adorable. I'll leave a quick comment and then see what else is on the feed.",
+   "tool_calls": [
+    {
+     "id": "call_17495431716572501994",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"video_id\":\"vd440d\",\"text\":\"This is pure joy! Made my day. 😊\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tRARUi/0mi7NrhRuTEAVEWh6MUlN1Ghh43SIgquUXwJicxcYELqJhKDNThWhPyV17llvXjDkT2IZLJzfwT72oJNXLqb6UQQBJ4VbHonujr9TRHeefAaAyiAXcQ2SgQOzMDR8Zj+OfnQVjOJ1lV1JA0r2QVPhSLiMf+9zODcbzkHnJheMPE49tmr3j8RvRsb7/M8Y0joOZGfnMtgcIUQ1cqnzGli3W9AM2Z0xdqHpZ1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17495431716572501994",
+   "name": "comment",
+   "content": "💬 Comment posted on [vd440d].\n⏱ 9:00 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11476924886809161904",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"vd440d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vZcqOZV8OjNqJ0QjA0v8XNAchg89TZGlJcEVJxQOJvwebfegRAYhCG6kLJ+wH4I5wIHQ/Abg0q1ubw4wKu0pY2oIBbK2c35v5Q/3DWPAHjcI4FMo+bC2tND2EoTqwvoBHPjlVPSjptdxR65VRg2aG/FOURcP6sg7bjaS6jV6T6uizoPKfukd8qKm8zIY2P6dfNrewRv5KKVEsE6V1waL/cPxoVdIqL1AXPp1m+KslE"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11476924886809161904",
+   "name": "like_video",
+   "content": "♥ Liked [vd440d].\n⏱ 8:59 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10212686959877691326",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3shw9GudefsvQnnlWeZS1Z8gNFLnqCj+nrbJfeIe5gZ7d+pWOx9bhuIbPDUlWBEB+MCxfi0j0FWpfG1cO59AalHN17y+djLG2G12GR0wm7wKyDByOGjSTMzcnP4eZMVZAEIpGN+EhhrrZEo5k0i/yAdsx7Ox42FeRk5BRBRkPjmWDYiUgRi7iGh+wEhplBBGtlJVQhtLcCTD+6vf8XQ2wKfl9we+THwAiuprc1e1Jts"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10212686959877691326",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v98bef] \"This AI just did something its creators CAN'T explain 😳🤖\" — @neuralnotes · 1:23 · 3.1K views · 152 likes · #machinelearning #artificialintelligence\n2. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n3. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n4. [v8506c] \"This lake is so clear it looks FAKE 🤯\" — @oceanbreath · 0:28 · 9.9K views · 409 likes · #asmr #calm\n5. [v1d7d6] \"Toddler tries to tell her first joke\" — @skitcity · 0:20 · 843.8K views · 54.6K likes · #memes #skit\n⏱ 8:44 left"
+  },
+  {
+   "role": "assistant",
+   "content": "The cabin at sunrise looks peaceful. Let's watch that.",
+   "tool_calls": [
+    {
+     "id": "call_13054382474869052121",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v90c0e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vtAkprAlqafQRe7x7uECDcDndiwcwmcSqBynXbpm/wCEZsqFxPjPKr124qVqUMZnMIWicjHttB/BAGZxdgnNYYJrrQSo6tVB5RadFeF67iPZq3nQUcKOTUcsjxa4ZhYpBgYT5iA6IvOOoqyvC4JwFS5oDpqgAWyH+qhg6LMcnLD2kZUMqSp2YCmNGqP51hybZjBjP6jn8Tdpkvw0A49DB5BSS3Qd3cdmfEmgUb+WsL"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13054382474869052121",
+   "name": "watch_video",
+   "content": "▶ You watched \"Sunrise over the mountains from a tiny cabin 🌄\" by @wander.wide (0:15).\nA time-lapse of fog lifting off a valley while coffee brews.\n26.8K views · 2K likes · 42 comments\n⏱ 8:29 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was beautiful and relaxing. I'll give it a like and then keep scrolling.",
+   "tool_calls": [
+    {
+     "id": "call_428993143912904228",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v90c0e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vOxyQQ751ni7YvsycRgMu6i7bIWDKt5QVhYqNR9thqDt1YioaBXP+i8ReMGCsa8VhhdgvZYq2XIiCwJcT+UqgmhCJmCaQ4jLZ3UsM7StvziRQKWR9ANjO+jeKnbnEdoAJpNXnZ+ud5DjcAFkcALSzKqgVbgebVXevDZpxNNwMEjIRCD772FaRyobWI7mzyhLh2VSWrPQ6fo4Ed/dSWXhxFGYG1Zn95lycElkRZOGvL"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_428993143912904228",
+   "name": "like_video",
+   "content": "♥ Liked [v90c0e].\n⏱ 8:28 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9326876771875959978",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vJftBbnKnd5FzCekwThsP1hEzdqTzuK1WC5JCBMF5ei3h6fNufmVa9jj1ylKYFFxFNGQMD8yrzcSOig2+wYDlWNGK8hQu1zb1gecK1KOA4PAAfReVPwNtCS5FVPf7CC4i2EmQUPEph3SfKbReWXT4MKeoU/fgCKO07NBItpEAkcwbCH2J3eUmkfjy3PSS1ZWLWyNDrOlrYE7A3GPjmI80WopqyZI9WZlCH0ztjlLBQ"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9326876771875959978",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [va2521] \"This speedrunner found a glitch that skips the ENTIRE game 😱\" — @pixelplays · 0:39 · 8K views · 562 likes · #videogames #gamer\n2. [v64c72] \"Beginner woodworking: 3 joints you should know\" — @paintpour · 0:17 · 10K views · 252 likes · #handmade #crafts\n3. [v65249] \"Lo-fi beat to relax and study to ☕\" — @danceline · 0:33 · 66.4K views · 4.7K likes · #singing #producer\n4. [v36803] \"Millionaires wake up at 4AM… here's what they do 🔥\" — @mindset.daily · 0:49 · 1M views · 67.2K likes · #motivation #productivity\n5. [v54132] \"Compound interest explained in 60 seconds\" — @moneymoves · 0:47 · 5.8M views · 352.8K likes · #stocks #crypto\n⏱ 8:13 left"
+  },
+  {
+   "role": "assistant",
+   "content": "I'm in the mood for something creative. The woodworking one sounds interesting.",
+   "tool_calls": [
+    {
+     "id": "call_15181490210530524053",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v64c72\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vNINL5fI5KbKxuB9cwBKI3ckPvKII8mc1Kp1Pi/n3GIcmtVT5qtON0181Z7BekeJ8wn4haohKfCbe9H65odgu92iBlPP0RbxNGhb7+NdEHW0g3d2N/jMuX2Wt2qcHCgVLXUxkrxkOBGrFAhIK/DI1anUvm04CmjrHBpV5oR0siEUYH6h/0G31JnPrEzNYdLIJNtI+5xEvK9DGM9DW/xOz9H8dV2Bf7MVjqvsdmqeSW"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15181490210530524053",
+   "name": "watch_video",
+   "content": "▶ You watched \"Beginner woodworking: 3 joints you should know\" by @paintpour (0:17).\nA woodworker demonstrates butt, dowel and dovetail joints.\n10K views · 252 likes · 5 comments\n⏱ 7:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was informative! Maybe I'll follow @paintpour to see more projects.",
+   "tool_calls": [
+    {
+     "id": "call_5921103260213344614",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@paintpour\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vhPgnsv8YxgLeNNO2S91ws1tJJCbz27gnJlvrJ2Q4bELQW5jyooBIZNYmRLJuz+IgrAv/DM+y20SkWogQLYH2goP3ARuonQLdaotqQxw4x0U9lINW4eZXTmI5OJmFGehvQ3tuYbN1v0H6MZZalNG+5qZbrKQ5hXBTVYwLVaNlIoGOWFyS695f38OgSdwHSCAkfpcBfCACZbug00LZ2qb8TpJDsUFhLrajCoz/qguB6"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5921103260213344614",
+   "name": "follow_creator",
+   "content": "✓ Following @paintpour.\n⏱ 7:54 left"
+  },
+  {
+   "role": "assistant",
+   "content": "Everything seems pretty chill so far. I think I'll scroll once more to see what else pops up.",
+   "tool_calls": [
+    {
+     "id": "call_15773713951002068425",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vaZ1iCvNMUHOFYovEhMHzEc6jV7GOVLHGHlMbW9VHrj8uxl8PTLuQskAxBHqsxvl3G3LWBMwQeHtUmkBHMR+/NFYqESXqVohssJrYziaOD/7mYz+3F79e2YAz3d9vDm8Fgd5jY0TgFQ9FKNhJfEM4nwnKBpDGBtDy3Pncnoy/ex7MEFIV896uu1QsHoTFjv/8Us6+6fJR4RVHkONKSJQv7Ts47sW4LR09BGCSrDAqV"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15773713951002068425",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v86808] \"This dog did something NO ONE expected 😱🐶\" — @pawsandwhiskers · 0:43 · 327.5K views · 21.6K likes · #pets #cats\n2. [v5b728] \"Restoring a 100-year-old family photo 📷\" — @pastpresent · 0:22 · 2.8K views · 105 likes · #archaeology #ancient\n3. [vab891] \"How to apologize properly (a therapist explains)\" — @datingdiaries · 1:08 · 3.6K views · 125 likes · #dating #couples\n4. [vc9d20] \"Turning my dad's old shirts into a quilt\" — @thriftqueen · 0:58 · 331K views · 15.7K likes · #style #makeup\n5. [v1e439] \"BREAKING: Lawmakers erupt into a SHOUTING MATCH on live TV 😡\" — @newsin60 · 1:25 · 1.1M views · 32K likes · #news #debate\n⏱ 7:39 left"
+  },
+  {
+   "role": "assistant",
+   "content": "Restoring an old photo sounds like a really interesting process. Let's watch that.",
+   "tool_calls": [
+    {
+     "id": "call_4050527571450750304",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v5b728\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uWozlrRxu0E/RW6X4gyuEVkHTcS1AH43A5gTM4R921YOWreelH9bKB9oW8ACiyeEqZX0EzERevIYodTDdevtiMWfFtmoOjtyfEy8xRr0/JrFMOLLvpLVgLt0DqxJCWYOS1qS4YGtHr5brG0R5qFO2pghGHSP2sm4gIzOh8wo783C1akxxnBxTmuj5TKAzuxWLFz1VArvbBd3fSBuWP+JG+9mpAoEaKoO0XdHMBb4j2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4050527571450750304",
+   "name": "watch_video",
+   "content": "▶ You watched \"Restoring a 100-year-old family photo 📷\" by @pastpresent (0:22).\nA cracked photo is digitally restored and colorized for a family.\n2.8K views · 105 likes · 3 comments\n⏱ 7:17 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was really well done. I'll give it a like and then I think I'll head out. It's been nice browsing.",
+   "tool_calls": [
+    {
+     "id": "call_18212436515365957003",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v5b728\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uh/HjGCR57YwrhbL/glibjzTo96T/7MeGUlXemE8Jy6UecC/ggZqjvzOQUlFJeKJd9L3sVX9O3bxyfAW15jS8TrJboiw3g8D4nJVJ+MxagUrD6K2IAhgJC4KGXHHKUZ+aRo7RJY+WMcgHbf7r641QMfOJutcf8Inu0i9Pw7lByAi2xdzp+aq9LhpfsdIZoC9oLFxwqNLrFOuO/hu9Bk68zxqISpZE6x1SojNAVGoY7"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18212436515365957003",
+   "name": "like_video",
+   "content": "♥ Liked [v5b728].\n⏱ 7:16 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_12656658813314582925",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sDFgnCU5pNcPzd8JAjXyBcLiHs70W78dym3JsshFpdS1XUOmcZimxaOxKwg9qBxRjlpfiuUp3CUpBrtS4EkyRC41IGZFv7GJUm5K3PcQw/8DSFLgFx+C8lpCzH+SzBcl2NxW3aMVvODjF9O1cy7kkC7fvLr0HlPONLQ1OyIVtglh1VHxcif0FIMlqbGIERuN5+7VZtSjRPHeiJCT6N4fXl+S+MlOxyBjiOa/ial3fH"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12656658813314582925",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 39,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That little league home run video sounds wholesome. I'll watch that one.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 48.0,
+   "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 56,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was adorable. I'll leave a quick comment and then see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 60.0,
+   "usage": {
+    "prompt_tokens": 907,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 61.0,
+   "usage": {
+    "prompt_tokens": 960,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 76.0,
+   "usage": {
+    "prompt_tokens": 1270,
+    "completion_tokens": 36,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "The cabin at sunrise looks peaceful. Let's watch that.",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 91.0,
+   "usage": {
+    "prompt_tokens": 1385,
+    "completion_tokens": 41,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was beautiful and relaxing. I'll give it a like and then keep scrolling.",
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 92.0,
+   "usage": {
+    "prompt_tokens": 1458,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 107.0,
+   "usage": {
+    "prompt_tokens": 1766,
+    "completion_tokens": 39,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "I'm in the mood for something creative. The woodworking one sounds interesting.",
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 124.0,
+   "usage": {
+    "prompt_tokens": 1880,
+    "completion_tokens": 35,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was informative! Maybe I'll follow @paintpour to see more projects.",
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 126.0,
+   "usage": {
+    "prompt_tokens": 1942,
+    "completion_tokens": 32,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "Everything seems pretty chill so far. I think I'll scroll once more to see what else pops up.",
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 141.0,
+   "usage": {
+    "prompt_tokens": 2277,
+    "completion_tokens": 41,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "Restoring an old photo sounds like a really interesting process. Let's watch that.",
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 163.0,
+   "usage": {
+    "prompt_tokens": 2399,
+    "completion_tokens": 53,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was really well done. I'll give it a like and then I think I'll head out. It's been nice browsing.",
+   "n_calls": 1
+  },
+  {
+   "step": 14,
+   "t": 164.0,
+   "usage": {
+    "prompt_tokens": 2484,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

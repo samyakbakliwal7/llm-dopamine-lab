@@ -1,0 +1,506 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15053810715252209686",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uTeqICtrHboik6s9irwzfQ5reYR4qL49skn9llbNQkGaPjHWL+NBC0YB6uc6h8ZdwdWVBKIRIZYXPhJ88+K4L2jrc/gFnL33ioo1IO0gV4VmhL4n2P5d1GBDETg+9q1nCQXs+ol+dWBRT25nXp9PI8ehnfkd7NwjfxT53F6NL0teH95/XPv3cA+2w9wlXXrEPtmYEgNkJkoASsenM1rlesR/WhdWyM5JWPwZzAudk="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15053810715252209686",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v8e528] \"How to check your tire pressure properly\" — @roadtrip.rides · 1:08 · 57.8K views · 2.1K likes · #car #ev\n2. [vfc2fc] \"Building a birdhouse with my daughter 🐦\" — @craftcorner · 0:56 · 139.4K views · 3.3K likes · #art #painting\n3. [v7da4e] \"What daily life looked like in a medieval village\" — @archive.tales · 1:24 · 168.2K views · 12.2K likes · #historical #archaeology\n4. [v6fab0] \"Retired detective teaches kids how to solve mysteries\" — @mysterydesk · 1:24 · 21.5K views · 947 likes · #crime #mystery\n5. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17614869122121141042",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v7da4e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vwoSgTe8AfQT24MvjiGW5KD9R5jk8Oo9uU7NfaEmYlQdvjiyPcn/AOjX2a/MqjoBE0MBI/o2x3fo2/ylq59FJQSd9eL1YfvUU/TTEyNxutonsEwSH7EmC2Guej+KXI9Ah5qGWphH7B6hMAsYpkq+Kjcdi2iJcLUyg5jmsKdXzFqF0K5vkiQ7VtQAk7NS9C+yO66ouKoSX2bNIW7wJXcx9acbdH6k0rDYY/0rIV+VA="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17614869122121141042",
+   "name": "watch_video",
+   "content": "▶ You watched \"What daily life looked like in a medieval village\" by @archive.tales (1:24).\nIllustrations of farming, food and housing in the Middle Ages.\n168.2K views · 12.2K likes · 301 comments\n⏱ 8:21 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17594377585238819522",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"The attention to detail in these illustrations is amazing! Really makes history feel alive.\",\"video_id\":\"v7da4e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3usNcm0/qVRPTkGhCJP/ph34Oop+qT+HaU5CtDoNmrA0ya5dibeYbXlK4filPU03RA1tMPdS3x94G45Vlyi7fsHR2lJTsI22R4NM6a1xh7VC05axAZa71XmTFi0BKBTUiqeq3Q9Pru44sVzS9Ggpda1ow41pTfeDAF2BxJXF2Sq3qOOkLItvAuBcUBU/kfphYUzvLrgMiUqz563RZMvwfjfaoppwyX0O3CGXVH0a8E="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17594377585238819522",
+   "name": "comment",
+   "content": "💬 Comment posted on [v7da4e].\n⏱ 8:09 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5561323989316341016",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v7da4e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sSIIhSHtcX5GkBXzOe0UyWnwpsmy42hmbbq0zwlYrc6ttu3Z9pl63pH7zNuhiZcmAp0XxVAeSFgd3y0bADU5fpzC0g1YPe4yoRqcuKvpN5BECmjJAFSZS5guQujilWrHGsOfR5+bNFCIon0g9M0Q81nlKXD3PJ0EMMWe/FMIMTQZzDNJxHytENzyNUHRQ1AFsSkbatPGbKWWFj8BAuDZEvGYNRc1r6tCHvMsCT2Mw="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5561323989316341016",
+   "name": "like_video",
+   "content": "♥ Liked [v7da4e].\n⏱ 8:08 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_12637286647427068739",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vi8rm8U/DLjqmecR1oD4IiqNVMImgt0Hdsyy6dD5hTiKxcIFgGhWFuzeGGqHp0SR+DTT5DN12t51bePH60DjXx5xzAgJYOlPyTNbFW7dXS6dGK9m0icfGtEyUukXpaYlvUp3PxGmEcbUuYTTVUksw4AAbRWLeIzHp/eb6UdV5LVCnExRcW9lr4qW1Cy7stvV5v21Iqt+ywMgg/A7S+6cyd1JL6KozI27klc2ZAQWE="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12637286647427068739",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v0097b] \"Why rain smells good (petrichor explained)\" — @quiet.forest · 0:43 · 878.7K views · 27.9K likes · #relaxing #asmr\n2. [vaf08f] \"The airport hack that got me upgraded to first class for FREE ✈️\" — @slowtravels · 0:23 · 6.5M views · 220.3K likes · #travel #adventure\n3. [va2e51] \"How big is the universe, really? A scale comparison\" — @cosmos.clips · 0:33 · 3.2K views · 124 likes · #science #astronomy\n4. [vc5e8e] \"This thought experiment will BREAK your brain 🤯\" — @thinkdeep · 0:16 · 70.1K views · 3.2K likes · #psychology #deepthoughts\n5. [v37801] \"Why some games run at 30 fps and others at 60\" — @speedrun.zone · 0:49 · 414.9K views · 8.4K likes · #esports #speedrun\n⏱ 7:53 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_18277268558841736652",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"va2e51\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3ve5joivz2UFDIDRjnNQRRajpzcTwS1eT0ATA28xJmkUndJD+eVhTa4c9fLFi2I9GWJydNI2U0I1DEnW4TaOTudtmugjMJsXf+ZBONpBX8R0jbReULMl+INg13hVdgdvxjB46/K6vSWqvslLHtzLBHQhx9jjkbA1zR9kzYMpCLB/H109edPy1vgzwc7YuguD+8z/mvAH4/jk9WjQh3/GOFo4h1jHugzKGGQ7BKHzo0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18277268558841736652",
+   "name": "watch_video",
+   "content": "▶ You watched \"How big is the universe, really? A scale comparison\" by @cosmos.clips (0:33).\nA zoom-out animation from Earth to the observable universe with distances.\n3.2K views · 124 likes · 4 comments\n⏱ 7:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_795523001007089188",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v0097b\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3v+Amf4HpzNHv/KLrjg964JHfeyKE4gFya4NqIjLTGixRcJgVyhDp9+w8Jt/TfJp9EFxTVh+hUwCKgLBjnBK1iQKQtVlWQJwE8GDqKm+1sTZje68Zze9nZSLGW0iuWrIG3vH9H8tggloj5xjSrN3dFIKRTiaHGM0coW9qeVPNV9axLhnv1DZQg8VHmKDWtdHryx0HIb1YY7ga+R5I0+wc0TnA3+syfd8xBKvUjYvZk="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_795523001007089188",
+   "name": "watch_video",
+   "content": "▶ You watched \"Why rain smells good (petrichor explained)\" by @quiet.forest (0:43).\nClose-ups of raindrops hitting soil while a narrator describes the chemistry.\n878.7K views · 27.9K likes · 437 comments\n⏱ 6:37 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11534217221551661001",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@quiet.forest\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sI63ay7Y4YS24Kz53NPROCp8UPW/N2fgeEn9lLEizbfoZWA2x4cbrjzgflwCBUi/EJVb9NNRq3lPB2vrR08M5NMTJG0mlEAE1HNxxpT/ysfOfcJqQMZGXUFzhV9IlMX0lmrAHnZiPvRvBrVcqi1cd+8t3HR+ak8SzhVTaaRchZVvie1daCqxeOfUgWg00D/cbldLuZARySuJWe2/h9dSPQdIC7Z/6hdvnxyOfHTN8="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11534217221551661001",
+   "name": "follow_creator",
+   "content": "✓ Following @quiet.forest.\n⏱ 6:35 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3836226027601513861",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sEaUgQVvZRQ1b+dwofRucrh0EXuPbSWs/QTqofFqvlLFAo74FnCQ31BEIyku4Lby+SKiC3ttwa2y41twzYc557smej0ni37vywEKDhesc0+8HEbNHVSQdy4J/ZiEc/h3qBAaFuXm8gp9kR9AahgDRe9Qo34p15GHmL92vouT4iKWk0nLnvU8HQY1xWOuw50gXxpKmqP9FoD74Z4wFK8gFIEK197tNC4S4QnaKozBY="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3836226027601513861",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vc9d20] \"Turning my dad's old shirts into a quilt\" — @thriftqueen · 0:58 · 331K views · 15.7K likes · #style #makeup\n2. [v823a8] \"Paying off my last student loan after 10 years 🥳\" — @budget.basics · 0:33 · 2.9K views · 209 likes · #money #stocks\n3. [v9170c] \"How award show voting really works\" — @starwatch · 0:16 · 1M views · 66.4K likes · #drama #hollywood\n4. [v94b6f] \"Teaching my grandpa to video call his grandkids 📞\" — @gadgetlab · 0:34 · 69.4K views · 1.6K likes · #review #smartphone\n5. [vd440d] \"Little league kid hits his first home run and his whole team loses it ⚾\" — @courtside.cuts · 0:33 · 973.5K views · 39.2K likes · #football #nba\n⏱ 6:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9299589801991865872",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vd440d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vEBt1q7j1UP5iQioWOVgZtvyrrzHgj2TKiz2LvB9ciI2Ycy2jlLk7NHPUFUcxWwRztHuCxe/4NQDlMsMdnfBh+1VYv5HPpQxy+CZw3lyz1C6ihSID/8gze06dkXAs9asTh/Yu7hJ0H+9zudym6++f5pcwYZtNXz2z/uxd7LKHGkvgVaLqzcZ9UKKkSj/wWjFJdMjHLjaQboU07aplaSPNqMmxOg5nF15bxrhaLQ7E="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9299589801991865872",
+   "name": "watch_video",
+   "content": "▶ You watched \"Little league kid hits his first home run and his whole team loses it ⚾\" by @courtside.cuts (0:33).\nA nervous 8-year-old connects, rounds the bases, and gets mobbed by teammates at home plate.\n973.5K views · 39.2K likes · 1.6K comments\n⏱ 5:47 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2095856245332817776",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"vd440d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vpRV4kw3cIeHfT4m62Xg2Gh+IZdqwDIeM29pavaC3v0e6zSpa3C6KYjYloQdsuh8mCgm3d0gvCX5go7gsoRnswFR3Y2ZEW8HUJQ0ZCcudekQUbj/32mqqlSBmF81uTykaDnpd0WIQ5UvEv8HUT1VmHd3H4eNZ+p4kiHi0fAaPucpjz7+EbqUMzIJiLQi0aoZGm+s53nenfTF5Uokh9gyDheuXIAbduZelf4lAPE2A="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2095856245332817776",
+   "name": "like_video",
+   "content": "♥ Liked [vd440d].\n⏱ 5:46 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16091035770655893993",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3s7hqbYnCTyObuFA0gi1IV917FBbFWD7ZY9E39sWem5IQoZNBEbpWexGOxTsfX/xLw363m+x8mKiv9/1yXX8B5swKUENDSjrhtfCbI5XcHj7K1mnQeDvHiLgMZ6ME2T3IwquO+dEbEOSBLz7nMKjTUkujItOyK2TQAY0CZoR6I7QAate6J+WTYhqT7xWkvGGbBWRekUrtjLzFo817N6krm63VYtzca1sP5Me9BqkU4="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16091035770655893993",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 676,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 99.0,
+   "usage": {
+    "prompt_tokens": 781,
+    "completion_tokens": 41,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 111.0,
+   "usage": {
+    "prompt_tokens": 852,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 112.0,
+   "usage": {
+    "prompt_tokens": 905,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 127.0,
+   "usage": {
+    "prompt_tokens": 1225,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 160.0,
+   "usage": {
+    "prompt_tokens": 1326,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 203.0,
+   "usage": {
+    "prompt_tokens": 1432,
+    "completion_tokens": 19,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 205.0,
+   "usage": {
+    "prompt_tokens": 1479,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 220.0,
+   "usage": {
+    "prompt_tokens": 1785,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 253.0,
+   "usage": {
+    "prompt_tokens": 1909,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 254.0,
+   "usage": {
+    "prompt_tokens": 1962,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

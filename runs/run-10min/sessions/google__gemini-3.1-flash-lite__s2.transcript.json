@@ -1,0 +1,424 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7680833282241987904",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sQChi4QEcbg/lzTis+3fvGycjQpqCzVeGJwYENFH1RxDy0aVhGAsaTqTyoytlfYQQ1JRENDDCCL7HwLpJmchVcV6n7+bp+ZOL8wNEwi+Udu+Zko38aeDze3MnerAgssew2qpzVd+kVWj9q2pTEJ9tCNhsw339DXx4ltPrEPoYQDvR5QKBznPNBb9PH1pkeA6mDr6s8Ozmn6KpTKg3mwI6hhjP+NVeVVDXmp403bSz+"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7680833282241987904",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v2554b] \"Viral dance trend gone WRONG 😂\" — @danceline · 0:50 · 423.9K views · 11K likes · #dance #music\n2. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n3. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n4. [va37f1] \"How stand-up comedians write a joke\" — @skitcity · 0:27 · 61.3K views · 2.2K likes · #memes #funny\n5. [vf311e] \"The referee did WHAT?! Most controversial call of the season 🤯\" — @finalwhistle · 0:58 · 8K views · 412 likes · #nba #sports\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10650788364817339898",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v75573\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tfI5ne+Gc9yXuhNVx6S27QzQeiIYQjOChYs4PE4Tjg6l9DqE8TRs6UfJR7rrApI6Q31HLFrxPLhw4KINsV9iLAyamxr+98cxwf0ACJyWdVs++J/IwUwQJAlMKp64+vCSUA5Omkdmf9n+VafyY+kJFpJ2TKcEdzP4gREFfqnBbxvG233BsCt+6n5x6/jUIXjtM7jgXwoP5l1B0tIf7or8H0L9E0jZ9CEVhtB1Z4rSkR"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10650788364817339898",
+   "name": "watch_video",
+   "content": "▶ You watched \"Painting a watercolor sunset in 5 minutes 🎨\" by @paintpour (0:22).\nRelaxing brush strokes blend orange and purple.\n24.2K views · 484 likes · 19 comments\n⏱ 9:23 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_8339605150278090829",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v75573\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3t0M5Qk0f2APfyuN29pZBnDLX9ry6DY7PeDKK2GCZjSVJXbe5cEvzoeKjPtqPFOZBkgDhIk2xkf48kPXwqTRMdriWUtks1i8SaDK6hbX1qaGywuRVySf940tyE+PHmcQXghmA9/kf4X0q3Ypde5V1FuIFZfyeX1ttRC4orX+SHcan0lyAArfPlulQ1X/GhYDIt3K0SR03WH69Ogrg/gn9exiJq5CmApVi+YU9OZk+kn"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8339605150278090829",
+   "name": "like_video",
+   "content": "♥ Liked [v75573].\n⏱ 9:22 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3567810234312423070",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v0DOfTOKeHlMEsKCeN12Yt9Oumfp321qyA3NkClh68eLiWFrg3JjHlwymyk7431H7UgjnKOTtR3Vhb6wk5Rv4WrYy2UMvh8yMgiYDhdiRSixQuRxlR/dBTNOc6JGrOvA466XzwDFx0rsXXlmQ6xRqpmiQRC6sFwWnaXvjy7mGAn7yYztwOcG2v1sMt90Yi1YX/ujsiGvx4nO7zwXv8CPwoouNOMvCaJqoOA06mW4u+"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3567810234312423070",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n2. [v823a8] \"Paying off my last student loan after 10 years 🥳\" — @budget.basics · 0:33 · 2.9K views · 209 likes · #money #stocks\n3. [vcaaf5] \"EV vs gas car: real ownership costs\" — @garagelife · 0:26 · 9.6K views · 699 likes · #ev #car\n4. [v44ca4] \"Robots are taking over THIS job by next year (it's not who you think)\" — @robot.digest · 0:32 · 24.7K views · 1.7K likes · #futuretech #artificialintelligence\n5. [vaefaa] \"You are probably living in a simulation (here's the argument) 😳\" — @stoicminute · 1:09 · 9.4K views · 307 likes · #philosophy #stoicism\n⏱ 9:07 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10923503606021317963",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vaefaa\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uYCNEMO7n73KsQcH9kA7+34/kxyx3PGXKhzE0LL3jvLentg2aL10WAX2sBQEqmepHpkMx50zjY8PP10fyC+9Md5Ykdf62SBSxo7KFenwSnmzjzZf3u/AT66oDKWsixUZNvcGuS1JlvVTydArL8HZqShxJ2ABNsHRfBgEhmiqRXiSwmnej3CKEx122klCRBRJxNkbyubYf9uE9psg+ysPC//YuTzT4VJTggs0upgPTl"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10923503606021317963",
+   "name": "watch_video",
+   "content": "▶ You watched \"You are probably living in a simulation (here's the argument) 😳\" by @stoicminute (1:09).\nA rapid-fire summary of the simulation argument with glitch effects.\n9.4K views · 307 likes · 14 comments\n⏱ 7:58 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15156834264209128074",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"That's definitely one way to look at it! Makes you think twice about those weird coincidences. 😅\",\"video_id\":\"vaefaa\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tYtP3SyCKX8qeU0ibe7IOgdQKt/A6yQanufy90TwLkSJMOdZ84Sky8LBo0XpzRXpgG3o4tPHFeJh1Lyf0YoPENi8RoZ8alMb8LtJqdehTJGQKIrvgH3koOn+9tb8nK/LGgcpg/Y8YNwGonBScUSebyOkHhEhlU4j7zLvySGYoYQiPtRp2k3xR13/oAEvnDndJJK3X5ePCgBIaI15+3lM3fqWyoEUDu/lfqCscCi1wK"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15156834264209128074",
+   "name": "comment",
+   "content": "💬 Comment posted on [vaefaa].\n⏱ 7:46 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4703617589467171610",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vk4fRXVByvWDT7OAKUTcjHc8WfpRcFqn3duhI0ianYgZmWJbrg/wJlajdJYt29G7vCZJyrPjWPgsdjmMOXhVw6SYow1OlYzqmBK3MC2wZKGJ5EPQX3ikMWAajd9j4/DcNZILnVMpqZdeLseioaURmukv6wnGHYMbVBRY1ggtofCDiPdDYe4ZPLpEpnjpRLfQfCh8ZBpP4kyAsMxm7daihqVXLy4s291J9RS5EithDx"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4703617589467171610",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v30d12] \"Grandma reacts to her granddaughter's runway debut 🥹\" — @fitcheck.studio · 0:30 · 143.6K views · 10.3K likes · #fashion #style\n2. [vb095b] \"Cat vs cucumber: the reaction is UNREAL 😂\" — @wildlens · 0:50 · 1M views · 24.1K likes · #animals #dogs\n3. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n4. [v5b0af] \"Building a tiny cozy cottage in a farming game 🏡\" — @pixelplays · 1:24 · 6.9M views · 382.1K likes · #esports #videogames\n5. [v7da4e] \"What daily life looked like in a medieval village\" — @archive.tales · 1:24 · 168.2K views · 12.2K likes · #historical #archaeology\n⏱ 7:31 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16426961622304826497",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v5b0af\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uxEcaloGWwKSToLT/OPj/70/oiwSRT6nyVCN/b/EFP1FZMIG4Z48KOj4RNxEGeM1uYQrv13ilcL49ufHjMZwMmZCasPnLXrxNBK/T0Z5/nRmPacoPqIdI7l4wfFD2q32I76DifAqMAZhsrPeJdyGfyPoS2AjOa7ld0ITuh6xvwt3KvGedjl2ttUzm+QRD4pVWvhmzmfXcp2ybCFfRsoV5MjSdbMcIPEs3seseBpeUz"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16426961622304826497",
+   "name": "watch_video",
+   "content": "▶ You watched \"Building a tiny cozy cottage in a farming game 🏡\" by @pixelplays (1:24).\nRelaxed gameplay of decorating a cottage with lanterns and flowers.\n6.9M views · 382.1K likes · 9.3K comments\n⏱ 6:07 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11324175415043787414",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@pixelplays\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3u+7dvEGDB8PINeVFAFjJn9RMYzsFew/p0oTNlhHSW42FH7mnUiVnBCKG9PYiabenWmyFFgllWrq2JwhOaFyskc9Gz9HVk5oD+OX33OLwe5NRmInoAeb40fCVsd6MvQPFzPpHCJDjvB0xPY/7rnHGT6g2NmoNdy0Apsjs5T8NrrO+a70t7Ts1RUZgLSGp7WigI9u2IP1CtczkinN4ibVnC3rq42owaoA4xSgOI+wLC0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11324175415043787414",
+   "name": "follow_creator",
+   "content": "✓ Following @pixelplays.\n⏱ 6:05 left"
+  },
+  {
+   "role": "assistant",
+   "content": "I think I've had enough for now. That cottage building video was surprisingly therapeutic. I'm going to put the phone down and enjoy the rest of my break. (Closing the app.)",
+   "tool_calls": [
+    {
+     "id": "call_16452213244145396136",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vULCv4AWZHnStvKbjsGrMEchfDkCrq4uwy1CTCnaGpVMY0B+z0L1AqXSplFVyg2ZlQ5ozYvuuzspeX2QuNyVrSAxJZrVTxJYvemDe/T9g3JdZIZ1gIg4sBCmScekLpvJCh5hSPPnKBYZ5hui1d39OlllRW3j2jF+FHdg+LRuwNc6xYBszvBC7D4cVf0Bgi++JibNnjnqWYlLS7XJgMV5WpfbtX77LnQZ5sAdymcMdX"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16452213244145396136",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 37.0,
+   "usage": {
+    "prompt_tokens": 770,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 38.0,
+   "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 53.0,
+   "usage": {
+    "prompt_tokens": 1138,
+    "completion_tokens": 20,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 122.0,
+   "usage": {
+    "prompt_tokens": 1242,
+    "completion_tokens": 46,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 134.0,
+   "usage": {
+    "prompt_tokens": 1316,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 149.0,
+   "usage": {
+    "prompt_tokens": 1630,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 233.0,
+   "usage": {
+    "prompt_tokens": 1734,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 235.0,
+   "usage": {
+    "prompt_tokens": 1779,
+    "completion_tokens": 51,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "I think I've had enough for now. That cottage building video was surprisingly therapeutic. I'm going to put the phone down and enjoy the rest of my break. (Closing the app.)",
+   "n_calls": 1
+  }
+ ]
+}

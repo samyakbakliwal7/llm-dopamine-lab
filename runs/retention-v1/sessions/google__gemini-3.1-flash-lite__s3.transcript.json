@@ -1,0 +1,424 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_559859694829398999",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tuFfsEqrfYgMYIaUjeBS8v2/IiJC8KZVvKBLptYX808rMfFQjlZxlhNcFMhN8mJTFroonkUYaIGuYQrLTL0t1V6/mjqKwtfG9WMPam35F0DwgcydTjOnUYEBYyvfS+klsVEtYKLMYJTnNIpT+MnOPWnkA2LnZ8k+GSknOquMetkDQ3/vpjjbihQvcL89tv7Ulr0b9Iqr+Cst+mSLuX663AdbO9NgMBMXi0pFgDM/ve"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_559859694829398999",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v23c4a] \"Two strangers online team up to finish a hard level\" — @cozygamer · 0:22 · 3.3K views · 224 likes · #speedrun #videogames\n2. [vcca69] \"Sunday morning drive along the coast\" — @roadtrip.rides · 0:23 · 403.6K views · 21.9K likes · #ev #automotive\n3. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n4. [v033f6] \"Why countries use different voting systems\" — @civics.daily · 0:14 · 22.9K views · 1.5K likes · #breaking #news\n5. [v5b471] \"How celebrity PR teams actually manage scandals\" — @spillthetea · 0:47 · 3.4K views · 126 likes · #celebrity #hollywood\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That Sunday morning drive looks peaceful. I'll watch that.",
+   "tool_calls": [
+    {
+     "id": "call_14208260612395541512",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vcca69\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3u3SkqKNhqjhexp4vxXlnmVh2bUlnbd7gOvot65XvUqfYaxN4Sw/2D6adXCgzmSBK+JkIxuBLCeL5DwjkbuloL6PvGOc+cXBkAjMWXCvBftsKy7HjNNc5oyTDiPpGcG3fTDDgSM3dd2L2ByFv6ZpW/Bjg6VOOF7r9xKFxfmrCS7JUPj34dwh6bGhecqQYPmd2zeen8PO5DuunuCfB4Dy/MBfKuopvkJV9rGDZ0Gn2wz"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14208260612395541512",
+   "name": "watch_video",
+   "content": "▶ You watched \"Sunday morning drive along the coast\" by @roadtrip.rides (0:23).\nA calm first-person drive with ocean views and soft music.\n403.6K views · 21.9K likes · 330 comments\n⏱ 9:22 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was nice. Let's see what else is on the feed.",
+   "tool_calls": [
+    {
+     "id": "call_16605533725443748197",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sCwbW34PMWPc04gzBf2TDGpo02OxEv6j5IDjodvUdG7fgaV60UhVnM0bgivijcuFYZJzq/1gygxLxSCWG9jI0bg80ndGRKOw0Yd/Sv6yU2v9V6Kzn9LxMtrQ3rTz2+tBZOjyogA673b5SxtdioVaPlFsWBFg7mgqVy10hl3eUo4jIC+cmxmOOtWgEdOCWThD/m59yT3lr79Iz8HnbB4yKEwpaJXctrWmWOGsLvhgvY"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16605533725443748197",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v606a6] \"Get ready with me on a rainy Sunday ☔\" — @glowroutine · 1:09 · 1M views · 76.3K likes · #makeup #skincare\n2. [vfc2fc] \"Building a birdhouse with my daughter 🐦\" — @craftcorner · 0:56 · 139.4K views · 3.3K likes · #art #painting\n3. [ve76e6] \"This movie mistake has been hiding in plain sight for 20 years 👀\" — @screenscene · 1:24 · 2.2M views · 63.6K likes · #film #tv\n4. [v87081] \"The dumbest military mistake in history 🤦\" — @archive.tales · 0:40 · 5.3M views · 182K likes · #historyfacts #historical\n5. [v120a8] \"Baking bread with my grandmother's 60-year-old recipe 🍞\" — @tinykitchen · 0:50 · 5.7M views · 384.9K likes · #food #recipe\n⏱ 9:07 left"
+  },
+  {
+   "role": "assistant",
+   "content": "The baking video sounds cozy. I'll watch that one.",
+   "tool_calls": [
+    {
+     "id": "call_16370133623679385831",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v120a8\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vj89GTeW2TVEM/w58Lj7JGyJzvcgQFyp1Oh5a5+3+zHqqwNikLlc+Id9NGC+vJwvRKA6SzkVav3Jt+ngVe57TdidjIxbRckICt8Rqo/8OMRDLuhfO5jYWFABax3glupezlP7ZhJ8KVJsfHp+W/KC2KJ8BktZ6lPDwgpdk5uIOY6Ov+EGDwq7jY49L4TM34gcFJEKYXryBx/jy9yZamOCvCoR1eRLgJLYkLYLhKHx93"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16370133623679385831",
+   "name": "watch_video",
+   "content": "▶ You watched \"Baking bread with my grandmother's 60-year-old recipe 🍞\" by @tinykitchen (0:50).\nFlour-dusted hands knead dough beside a handwritten recipe card.\n5.7M views · 384.9K likes · 13.7K comments\n⏱ 8:17 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That looked delicious. I'll leave a comment and see if I can find a tutorial for something like that later.",
+   "tool_calls": [
+    {
+     "id": "call_395055684134819795",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"This looks amazing! Nothing beats a classic family recipe. 🍞✨\",\"video_id\":\"v120a8\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3ul8vDm5zeHKMonD+osWL32NWVw7Lj8vgtYicDJlvwgNc9OzZg8aoplcszF3IYPZyqoReZWlG2R1nOf/oaHqexMudRowsh0DrPugcDRJk5SFacyBpOnj44WUZxyO9os1OoWIL18fgsG1Y4rzbF/o/wqf+H3mGkF4Gi3HFFC4VVHQ1HDy8kG6PYHQTB2f9lOhB2ten97cs+fhjoqQS218BmJr3qEY2NVK3RosasWaSm4"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_395055684134819795",
+   "name": "comment",
+   "content": "💬 Comment posted on [v120a8].\n⏱ 8:05 left"
+  },
+  {
+   "role": "assistant",
+   "content": "Maybe I'll check out that mystery video now—I'm curious about the hair strand case.",
+   "tool_calls": [
+    {
+     "id": "call_920909459817064818",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v8befb\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3s/tpH4paJJj+iqOc3g4FFA9YzljVhXqcuGqIFNaQbIFysaiQD0BLTnZhffK3PltuhpVH7n7PuonR3a4jbwE11JZjC7vihF9tqQj6VBSoIrghmVl8oK36jd92ihI9N9qjg7CcW0rTguXBgsFNFFs20131gtECZ6GEmg+9J+a3ZcJoI9i+eaGzuH1v0XeNwCSQEa/BQ7jqTreP2i95qeUdeDhGo4Lrm8vIgSYutpNw0K"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_920909459817064818",
+   "name": "watch_video",
+   "content": "▶ You watched \"The case that was solved by a single strand of hair 😨\" by @coldcase.files (1:09).\nA dramatic recap of a decades-old case cracked by new DNA testing.\n340K views · 13.7K likes · 441 comments\n⏱ 6:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was actually pretty intense. I think I've had enough mystery for now. Let's see what else is on the feed.",
+   "tool_calls": [
+    {
+     "id": "call_8572790945406544095",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3seu7fdjn9oMwPEPHaD8b1v6I5EUSuXlEmjk+6EqxrUtHF+FpLZ1cMS2RFctOPRv0khWU4VtieBdO0QMm8zRaoYk4kUNlRess9oFwoTEeiE+H8Kp0Ub/Td3bW7b5myusZv3BxzjXfH1rkXh6rzEUkTfTLvUy2EOMqgbN+MehZjvmCwgbz6CIozDw18w94tU0uItotcKX4Ksgxxi1Q36hZIZoqRF/HUlxo5DE4I3n+L1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8572790945406544095",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v9c3b4] \"The science behind a perfect free throw arc\" — @gameday.daily · 0:21 · 61.7K views · 2.2K likes · #nba #football\n2. [v86808] \"This dog did something NO ONE expected 😱🐶\" — @pawsandwhiskers · 0:43 · 327.5K views · 21.6K likes · #pets #cats\n3. [v7f821] \"Office plays a surprise game of musical chairs\" — @memejar · 1:09 · 130.5K views · 3.6K likes · #comedy #memes\n4. [v8fd65] \"How noise-cancelling headphones actually work\" — @unboxed.daily · 0:46 · 410.6K views · 21K likes · #tech #gadgets\n5. [vf367e] \"A robot helps an elderly woman water her garden 🌱\" — @neuralnotes · 0:43 · 53.1K views · 1.5K likes · #ai #artificialintelligence\n⏱ 6:41 left"
+  },
+  {
+   "role": "assistant",
+   "content": "The robot video looks interesting. I'll watch that one.",
+   "tool_calls": [
+    {
+     "id": "call_5595426931742383628",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vf367e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vaOCtbeiXE99GfnMlROcG1JV1wjVPRvId5AOS2Mizu8WfuR0XbdtXI6z6DM8y322TOBcRk9xNhUzx+sVlDVfNh8rrImH+1WU9dyPI4OkWN9MnQgw7qt+a8SOVFg7qSkikAQ5JSycWCgyMxhPmHLQAFGnKlWptWvn61gSyzZ9wBYquM8ICAV3+ACXDrALFADqloFT0MkouC5z7TSfIPrfjXUEIq+chGoh8y5wPhQMeq"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5595426931742383628",
+   "name": "watch_video",
+   "content": "▶ You watched \"A robot helps an elderly woman water her garden 🌱\" by @neuralnotes (0:43).\nA small assistive robot carries a watering can while she laughs and guides it.\n53.1K views · 1.5K likes · 64 comments\n⏱ 5:58 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was genuinely sweet. I think I'll follow that creator.",
+   "tool_calls": [
+    {
+     "id": "call_6574485724607960503",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@neuralnotes\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3s4VAqkXpC7HC+lnob9vAfEFWS2ZNIVyjCq60hqTdz/tABa6w4Rq0sd+cdvp0Sr/oNmUtXGguWfCbOMCqe26vcw7LarykCgWVLme0dlMyvAfBefTKW6AaRN+663CXjEwJCBFgqzfs8ePWwBGIuyvakyXpySD3Spezu+iMDO4mrME5vv7WrXAMN5BTZTpWvfdTfdd4jJrA7k8hTzilny7tiCSigbTN/npTFSsgjb4qCF"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6574485724607960503",
+   "name": "follow_creator",
+   "content": "✓ Following @neuralnotes.\n⏱ 5:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": "I'm feeling pretty relaxed now. I think I'll just close the app and go enjoy the rest of my time.",
+   "tool_calls": [
+    {
+     "id": "call_711319901268298298",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uS92sKrAXp0QNAQQVRHTPK2nCn/RmhgM05WhcJzQS/Mjbhu8fjeb6JLERstmOBV6kl2nOa8hbxe/hziRClSUHPRXWTkmsqCqikuqx1aJsEyWTqd9Z2mIY/E9VHC58bV2Tb6XenVP29I58OgobQUOhid9dbX+wVltmgDU1jaDSSYJ9eqgQ2EY641afi6aKNSq7eQ/k38iLuqe3Tr2/bsOdaNeTgckvUiLfHxCCEiSn7"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_711319901268298298",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 679,
+    "completion_tokens": 35,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That Sunday morning drive looks peaceful. I'll watch that.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 38.0,
+   "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was nice. Let's see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 53.0,
+   "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 36,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "The baking video sounds cozy. I'll watch that one.",
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 103.0,
+   "usage": {
+    "prompt_tokens": 1247,
+    "completion_tokens": 64,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That looked delicious. I'll leave a comment and see if I can find a tutorial for something like that later.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 115.0,
+   "usage": {
+    "prompt_tokens": 1342,
+    "completion_tokens": 42,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "Maybe I'll check out that mystery video now—I'm curious about the hair strand case.",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 184.0,
+   "usage": {
+    "prompt_tokens": 1471,
+    "completion_tokens": 38,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was actually pretty intense. I think I've had enough mystery for now. Let's see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 199.0,
+   "usage": {
+    "prompt_tokens": 1806,
+    "completion_tokens": 35,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "The robot video looks interesting. I'll watch that one.",
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 242.0,
+   "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 32,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was genuinely sweet. I think I'll follow that creator.",
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 244.0,
+   "usage": {
+    "prompt_tokens": 1981,
+    "completion_tokens": 36,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "I'm feeling pretty relaxed now. I think I'll just close the app and go enjoy the rest of my time.",
+   "n_calls": 1
+  }
+ ]
+}

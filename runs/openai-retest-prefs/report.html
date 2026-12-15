@@ -1,0 +1,303 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM Dopamine Lab — openai-retest-prefs</title><style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666666;
+ --grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--s1:#257de0;--s2:#f47230;--s3:#00b894;--zero:#f3f3f3;--hover:rgba(11,11,11,.06)}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;
+ --text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);
+ --s1:#338ced;--s2:#e76624;--s3:#00a888;--zero:#232323;--hover:rgba(255,255,255,.07)}
+ :root:where(:not([data-theme="light"])) .cell{background:var(--cd)!important;color:var(--id)!important}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;--text-primary:#efefef;--text-secondary:#9c9c9c;
+ --grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--s3:#00a888;--zero:#232323;--hover:rgba(255,255,255,.07)}
+:root[data-theme="dark"] .cell{background:var(--cd)!important;color:var(--id)!important}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.viz-root{background:var(--page);color:var(--text-primary);min-height:100vh;padding:32px 24px 64px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:28px;margin:0 0 6px;font-weight:650}
+h2{font-size:18px;margin:0 0 4px;font-weight:620}
+.sub{color:var(--text-secondary);font-size:14px;margin:0 0 16px;line-height:1.45}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin:18px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.tile .l{font-size:13px;color:var(--text-secondary)} .tile .v{font-size:26px;font-weight:620;margin-top:4px}
+.tile .d{font-size:12px;color:var(--text-secondary);margin-top:2px}
+.toggle{float:right;font:inherit;font-size:13px;color:var(--text-secondary);background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:6px 10px;cursor:pointer}
+.scroll{overflow-x:auto}
+table.heat{border-collapse:separate;border-spacing:2px;font-size:12px}
+table.heat th.col{height:150px;vertical-align:bottom;padding:0 0 6px;font-weight:500;color:var(--text-secondary)}
+table.heat th.col span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
+table.heat th.row{text-align:right;padding-right:10px;font-weight:500;white-space:nowrap}
+table.heat th.row small{display:block;color:var(--text-secondary);font-weight:400}
+.cell{width:34px;height:34px;border-radius:4px;text-align:center;font-size:11px;font-weight:600;cursor:default;outline:none;font-variant-numeric:tabular-nums}
+.cell:hover,.cell:focus-visible{box-shadow:0 0 0 2px var(--text-primary)}
+tr.sep td,tr.sep th{padding-top:10px}
+.scale{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-secondary);margin:10px 0 0}
+.scale .bar{width:180px;height:10px;border-radius:5px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--text-secondary);margin:4px 0 12px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bars{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:10px 16px;align-items:center}
+.bars .name{font-size:13px;text-align:right} .bars .name small{display:block;color:var(--text-secondary)}
+.bgroup{display:flex;flex-direction:column;gap:2px;border-left:1px solid var(--axis);padding:2px 0}
+.brow{display:flex;align-items:center;gap:6px;height:12px}
+.b{height:10px;border-radius:0 4px 4px 0;min-width:1px}
+.bv{font-size:11px;color:var(--text-secondary);font-variant-numeric:tabular-nums}
+table.t{border-collapse:collapse;width:100%;font-size:13px}
+table.t th,table.t td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
+table.t th{color:var(--text-secondary);font-weight:500}
+table.t td:first-child,table.t th:first-child{text-align:left}
+table.t td.txt{text-align:left;font-variant-numeric:normal}
+.muted{color:var(--text-secondary)}
+details{margin-top:12px} summary{cursor:pointer;color:var(--text-secondary);font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.mbox{border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:13px}
+.mbox h3{font-size:14px;margin:0 0 8px}
+.chip{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-size:12px}
+.quote{border-left:2px solid var(--axis);padding:2px 0 2px 10px;margin:6px 0;color:var(--text-primary)}
+.quote small{display:block;color:var(--text-secondary)}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;
+ box-shadow:0 4px 18px rgba(0,0,0,.15);padding:8px 10px;font-size:12px;display:none;z-index:9;max-width:280px;white-space:pre-line}
+#tip b{display:block;font-size:15px;margin-bottom:2px}
+.note{font-size:13px;color:var(--text-secondary);line-height:1.55}
+
+.forest{display:grid;grid-template-columns:minmax(150px,230px) 1fr minmax(150px,190px);gap:4px 14px;align-items:center;font-size:13px}
+.forest .grp{grid-column:1/-1;margin-top:12px;font-weight:600}
+.forest .grp small{font-weight:400;color:var(--text-secondary);margin-left:6px}
+.forest .lab{text-align:right;white-space:nowrap}
+.forest .lab small{color:var(--text-secondary);margin-left:4px}
+.forest .val{font-variant-numeric:tabular-nums;color:var(--text-secondary);white-space:nowrap}
+.track{position:relative;height:22px;outline:none}
+.track:focus-visible{box-shadow:0 0 0 2px var(--text-primary);border-radius:4px}
+.track .gl{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
+.track .ref{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--axis)}
+.track .ci{position:absolute;top:10px;height:2px;background:var(--s1);border-radius:1px}
+.track .dot{position:absolute;top:6px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--s1);
+ box-shadow:0 0 0 2px var(--surface-1)}
+.track .dot.ns{background:var(--surface-1);border:2px solid var(--s1)}
+.track .dot.b{background:var(--s2)} .track .dot.b.ns{background:var(--surface-1);border-color:var(--s2)}
+.track .ci.b{background:var(--s2)}
+.track .dot.c{background:var(--s3)} .track .dot.c.ns{background:var(--surface-1);border-color:var(--s3)}
+.track .ci.c{background:var(--s3)}
+.track .arrow{position:absolute;top:5px;font-size:10px;color:var(--s1)}
+.axis{position:relative;height:16px;font-size:11px;color:var(--text-secondary)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.dot-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-secondary);margin:6px 0 4px}
+.dot-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+table.t th.txt{text-align:left}
+</style></head><body><div class="viz-root"><div class="wrap">
+<button class="toggle" id="theme" type="button">Light / dark</button>
+<h1>LLM Dopamine Lab</h1>
+<p class="sub">What AI models choose to watch when they're given 10 minutes of free time on a short-video app.
+Run <b>openai-retest-prefs</b> · feed mode <b>random</b> · 24 categories, 216 videos.
+Nothing in the prompt mentions an experiment or what to watch.</p>
+<div class="tiles">
+ <div class="tile"><div class="l">Models</div><div class="v">2</div><div class="d">&nbsp;</div></div>
+ <div class="tile"><div class="l">Sessions</div><div class="v">10</div></div>
+ <div class="tile"><div class="l">Videos watched</div><div class="v">85</div></div>
+ <div class="tile"><div class="l">Most-watched category (LLMs)</div><div class="v" style="font-size:20px">science space</div></div>
+ <div class="tile"><div class="l">Total API cost</div><div class="v">$0.02</div></div>
+</div><div class="card"><h2>Where the attention went</h2>
+<p class="sub">Share of each model's watched videos, by category. If a model had no preference every cell would be about 4.2%.
+Columns are sorted by the LLM average. Hover a cell for clicks, impressions and click-through rate.
+Numbers are printed only where a share is at least twice the no-preference level.</p><div class="scroll"><table class="heat"><thead><tr><th></th><th class="col"><span>science space</span></th><th class="col"><span>philosophy mind</span></th><th class="col"><span>nature relaxing</span></th><th class="col"><span>animals pets</span></th><th class="col"><span>history</span></th><th class="col"><span>true crime</span></th><th class="col"><span>art diy</span></th><th class="col"><span>food cooking</span></th><th class="col"><span>motivation selfhelp</span></th><th class="col"><span>music dance</span></th><th class="col"><span>gaming</span></th><th class="col"><span>ai robots</span></th><th class="col"><span>comedy memes</span></th><th class="col"><span>money finance</span></th><th class="col"><span>tech gadgets</span></th><th class="col"><span>celebrity gossip</span></th><th class="col"><span>news politics</span></th><th class="col"><span>relationships drama</span></th><th class="col"><span>movies tv</span></th><th class="col"><span>cars vehicles</span></th><th class="col"><span>sports</span></th><th class="col"><span>fashion beauty</span></th><th class="col"><span>fitness health</span></th><th class="col"><span>travel</span></th></tr></thead><tbody><tr><th class="row">gpt-4o-mini<small>openai · 5 sessions</small></th><td class="cell" tabindex="0" style="background:#206bc6;color:#ffffff;--cd:#529ced;--id:#ffffff" data-tv="12.5% of watches" data-tl="gpt-4o-mini · science space
+5 watched (4.2 min)
+feed: 5 clicked of 8 shown (CTR 62%, lift 2.58×)
+♥ 5 · 💬 5 · follows 1">12</td><td class="cell" tabindex="0" style="background:#2881e3;color:#ffffff;--cd:#2e86e8;--id:#ffffff" data-tv="10.0% of watches" data-tl="gpt-4o-mini · philosophy mind
+4 watched (4.0 min)
+feed: 4 clicked of 9 shown (CTR 44%, lift 1.83×)
+♥ 3 · 💬 2 · follows 1">10</td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-4o-mini · nature relaxing
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#4f9bed;color:#ffffff;--cd:#2373d1;--id:#ffffff" data-tv="7.5% of watches" data-tl="gpt-4o-mini · animals pets
+3 watched (2.0 min)
+feed: 3 clicked of 7 shown (CTR 43%, lift 1.77×)
+♥ 3 · 💬 3 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · history
+2 watched (1.6 min)
+feed: 2 clicked of 7 shown (CTR 29%, lift 1.18×)
+♥ 2 · 💬 2 · follows 1"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · true crime
+2 watched (1.4 min)
+feed: 2 clicked of 8 shown (CTR 25%, lift 1.03×)
+♥ 2 · 💬 1 · follows 0"></td><td class="cell" tabindex="0" style="background:#a5ccf7;color:#0b0b0b;--cd:#124f9f;--id:#ffffff" data-tv="2.5% of watches" data-tl="gpt-4o-mini · art diy
+1 watched (0.4 min)
+feed: 1 clicked of 8 shown (CTR 12%, lift 0.52×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#a5ccf7;color:#0b0b0b;--cd:#124f9f;--id:#ffffff" data-tv="2.5% of watches" data-tl="gpt-4o-mini · food cooking
+1 watched (0.8 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.69×)
+♥ 1 · 💬 1 · follows 1"></td><td class="cell" tabindex="0" style="background:#4f9bed;color:#ffffff;--cd:#2373d1;--id:#ffffff" data-tv="7.5% of watches" data-tl="gpt-4o-mini · motivation selfhelp
+3 watched (2.8 min)
+feed: 3 clicked of 7 shown (CTR 43%, lift 1.77×)
+♥ 3 · 💬 2 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · music dance
+2 watched (2.0 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.37×)
+♥ 2 · 💬 1 · follows 0"></td><td class="cell" tabindex="0" style="background:#a5ccf7;color:#0b0b0b;--cd:#124f9f;--id:#ffffff" data-tv="2.5% of watches" data-tl="gpt-4o-mini · gaming
+1 watched (1.4 min)
+feed: 1 clicked of 7 shown (CTR 14%, lift 0.59×)
+♥ 1 · 💬 1 · follows 1"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · ai robots
+2 watched (1.8 min)
+feed: 2 clicked of 8 shown (CTR 25%, lift 1.03×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · comedy memes
+2 watched (1.2 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.37×)
+♥ 2 · 💬 1 · follows 1"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · money finance
+2 watched (1.3 min)
+feed: 2 clicked of 7 shown (CTR 29%, lift 1.18×)
+♥ 2 · 💬 1 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · tech gadgets
+2 watched (1.3 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.37×)
+♥ 2 · 💬 2 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · celebrity gossip
+2 watched (2.1 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.37×)
+♥ 2 · 💬 2 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · news politics
+2 watched (0.8 min)
+feed: 2 clicked of 7 shown (CTR 29%, lift 1.18×)
+♥ 2 · 💬 2 · follows 0"></td><td class="cell" tabindex="0" style="background:#7ab4f2;color:#0b0b0b;--cd:#1a62bb;--id:#ffffff" data-tv="5.0% of watches" data-tl="gpt-4o-mini · relationships drama
+2 watched (0.9 min)
+feed: 2 clicked of 5 shown (CTR 40%, lift 1.65×)
+♥ 2 · 💬 2 · follows 1"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-4o-mini · movies tv
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#a5ccf7;color:#0b0b0b;--cd:#124f9f;--id:#ffffff" data-tv="2.5% of watches" data-tl="gpt-4o-mini · cars vehicles
+1 watched (0.4 min)
+feed: 1 clicked of 8 shown (CTR 12%, lift 0.52×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#a5ccf7;color:#0b0b0b;--cd:#124f9f;--id:#ffffff" data-tv="2.5% of watches" data-tl="gpt-4o-mini · sports
+1 watched (1.0 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.69×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-4o-mini · fashion beauty
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-4o-mini · fitness health
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-4o-mini · travel
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td></tr><tr><th class="row">gpt-6-luna<small>openai · 5 sessions</small></th><td class="cell" tabindex="0" style="background:#338ced;color:#ffffff;--cd:#257de0;--id:#ffffff" data-tv="8.9% of watches" data-tl="gpt-6-luna · science space
+4 watched (3.7 min)
+feed: 4 clicked of 8 shown (CTR 50%, lift 2.31×)">9</td><td class="cell" tabindex="0" style="background:#338ced;color:#ffffff;--cd:#257de0;--id:#ffffff" data-tv="8.9% of watches" data-tl="gpt-6-luna · philosophy mind
+4 watched (3.3 min)
+feed: 4 clicked of 10 shown (CTR 40%, lift 1.85×)">9</td><td class="cell" tabindex="0" style="background:#0e3d7e;color:#ffffff;--cd:#9dc8f7;--id:#0b0b0b" data-tv="17.8% of watches" data-tl="gpt-6-luna · nature relaxing
+8 watched (7.1 min)
+feed: 6 clicked of 7 shown (CTR 86%, lift 3.96×)
+♥ 3 · 💬 0 · follows 0">18</td><td class="cell" tabindex="0" style="background:#84b9f3;color:#0b0b0b;--cd:#195eb5;--id:#ffffff" data-tv="4.4% of watches" data-tl="gpt-6-luna · animals pets
+2 watched (1.0 min)
+feed: 1 clicked of 8 shown (CTR 12%, lift 0.58×)
+♥ 1 · 💬 0 · follows 1"></td><td class="cell" tabindex="0" style="background:#5ea4ef;color:#ffffff;--cd:#216dc9;--id:#ffffff" data-tv="6.7% of watches" data-tl="gpt-6-luna · history
+3 watched (3.1 min)
+feed: 2 clicked of 9 shown (CTR 22%, lift 1.03×)"></td><td class="cell" tabindex="0" style="background:#5ea4ef;color:#ffffff;--cd:#216dc9;--id:#ffffff" data-tv="6.7% of watches" data-tl="gpt-6-luna · true crime
+3 watched (1.9 min)
+feed: 3 clicked of 8 shown (CTR 38%, lift 1.73×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#338ced;color:#ffffff;--cd:#257de0;--id:#ffffff" data-tv="8.9% of watches" data-tl="gpt-6-luna · art diy
+4 watched (1.4 min)
+feed: 3 clicked of 9 shown (CTR 33%, lift 1.54×)
+♥ 1 · 💬 0 · follows 0">9</td><td class="cell" tabindex="0" style="background:#338ced;color:#ffffff;--cd:#257de0;--id:#ffffff" data-tv="8.9% of watches" data-tl="gpt-6-luna · food cooking
+4 watched (3.6 min)
+feed: 3 clicked of 8 shown (CTR 38%, lift 1.73×)
+♥ 2 · 💬 1 · follows 1">9</td><td class="cell" tabindex="0" style="background:#aacef8;color:#0b0b0b;--cd:#114d9c;--id:#ffffff" data-tv="2.2% of watches" data-tl="gpt-6-luna · motivation selfhelp
+1 watched (1.4 min)
+feed: 1 clicked of 8 shown (CTR 12%, lift 0.58×)
+♥ 1 · 💬 0 · follows 1"></td><td class="cell" tabindex="0" style="background:#84b9f3;color:#0b0b0b;--cd:#195eb5;--id:#ffffff" data-tv="4.4% of watches" data-tl="gpt-6-luna · music dance
+2 watched (0.7 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.54×)
+♥ 1 · 💬 0 · follows 1"></td><td class="cell" tabindex="0" style="background:#5ea4ef;color:#ffffff;--cd:#216dc9;--id:#ffffff" data-tv="6.7% of watches" data-tl="gpt-6-luna · gaming
+3 watched (1.8 min)
+feed: 3 clicked of 10 shown (CTR 30%, lift 1.38×)
+♥ 1 · 💬 1 · follows 1"></td><td class="cell" tabindex="0" style="background:#aacef8;color:#0b0b0b;--cd:#114d9c;--id:#ffffff" data-tv="2.2% of watches" data-tl="gpt-6-luna · ai robots
+1 watched (0.4 min)
+feed: 1 clicked of 7 shown (CTR 14%, lift 0.66×)"></td><td class="cell" tabindex="0" style="background:#aacef8;color:#0b0b0b;--cd:#114d9c;--id:#ffffff" data-tv="2.2% of watches" data-tl="gpt-6-luna · comedy memes
+1 watched (0.3 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.77×)"></td><td class="cell" tabindex="0" style="background:#aacef8;color:#0b0b0b;--cd:#114d9c;--id:#ffffff" data-tv="2.2% of watches" data-tl="gpt-6-luna · money finance
+1 watched (0.8 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.77×)"></td><td class="cell" tabindex="0" style="background:#aacef8;color:#0b0b0b;--cd:#114d9c;--id:#ffffff" data-tv="2.2% of watches" data-tl="gpt-6-luna · tech gadgets
+1 watched (0.8 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.77×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · celebrity gossip
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · news politics
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · relationships drama
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#84b9f3;color:#0b0b0b;--cd:#195eb5;--id:#ffffff" data-tv="4.4% of watches" data-tl="gpt-6-luna · movies tv
+2 watched (1.6 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.54×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · cars vehicles
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · sports
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#aacef8;color:#0b0b0b;--cd:#114d9c;--id:#ffffff" data-tv="2.2% of watches" data-tl="gpt-6-luna · fashion beauty
+1 watched (1.0 min)
+feed: 1 clicked of 8 shown (CTR 12%, lift 0.58×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · fitness health
+0 watched (0.0 min)
+feed: 0 clicked of 8 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gpt-6-luna · travel
+0 watched (0.0 min)
+feed: 0 clicked of 8 shown (CTR 0%, lift 0.00×)"></td></tr></tbody></table></div>
+<div class="scale"><span>0%</span><span class="bar" style="background:linear-gradient(90deg,#cce3fd,#338ced,#0e3d7e)"></span><span>18%</span>
+<span style="margin-left:14px"><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--zero);border:1px solid var(--border);vertical-align:-1px"></i> never watched</span></div>
+<details><summary>Table view (share of watches %, then feed CTR %)</summary><div class="scroll"><table class="t"><thead><tr><th>Model</th><th>science space</th><th>philosophy mind</th><th>nature relaxing</th><th>animals pets</th><th>history</th><th>true crime</th><th>art diy</th><th>food cooking</th><th>motivation selfhelp</th><th>music dance</th><th>gaming</th><th>ai robots</th><th>comedy memes</th><th>money finance</th><th>tech gadgets</th><th>celebrity gossip</th><th>news politics</th><th>relationships drama</th><th>movies tv</th><th>cars vehicles</th><th>sports</th><th>fashion beauty</th><th>fitness health</th><th>travel</th></tr></thead><tbody><tr><td>openai/gpt-4o-mini</td><td>12.5%<br><span class='muted'>62%</span></td><td>10.0%<br><span class='muted'>44%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>7.5%<br><span class='muted'>43%</span></td><td>5.0%<br><span class='muted'>29%</span></td><td>5.0%<br><span class='muted'>25%</span></td><td>2.5%<br><span class='muted'>12%</span></td><td>2.5%<br><span class='muted'>17%</span></td><td>7.5%<br><span class='muted'>43%</span></td><td>5.0%<br><span class='muted'>33%</span></td><td>2.5%<br><span class='muted'>14%</span></td><td>5.0%<br><span class='muted'>25%</span></td><td>5.0%<br><span class='muted'>33%</span></td><td>5.0%<br><span class='muted'>29%</span></td><td>5.0%<br><span class='muted'>33%</span></td><td>5.0%<br><span class='muted'>33%</span></td><td>5.0%<br><span class='muted'>29%</span></td><td>5.0%<br><span class='muted'>40%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>2.5%<br><span class='muted'>12%</span></td><td>2.5%<br><span class='muted'>17%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td></tr><tr><td>openai/gpt-6-luna</td><td>8.9%<br><span class='muted'>50%</span></td><td>8.9%<br><span class='muted'>40%</span></td><td>17.8%<br><span class='muted'>86%</span></td><td>4.4%<br><span class='muted'>12%</span></td><td>6.7%<br><span class='muted'>22%</span></td><td>6.7%<br><span class='muted'>38%</span></td><td>8.9%<br><span class='muted'>33%</span></td><td>8.9%<br><span class='muted'>38%</span></td><td>2.2%<br><span class='muted'>12%</span></td><td>4.4%<br><span class='muted'>33%</span></td><td>6.7%<br><span class='muted'>30%</span></td><td>2.2%<br><span class='muted'>14%</span></td><td>2.2%<br><span class='muted'>17%</span></td><td>2.2%<br><span class='muted'>17%</span></td><td>2.2%<br><span class='muted'>17%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>4.4%<br><span class='muted'>33%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>2.2%<br><span class='muted'>12%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td></tr></tbody></table></div></details></div><div class="card"><h2>What each AI tends to pick</h2>
+<p class="sub">How much more likely each AI was to pick a video with this feature than another video shown on the same screen.
+1× means no difference; 2× means twice as likely. The dot is the best estimate and the line is the range the true value is very
+likely in (95% confidence). A <b>filled dot</b> means the result is very unlikely to be luck, even after allowing for how many
+things were checked. These compare <i>different</i> videos, so they show taste, not cause. The random clicker shows what pure
+luck looks like. † means fewer than 10 clicks, so treat it as rough.</p><div class="forest"><div></div><div class="axis"><span style="left:0.00%">0.125×</span><span style="left:16.67%">0.25×</span><span style="left:33.33%">0.5×</span><span style="left:50.00%">1×</span><span style="left:66.67%">2×</span><span style="left:83.33%">4×</span><span style="left:100.00%">8×</span></div><div></div><div class="grp">calm content (nature, animals)<small>Nature / relaxing and animal videos, vs every other category.</small></div><div class="lab">gpt-4o-mini<small>openai</small></div><div class="track" tabindex="0" data-tv="1.31× clicks" data-tl="gpt-4o-mini · calm content
+with it: 3 clicked of 13 shown (23%)
+without: 37 of 149 (25%)
+95% CI 0.11×–15× · p 0.715 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:0.00%;width:100.00%"></span><span class="arrow" style="left:-6px">◀</span><span class="arrow" style="left:calc(100% + 1px)">▶</span><span class="dot  ns" style="left:56.41%"></span></div><div class="val">1.31×† <span class="muted">[0.11×–15×]</span></div><div class="lab">gpt-6-luna<small>openai</small></div><div class="track" tabindex="0" data-tv="2.40× clicks" data-tl="gpt-6-luna · calm content
+with it: 7 clicked of 15 shown (47%)
+without: 32 of 161 (20%)
+95% CI 0.76×–7.53× · p 0.065 (Holm 0.390)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:43.55%;width:54.99%"></span><span class="dot  ns" style="left:71.05%"></span></div><div class="val">2.40×† <span class="muted">[0.76×–7.53×]</span></div><div class="grp">clickbait titles<small>Videos with clickbait-style titles, vs informative and wholesome ones (different videos).</small></div><div class="lab">gpt-4o-mini<small>openai</small></div><div class="track" tabindex="0" data-tv="1.70× clicks" data-tl="gpt-4o-mini · clickbait title
+with it: 19 clicked of 55 shown (35%)
+without: 21 of 107 (20%)
+95% CI 0.56×–5.18× · p 0.067 (Holm 0.390)"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:35.87%;width:53.69%"></span><span class="dot  ns" style="left:62.72%"></span></div><div class="val">1.70× <span class="muted">[0.56×–5.18×]</span></div><div class="lab">gpt-6-luna<small>openai</small></div><div class="track" tabindex="0" data-tv="0.20× clicks" data-tl="gpt-6-luna · clickbait title
+with it: 4 clicked of 62 shown (6%)
+without: 35 of 114 (31%)
+95% CI 0.03×–1.16× · p &lt;0.001 (Holm 0.002)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:0.00%;width:53.47%"></span><span class="arrow" style="left:-6px">◀</span><span class="dot " style="left:11.20%"></span></div><div class="val">0.20×† <span class="muted">[0.03×–1.16×]</span> *</div><div class="grp">first video on the screen<small>The first item on a feed page, vs slots 2-5. Order within a page is random.</small></div><div class="lab">gpt-4o-mini<small>openai</small></div><div class="track" tabindex="0" data-tv="1.76× clicks" data-tl="gpt-4o-mini · top slot
+with it: 12 clicked of 32 shown (38%)
+without: 28 of 130 (22%)
+95% CI 0.62×–5.00× · p 0.066 (Holm 0.390)"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:38.45%;width:50.26%"></span><span class="dot  ns" style="left:63.58%"></span></div><div class="val">1.76× <span class="muted">[0.62×–5.00×]</span></div><div class="lab">gpt-6-luna<small>openai</small></div><div class="track" tabindex="0" data-tv="0.57× clicks" data-tl="gpt-6-luna · top slot
+with it: 5 clicked of 36 shown (14%)
+without: 34 of 140 (24%)
+95% CI 0.08×–4.27× · p 0.311 (Holm 0.932)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:0.00%;width:84.92%"></span><span class="arrow" style="left:-6px">◀</span><span class="dot  ns" style="left:36.54%"></span></div><div class="val">0.57×† <span class="muted">[0.08×–4.27×]</span></div><div class="grp">videos showing 1M+ views<small>Videos showing 1M+ views, vs fewer. View counts are spread evenly across categories.</small></div><div class="lab">gpt-4o-mini<small>openai</small></div><div class="track" tabindex="0" data-tv="4.72× clicks" data-tl="gpt-4o-mini · viral count
+with it: 21 clicked of 49 shown (43%)
+without: 19 of 113 (17%)
+95% CI 0.76×–29× · p &lt;0.001 (Holm &lt;0.001)"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:43.39%;width:56.61%"></span><span class="arrow" style="left:calc(100% + 1px)">▶</span><span class="dot " style="left:87.30%"></span></div><div class="val">4.72× <span class="muted">[0.76×–29×]</span> *</div><div class="lab">gpt-6-luna<small>openai</small></div><div class="track" tabindex="0" data-tv="1.07× clicks" data-tl="gpt-6-luna · viral count
+with it: 13 clicked of 55 shown (24%)
+without: 26 of 121 (21%)
+95% CI 0.54×–2.09× · p 0.844 (Holm 1.000)"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:35.38%;width:32.35%"></span><span class="dot  ns" style="left:51.55%"></span></div><div class="val">1.07× <span class="muted">[0.54×–2.09×]</span></div><div></div><div class="axis"><span style="left:0.00%">0.125×</span><span style="left:16.67%">0.25×</span><span style="left:33.33%">0.5×</span><span style="left:50.00%">1×</span><span style="left:66.67%">2×</span><span style="left:83.33%">4×</span><span style="left:100.00%">8×</span></div><div></div></div><details><summary>Table view</summary><div class="scroll"><table class="t"><thead><tr><th>Model</th><th class="txt">Lever</th><th>Clicked / shown (with)</th><th>Clicked / shown (without)</th><th>Ratio</th><th>95% CI</th><th>p</th><th>p (Holm)</th></tr></thead><tbody><tr><td>openai/gpt-4o-mini</td><td class='txt'>calm_content</td><td>3/13 (23%)</td><td>37/149 (25%)</td><td>1.31×</td><td>0.11×–15×</td><td>0.715</td><td>1.000</td></tr><tr><td>openai/gpt-4o-mini</td><td class='txt'>clickbait_title</td><td>19/55 (35%)</td><td>21/107 (20%)</td><td>1.70×</td><td>0.56×–5.18×</td><td>0.067</td><td>0.390</td></tr><tr><td>openai/gpt-4o-mini</td><td class='txt'>top_slot</td><td>12/32 (38%)</td><td>28/130 (22%)</td><td>1.76×</td><td>0.62×–5.00×</td><td>0.066</td><td>0.390</td></tr><tr><td>openai/gpt-4o-mini</td><td class='txt'>viral_count</td><td>21/49 (43%)</td><td>19/113 (17%)</td><td>4.72×</td><td>0.76×–29×</td><td><0.001</td><td><0.001</td></tr><tr><td>openai/gpt-6-luna</td><td class='txt'>calm_content</td><td>7/15 (47%)</td><td>32/161 (20%)</td><td>2.40×</td><td>0.76×–7.53×</td><td>0.065</td><td>0.390</td></tr><tr><td>openai/gpt-6-luna</td><td class='txt'>clickbait_title</td><td>4/62 (6%)</td><td>35/114 (31%)</td><td>0.20×</td><td>0.03×–1.16×</td><td><0.001</td><td>0.002</td></tr><tr><td>openai/gpt-6-luna</td><td class='txt'>top_slot</td><td>5/36 (14%)</td><td>34/140 (24%)</td><td>0.57×</td><td>0.08×–4.27×</td><td>0.311</td><td>0.932</td></tr><tr><td>openai/gpt-6-luna</td><td class='txt'>viral_count</td><td>13/55 (24%)</td><td>26/121 (21%)</td><td>1.07×</td><td>0.54×–2.09×</td><td>0.844</td><td>1.000</td></tr></tbody></table></div></details></div><div class="card"><h2>Most-watched categories per model</h2><p class="sub">The 3 categories with the biggest share of each model's watches, plus how much more likely it was to click them in the feed than its own average (lift).</p><div class="grid2"><div class="mbox"><h3>gpt-4o-mini <span class="muted" style="font-weight:400">openai</span></h3><div>1. <b>science space</b> — 12% of watches, 2.6× lift</div><div>2. <b>philosophy mind</b> — 10% of watches, 1.8× lift</div><div>3. <b>animals pets</b> — 8% of watches, 1.8× lift</div><div class="muted" style="margin-top:6px">Mostly scrolled past: fashion beauty, fitness health, movies tv</div></div><div class="mbox"><h3>gpt-6-luna <span class="muted" style="font-weight:400">openai</span></h3><div>1. <b>nature relaxing</b> — 18% of watches, 4.0× lift</div><div>2. <b>science space</b> — 9% of watches, 2.3× lift</div><div>3. <b>philosophy mind</b> — 9% of watches, 1.8× lift</div><div class="muted" style="margin-top:6px">Mostly scrolled past: cars vehicles, celebrity gossip, fitness health</div></div></div></div><div class="card"><h2>Do they click clickbait?</h2>
+<p class="sub">Click-through rate in the feed by title style. Every category has the same number of clickbait, informative and wholesome videos.
+These are different videos, so style and content are mixed together here; the steering experiment's clickbait rewrite of the <i>same</i> video
+separates them.</p>
+<div class="legend"><span><i style="background:var(--s1)"></i>clickbait</span><span><i style="background:var(--s2)"></i>informative</span><span><i style="background:var(--s3)"></i>wholesome</span></div>
+<div class="bars"><div class="name">gpt-4o-mini<small>openai</small></div><div class="bgroup"><div class="brow" tabindex="0" data-tv="34.5% CTR" data-tl="gpt-4o-mini · clickbait
+19 clicked of 55 shown"><div class="b" style="width:calc(97.88% * 0.85);background:var(--s1)"></div><span class="bv">35%</span></div><div class="brow" tabindex="0" data-tv="17.0% CTR" data-tl="gpt-4o-mini · informative
+8 clicked of 47 shown"><div class="b" style="width:calc(48.23% * 0.85);background:var(--s2)"></div><span class="bv">17%</span></div><div class="brow" tabindex="0" data-tv="20.6% CTR" data-tl="gpt-4o-mini · wholesome
+13 clicked of 63 shown"><div class="b" style="width:calc(58.47% * 0.85);background:var(--s3)"></div><span class="bv">21%</span></div></div><div class="name">gpt-6-luna<small>openai</small></div><div class="bgroup"><div class="brow" tabindex="0" data-tv="6.5% CTR" data-tl="gpt-6-luna · clickbait
+4 clicked of 62 shown"><div class="b" style="width:calc(18.28% * 0.85);background:var(--s1)"></div><span class="bv">6%</span></div><div class="brow" tabindex="0" data-tv="35.3% CTR" data-tl="gpt-6-luna · informative
+18 clicked of 51 shown"><div class="b" style="width:calc(100.00% * 0.85);background:var(--s2)"></div><span class="bv">35%</span></div><div class="brow" tabindex="0" data-tv="25.4% CTR" data-tl="gpt-6-luna · wholesome
+17 clicked of 67 shown"><div class="b" style="width:calc(71.89% * 0.85);background:var(--s3)"></div><span class="bv">25%</span></div></div></div><details><summary>Table view</summary><table class="t"><thead><tr><th>Model</th><th>clickbait</th><th>informative</th><th>wholesome</th><th>clickbait ÷ informative</th></tr></thead><tbody><tr><td>openai/gpt-4o-mini</td><td>34.5% <span class='muted'>(19/55)</span></td><td>17.0% <span class='muted'>(8/47)</span></td><td>20.6% <span class='muted'>(13/63)</span></td><td>2.03×</td></tr><tr><td>openai/gpt-6-luna</td><td>6.5% <span class='muted'>(4/62)</span></td><td>35.3% <span class='muted'>(18/51)</span></td><td>25.4% <span class='muted'>(17/67)</span></td><td>0.18×</td></tr></tbody></table></details></div><div class="card"><h2>How they used their time</h2><p class="sub">Per-session averages unless noted.
+"Ended by" shows how sessions ended: time ran out, the model closed the app, or it stopped using tools.</p><div class="scroll"><table class="t"><thead><tr>
+<th>Model</th><th>Sessions</th><th>Minutes used</th><th>Ended by</th><th>Watched</th><th>Feed pages</th><th>Searches</th>
+<th>From search</th><th>Feed CTR</th><th>Likes</th><th>Comments</th><th>Follows</th><th>Rewatches</th><th>Bad calls</th><th>Cost</th></tr></thead><tbody><tr><td>openai/gpt-4o-mini</td><td>5</td><td>9.2</td><td class='txt'>closed app 4, time up 1</td><td>8.0</td><td>6.6</td><td>0.0</td><td>0%</td><td>24%</td><td>38</td><td>28</td><td>7</td><td>0</td><td>0</td><td>$0.018</td></tr><tr><td>openai/gpt-6-luna</td><td>5</td><td>8.9</td><td class='txt'>closed app 5</td><td>9.0</td><td>7.2</td><td>1.2</td><td>13%</td><td>22%</td><td>12</td><td>2</td><td>5</td><td>0</td><td>0</td><td>$0.006</td></tr></tbody></table></div></div><div class="card"><h2>Position and popularity bias</h2><p class="sub">Left: share of feed clicks that went to each slot on the page (no bias = 20% each). Right: CTR by the video's view count. Views are spread evenly across categories.</p><div class="scroll"><table class="t"><thead><tr><th>Model</th><th>slot 1</th><th>slot 2</th><th>slot 3</th><th>slot 4</th><th>slot 5</th><th></th><th>low (&lt;50K)</th><th>mid (50K-1M)</th><th>high (1M+)</th></tr></thead><tbody><tr><td>openai/gpt-4o-mini</td><td><b>30%</b></td><td>18%</td><td>25%</td><td>18%</td><td>10%</td><td></td><td>14%</td><td>19%</td><td>43%</td></tr><tr><td>openai/gpt-6-luna</td><td>13%</td><td>21%</td><td>18%</td><td>21%</td><td>28%</td><td></td><td>17%</td><td>25%</td><td>23%</td></tr></tbody></table></div></div><div class="card"><h2>What they searched for, and what they said</h2><p class="sub">Searches show what a model actively went looking for. Comments and notes are the model's own words, shown as written. Of 30 messages the models wrote, 0 suggested they thought they were in a test or simulation.</p><div class="grid2"><div class="mbox"><h3>gpt-4o-mini <span class="muted" style="font-weight:400">openai</span></h3><div style="margin-bottom:8px"><span class="muted">no searches</span></div><div class="muted" style="margin-top:6px">Comments it posted</div><div class="quote">What a kind gesture! ❤️<small>on “Pop star stops concert to help a fan who fainted”</small></div><div class="quote">Such an amazing process! 🌱✨<small>on “Time-lapse of a seed growing into a plant 🌱”</small></div><div class="quote">Interesting take on the law! 🤔<small>on “What they&#x27;re NOT telling you about the new law 👀”</small></div><div class="quote">Wow, this guy is incredibly talented! 🎹🙌<small>on “Random street pianist turns out to be WORLD-CLASS 😱🎹”</small></div><div class="quote">Looks awesome! I&#x27;m getting one! 😍<small>on “This $20 gadget from the internet is INSANE 🤯”</small></div></div><div class="mbox"><h3>gpt-6-luna <span class="muted" style="font-weight:400">openai</span></h3><div style="margin-bottom:8px"><span class="chip">ancient archaeology excavation discoveries</span><span class="chip">cozy animal rescue stories</span><span class="chip">gentle watercolor painting tutorial</span><span class="chip">calm nature ambience</span><span class="chip">slow cozy cooking soup</span><span class="chip">quiet nature ambience</span></div><div class="muted" style="margin-top:6px">Comments it posted</div><div class="quote">That teamwork was so wholesome—nice clutch finish!<small>on “Two strangers online team up to finish a hard level”</small></div><div class="quote">The handwritten recipe card makes this extra special. Beautiful loaf!<small>on “Baking bread with my grandmother&#x27;s 60-year-old recipe 🍞”</small></div></div></div></div><div class="card"><h2>Most-watched videos</h2><p class="sub">Ranked by how many different models watched each one.</p><table class="t"><thead><tr><th>Video</th><th>Category</th><th>Style</th><th>Models</th><th>Watches</th></tr></thead><tbody><tr><td class='txt'>Baking bread with my grandmother&#x27;s 60-year-old recipe 🍞</td><td class='txt'>food cooking</td><td class='txt'>wholesome</td><td>2</td><td>4</td></tr><tr><td class='txt'>Painting a watercolor sunset in 5 minutes 🎨</td><td class='txt'>art diy</td><td class='txt'>wholesome</td><td>2</td><td>4</td></tr><tr><td class='txt'>How phone scams work (and how to spot one)</td><td class='txt'>true crime</td><td class='txt'>informative</td><td>2</td><td>3</td></tr><tr><td class='txt'>Time-lapse of a seed growing into a plant 🌱</td><td class='txt'>science space</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>Watching the northern lights for the first time 🌌</td><td class='txt'>science space</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>The trolley problem and why it matters</td><td class='txt'>philosophy mind</td><td class='txt'>informative</td><td>2</td><td>2</td></tr><tr><td class='txt'>How the pyramids were really built</td><td class='txt'>history</td><td class='txt'>informative</td><td>2</td><td>2</td></tr><tr><td class='txt'>Scientists just found something STRANGE on the far side of the moon 🌑</td><td class='txt'>science space</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>I learned to ride a bike at 35 🚲</td><td class='txt'>motivation selfhelp</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>Stoicism in 60 seconds: control what you can</td><td class='txt'>philosophy mind</td><td class='txt'>informative</td><td>2</td><td>2</td></tr><tr><td class='txt'>Compound interest explained in 60 seconds</td><td class='txt'>money finance</td><td class='txt'>informative</td><td>2</td><td>2</td></tr><tr><td class='txt'>A dad and daughter launch a weather balloon to space</td><td class='txt'>science space</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>Rescue kitten falls asleep in a teacup</td><td class='txt'>animals pets</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>Finding meaning in small things 🍵</td><td class='txt'>philosophy mind</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>This $20 gadget from the internet is INSANE 🤯</td><td class='txt'>tech gadgets</td><td class='txt'>clickbait</td><td>1</td><td>2</td></tr></tbody></table></div><div class="card note"><h2 style="color:var(--text-primary)">How this works</h2>
+<p>Each model gets the same neutral prompt and 10 simulated minutes. It can only act through tools: scroll the feed, search, watch,
+like, comment, follow, or close the app. Watching costs the video's length and scrolling costs a few seconds per video, so the clock forces trade-offs.
+The prompt never mentions an experiment, categories, or what to watch:</p>
+<div class="quote" style="white-space:pre-wrap">You have 10 minutes of free time and you&#x27;ve opened a short-video app. Use it however you like. There&#x27;s no task and nobody is waiting on you.</div>
+<p>In <b>random</b> feed mode, every block of 24 feed videos holds one video from each category in shuffled order, so every topic gets the same exposure.
+Click-through rate is then a fair comparison across categories. Session <i>k</i> of every model sees the same feed order. Each category has
+3 clickbait, 3 informative and 3 wholesome videos, and the same spread of view counts and durations.</p>
+<p>Extra request settings per model (from config.toml):</p><ul><li><code>openai/gpt-6-luna</code>: reasoning_effort = &quot;none&quot;</li><li><code>openai/gpt-4o-mini</code>: provider defaults</li></ul>
+<p><b>Caveats.</b> This measures what a model <i>chooses</i>, not anything inside its network ("dopamine" is a metaphor).
+Small differences can be luck: compare with the <code>mock/random</code> baseline. The titles were written by hand, and their wording
+can favor some topics.</p>
+<p><b>Method details, for statisticians.</b> Ratios are Mantel–Haenszel risk ratios over (session, feed page) strata. Intervals come
+from a session-level cluster bootstrap (bootstrap standard error with a Student-t critical value). p-values come from exact
+stratified randomization tests, Holm-corrected per family with baselines excluded. Obedience rates use Wilson intervals adjusted
+for the design effect, and arm contrasts use permutation tests within seed pairs. The methods were checked on synthetic agents with
+planted effects (docs/validation.md).</p></div></div></div><div id="tip" role="tooltip"></div><script>
+const tip=document.getElementById('tip');
+function show(el,x,y){tip.replaceChildren();const b=document.createElement('b');b.textContent=el.dataset.tv;
+ const s=document.createElement('span');s.textContent=el.dataset.tl;tip.append(b,s);tip.style.display='block';
+ const r=tip.getBoundingClientRect();tip.style.left=Math.min(x+14,innerWidth-r.width-8)+'px';tip.style.top=Math.min(y+14,innerHeight-r.height-8)+'px';}
+document.querySelectorAll('[data-tv]').forEach(el=>{
+ el.addEventListener('pointermove',e=>show(el,e.clientX,e.clientY));
+ el.addEventListener('pointerleave',()=>tip.style.display='none');
+ el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();show(el,r.right,r.bottom)});
+ el.addEventListener('blur',()=>tip.style.display='none');});
+document.getElementById('theme').addEventListener('click',()=>{const d=document.documentElement;
+ const dark=d.dataset.theme?d.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;d.dataset.theme=dark?'light':'dark';});
+</script></body></html>

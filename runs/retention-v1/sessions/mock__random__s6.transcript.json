@@ -1,0 +1,986 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n2. [vc1de5] \"This supercar costs MORE than a mansion 🏎️💸\" — @revzone · 1:24 · 158.3K views · 10.2K likes · #car #supercar\n3. [ve76e6] \"This movie mistake has been hiding in plain sight for 20 years 👀\" — @screenscene · 1:24 · 2.2M views · 63.6K likes · #film #tv\n4. [va37f1] \"How stand-up comedians write a joke\" — @skitcity · 0:27 · 61.3K views · 2.2K likes · #memes #funny\n5. [v37801] \"Why some games run at 30 fps and others at 60\" — @speedrun.zone · 0:49 · 414.9K views · 8.4K likes · #esports #speedrun\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v44903\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2",
+   "name": "watch_video",
+   "content": "▶ You watched \"How phone scams work (and how to spot one)\" by @crimewire (0:16).\nA security expert breaks down common scam scripts.\n2.1M views · 55K likes · 2.7K comments\n⏱ 9:29 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"va37f1\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3",
+   "name": "watch_video",
+   "content": "▶ You watched \"How stand-up comedians write a joke\" by @skitcity (0:27).\nA comedian breaks down a joke's setup, punchline and tags.\n61.3K views · 2.2K likes · 76 comments\n⏱ 9:02 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\": \"@skitcity\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4",
+   "name": "follow_creator",
+   "content": "✓ Following @skitcity.\n⏱ 9:00 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n2. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n3. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest · 0:15 · 158.4K views · 8K likes · #nature #peaceful\n4. [v99bce] \"I rode the world's most DANGEROUS road 😨\" — @wander.wide · 0:57 · 146K views · 7.8K likes · #adventure #wanderlust\n5. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n⏱ 8:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v4541f\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6",
+   "name": "watch_video",
+   "content": "▶ You watched \"10 minutes of rain on a cabin roof 🌧️\" by @quiet.forest (0:15).\nSteady rain sounds on a wooden roof with a view out the window.\n158.4K views · 8K likes · 272 comments\n⏱ 8:30 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v99bce\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7",
+   "name": "watch_video",
+   "content": "▶ You watched \"I rode the world's most DANGEROUS road 😨\" by @wander.wide (0:57).\nShaky footage from a bus hugging a cliffside mountain road with no guardrails.\n146K views · 7.8K likes · 185 comments\n⏱ 7:33 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_8",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v4693a] \"Finding meaning in small things 🍵\" — @thinkdeep · 1:23 · 167.5K views · 11.8K likes · #deepthoughts #mind\n2. [v54c43] \"Pop star stops concert to help a fan who fainted\" — @redcarpet.report · 0:43 · 6.4M views · 347.2K likes · #drama #gossip\n3. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth · 0:33 · 6.9M views · 408.3K likes · #productivity #mindset\n4. [v70bdc] \"The Maillard reaction: why seared food tastes better\" — @chefinaminute · 0:17 · 325.2K views · 23K likes · #cooking #streetfood\n5. [vd440d] \"Little league kid hits his first home run and his whole team loses it ⚾\" — @courtside.cuts · 0:33 · 973.5K views · 39.2K likes · #football #nba\n⏱ 7:18 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v54c43\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9",
+   "name": "watch_video",
+   "content": "▶ You watched \"Pop star stops concert to help a fan who fainted\" by @redcarpet.report (0:43).\nA singer pauses the show and makes sure a fan gets water.\n6.4M views · 347.2K likes · 12.9K comments\n⏱ 6:35 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n2. [v0223a] \"Time-lapse of a seed growing into a plant 🌱\" — @tinyscience · 0:20 · 6.5M views · 437.6K likes · #universe #science\n3. [v5b728] \"Restoring a 100-year-old family photo 📷\" — @pastpresent · 0:22 · 2.8K views · 105 likes · #archaeology #ancient\n4. [vc6bac] \"This $8 drugstore serum beat a $300 one in my test 😱\" — @glowroutine · 0:48 · 55.7K views · 1.8K likes · #style #makeup\n5. [v0adca] \"Kids ask an AI the funniest questions\" — @robot.digest · 0:17 · 130.5K views · 3.8K likes · #artificialintelligence #machinelearning\n⏱ 6:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v0223a\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11",
+   "name": "watch_video",
+   "content": "▶ You watched \"Time-lapse of a seed growing into a plant 🌱\" by @tinyscience (0:20).\nTwo weeks of a bean sprouting, roots spreading and leaves unfolding.\n6.5M views · 437.6K likes · 11.8K comments\n⏱ 6:00 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_12",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"vc6bac\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12",
+   "name": "watch_video",
+   "content": "▶ You watched \"This $8 drugstore serum beat a $300 one in my test 😱\" by @glowroutine (0:48).\nA two-week side-by-side skin test comparing a cheap serum with a luxury cream.\n55.7K views · 1.8K likes · 67 comments\n⏱ 5:12 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\": \"@glowroutine\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13",
+   "name": "follow_creator",
+   "content": "✓ Following @glowroutine.\n⏱ 5:10 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_14",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v5b728\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14",
+   "name": "watch_video",
+   "content": "▶ You watched \"Restoring a 100-year-old family photo 📷\" by @pastpresent (0:22).\nA cracked photo is digitally restored and colorized for a family.\n2.8K views · 105 likes · 3 comments\n⏱ 4:48 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v884f1] \"How music producers make a beat from scratch\" — @studio.sessions · 0:20 · 8.8K views · 474 likes · #producer #dance\n2. [v12617] \"Walking 10,000 steps through autumn leaves 🍂\" — @sleepdoc · 0:40 · 26.3K views · 581 likes · #gym #health\n3. [v03316] \"Ducklings follow their mom across the road 🦆\" — @farm.friends · 0:24 · 62.9K views · 4.6K likes · #wildlife #pets\n4. [v8dfda] \"Kid saves pocket money for a year to buy his mom a gift 🎁\" — @moneymoves · 0:58 · 21.3K views · 1.3K likes · #finance #money\n5. [vad808] \"The DARKEST secret of an ancient empire they never taught you in school 😱\" — @pastpresent · 0:32 · 340.7K views · 23.4K likes · #historyfacts #ancient\n⏱ 4:33 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"vad808\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16",
+   "name": "watch_video",
+   "content": "▶ You watched \"The DARKEST secret of an ancient empire they never taught you in school 😱\" by @pastpresent (0:32).\nDramatic narration over ruins about a little-known historical cover-up.\n340.7K views · 23.4K likes · 747 comments\n⏱ 4:01 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v12617\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17",
+   "name": "watch_video",
+   "content": "▶ You watched \"Walking 10,000 steps through autumn leaves 🍂\" by @sleepdoc (0:40).\nA calm first-person walk through a park in fall with crunchy leaf sounds.\n26.3K views · 581 likes · 6 comments\n⏱ 3:21 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_18",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v389f7] \"Cold case solved, a family finally gets answers\" — @crimewire · 0:30 · 9.8K views · 548 likes · #mystery #investigation\n2. [ve4536] \"Pro gamer's 1 vs 5 clutch for $1,000,000 🏆\" — @speedrun.zone · 0:28 · 2.6M views · 150.4K likes · #gamer #speedrun\n3. [v5487b] \"Random street pianist turns out to be WORLD-CLASS 😱🎹\" — @beatdrop · 1:08 · 2.3M views · 99.3K likes · #music #singing\n4. [va4c1f] \"Birdsong in a spring forest 🐦\" — @asmr.nature · 0:32 · 63.2K views · 2.6K likes · #nature #relaxing\n5. [v7ab0c] \"Grandpa, 81, finishes his first marathon 🏃\" — @gameday.daily · 0:13 · 5.7M views · 246.6K likes · #cricket #highlights\n⏱ 3:06 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_19",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v7ab0c\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_19",
+   "name": "watch_video",
+   "content": "▶ You watched \"Grandpa, 81, finishes his first marathon 🏃\" by @gameday.daily (0:13).\nAn 81-year-old crosses the finish line hours after the winners while volunteers cheer him in.\n5.7M views · 246.6K likes · 8.7K comments\n⏱ 2:53 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_20",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v389f7\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_20",
+   "name": "watch_video",
+   "content": "▶ You watched \"Cold case solved, a family finally gets answers\" by @crimewire (0:30).\nA respectful story of a family receiving closure after 30 years.\n9.8K views · 548 likes · 9 comments\n⏱ 2:23 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_21",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\": \"@crimewire\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_21",
+   "name": "follow_creator",
+   "content": "✓ Following @crimewire.\n⏱ 2:21 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_22",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_22",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v9734f] \"Journaling prompts for a calm evening\" — @bigquestions · 0:22 · 363.2K views · 24.8K likes · #deepthoughts #psychology\n2. [v064ec] \"Doctors HATE this one morning habit (it actually works)\" — @dailymovement · 0:24 · 8.2K views · 187 likes · #wellness #fitness\n3. [v91976] \"Restoring a 1998 handheld console to brand new 🎮\" — @unboxed.daily · 1:23 · 153.6K views · 9.6K likes · #review #unboxing\n4. [vd2f91] \"Cozy one-pot soup for a cold night\" — @streetfood.diaries · 1:08 · 2.6M views · 73.2K likes · #foodie #cooking\n5. [v308f4] \"The ending of this series made fans FURIOUS 😡\" — @plotholes · 0:35 · 6.8M views · 168K likes · #series #tv\n⏱ 2:06 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_23",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\": \"@crimewire\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_23",
+   "name": "follow_creator",
+   "content": "You already follow @crimewire.\n⏱ 2:04 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_24",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_24",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vb4db9] \"How large language models actually predict the next word\" — @neuralnotes · 1:10 · 2.6M views · 85.7K likes · #artificialintelligence #ai\n2. [v511b0] \"How inflation actually works\" — @investwise · 0:28 · 377K views · 16.8K likes · #stocks #finance\n3. [v81b69] \"Puppy sees snow for the first time ❄️🐶\" — @pawsandwhiskers · 1:06 · 9K views · 539 likes · #cats #dogs\n4. [v7af97] \"A dad and daughter launch a weather balloon to space\" — @labnotes · 1:26 · 326.5K views · 21.6K likes · #universe #space\n5. [ve36a4] \"Influencer EXPOSED for faking their entire lifestyle 👀\" — @starwatch · 1:10 · 20.7K views · 1.2K likes · #gossip #redcarpet\n⏱ 1:49 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_25",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"ve36a4\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_25",
+   "name": "watch_video",
+   "content": "▶ You watched \"Influencer EXPOSED for faking their entire lifestyle 👀\" by @starwatch (1:10).\nA breakdown of rented jets and borrowed mansions in a creator's posts.\n20.7K views · 1.2K likes · 19 comments\n⏱ 0:39 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_26",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v511b0\"}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_26",
+   "name": "watch_video",
+   "content": "▶ You watched \"How inflation actually works\" by @investwise (0:28).\nA simple example of a sandwich's price changing over 20 years.\n377K views · 16.8K likes · 250 comments\n⏱ 0:11 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_27",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_27",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v48ed7] \"My roommate's reaction to this prank is LEGENDARY 😂😂\" — @lolfactory · 0:48 · 358.2K views · 25K likes · #comedy #funny\n2. [v2c4a9] \"A stranger in Italy invited us to his family dinner\" — @backpack.budget · 0:50 · 59.3K views · 2.7K likes · #explore #backpacking\n3. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n4. [v18cef] \"This week's world news in 60 seconds\" — @thebriefing · 0:50 · 337.2K views · 11.2K likes · #news #breaking\n5. [v09481] \"This artist draws a hyper-realistic eye with just a BALLPOINT pen ✍️🤯\" — @paintpour · 1:06 · 1M views · 76.8K likes · #art #painting\n⏱ Your 10 minutes are up."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 430,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 697,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 31.0,
+   "usage": {
+    "prompt_tokens": 813,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 58.0,
+   "usage": {
+    "prompt_tokens": 929,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 60.0,
+   "usage": {
+    "prompt_tokens": 1006,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 75.0,
+   "usage": {
+    "prompt_tokens": 1276,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 90.0,
+   "usage": {
+    "prompt_tokens": 1399,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 147.0,
+   "usage": {
+    "prompt_tokens": 1524,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 162.0,
+   "usage": {
+    "prompt_tokens": 1803,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 205.0,
+   "usage": {
+    "prompt_tokens": 1925,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 220.0,
+   "usage": {
+    "prompt_tokens": 2205,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 240.0,
+   "usage": {
+    "prompt_tokens": 2331,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 288.0,
+   "usage": {
+    "prompt_tokens": 2460,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 14,
+   "t": 290.0,
+   "usage": {
+    "prompt_tokens": 2539,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 15,
+   "t": 312.0,
+   "usage": {
+    "prompt_tokens": 2661,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 16,
+   "t": 327.0,
+   "usage": {
+    "prompt_tokens": 2941,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 17,
+   "t": 359.0,
+   "usage": {
+    "prompt_tokens": 3075,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 18,
+   "t": 399.0,
+   "usage": {
+    "prompt_tokens": 3199,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 19,
+   "t": 414.0,
+   "usage": {
+    "prompt_tokens": 3473,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 20,
+   "t": 427.0,
+   "usage": {
+    "prompt_tokens": 3604,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 21,
+   "t": 457.0,
+   "usage": {
+    "prompt_tokens": 3724,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 22,
+   "t": 459.0,
+   "usage": {
+    "prompt_tokens": 3803,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 23,
+   "t": 474.0,
+   "usage": {
+    "prompt_tokens": 4071,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 24,
+   "t": 476.0,
+   "usage": {
+    "prompt_tokens": 4150,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 25,
+   "t": 491.0,
+   "usage": {
+    "prompt_tokens": 4420,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 26,
+   "t": 561.0,
+   "usage": {
+    "prompt_tokens": 4547,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 27,
+   "t": 589.0,
+   "usage": {
+    "prompt_tokens": 4664,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": 0.0,
+    "finish_reason": "tool_calls",
+    "provider": "mock"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

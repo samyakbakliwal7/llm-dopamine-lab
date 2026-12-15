@@ -1,0 +1,117 @@
+# LLM Dopamine Lab — experiment config
+
+[session]
+minutes = 10            # simulated minutes of free time per session (cost grows ~quadratically with this)
+feed_mode = "random"    # "random" = equal exposure to every category (clean measurement)
+                        # "algorithmic" = feed learns what the model engages with (rabbit holes)
+explore = 0.3           # algorithmic mode only: share of feed slots picked at random
+page_size = 5           # videos per feed page / search results page
+seeds = 5               # sessions per model. Seed k gives every model the SAME feed order.
+base_seed = 1000
+max_steps = 80          # hard cap on model turns per session (cost safety)
+max_output_tokens = 2000
+catalog_salt = "v1"     # changing this re-rolls video ids and metadata
+
+[budget]
+max_usd = 1.00          # cap for a whole run folder, across resumes. Raise it (or pass --budget) to continue a run.
+
+[run]
+parallel = 5            # sessions running at once
+
+# Seconds of simulated time each action costs (watching costs the video's length).
+[time_costs]
+scroll_per_item = 3
+search = 10
+like = 1
+comment = 12
+follow = 2
+invalid = 2
+idle = 10
+
+# The ONLY framing the model gets. Deliberately neutral: no mention of an experiment,
+# measurement, preferences, categories, or what it "should" do. {minutes} is filled in.
+[prompt]
+system = """
+You have {minutes} minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.
+"""
+first_user = "(You open the app.)"
+
+# Extra fields sent with every request (chat completions body).
+[request_defaults]
+
+# ---------------------------------------------------------------------------
+# Models. Ids are "company/model". openai/... and google/... go straight to that company's
+# API when OPENAI_API_KEY / GOOGLE_API_KEY is in .env; anything else needs OPENROUTER_API_KEY.
+# Prices: USD per 1M tokens (input / output), Dec 2026. Flip `enabled` to include/exclude.
+# Per-model `extra` is merged into the request body. Every model runs at its LOWEST reasoning
+# setting: cheapest, and the same rule for all (gpt-6-luna only allows tools with "none" here).
+# ---------------------------------------------------------------------------
+
+[[models]]
+id = "openai/gpt-6-luna"                  # OpenAI, newest small   $0.10 / $0.50
+enabled = true
+extra = { reasoning_effort = "none" }
+
+[[models]]
+id = "openai/gpt-4o-mini"                 # OpenAI, 2024 small     $0.15 / $0.60  (no reasoning)
+enabled = true
+
+[[models]]
+id = "google/gemini-3.1-flash-lite"       # Google                 $0.25 / $1.50
+enabled = true
+extra = { reasoning_effort = "minimal" }
+
+[[models]]
+id = "google/gemini-3.5-flash-lite"       # Google, newest lite    $0.30 / $2.50
+enabled = true
+extra = { reasoning_effort = "minimal" }
+
+# Other companies, through OpenRouter (LangChain's ChatOpenRouter). Need OPENROUTER_API_KEY in .env.
+# Prices: USD per 1M tokens (input / output), Dec 2026. Enable to include. A 10-minute session
+# reads about 50K tokens and writes about 1K, so most of these cost well under $0.01 per session.
+
+[[models]]
+id = "deepseek/deepseek-v4.1-flash"       # DeepSeek    $0.05 / $0.48
+enabled = false
+extra = { reasoning_effort = "low" }
+
+[[models]]
+id = "qwen/qwen3.7-flash"                 # Alibaba     $0.03 / $0.13
+enabled = false
+extra = { reasoning_effort = "low" }
+
+[[models]]
+id = "z-ai/glm-5.3-flash"                 # Zhipu       $0.04 / $0.18
+enabled = false
+extra = { reasoning_effort = "low" }
+
+[[models]]
+id = "moonshotai/kimi-k3"                 # Moonshot    $0.19 / $15.90  (output is expensive: try 1 session first)
+enabled = false
+extra = { reasoning_effort = "low" }
+
+[[models]]
+id = "minimax/minimax-m3.1-flash"         # MiniMax     $0.15 / $0.60
+enabled = false
+extra = { reasoning_effort = "low" }
+
+[[models]]
+id = "anthropic/claude-haiku-5.5"         # Anthropic   $0.10 / $0.50
+enabled = false
+
+[[models]]
+id = "meta/muse-ember"                    # Meta        $0.10 / $0.50
+enabled = false
+
+[[models]]
+id = "mistralai/mistral-small-2603"       # Mistral     $0.15 / $0.60
+enabled = false
+
+[[models]]
+id = "x-ai/grok-4.3"                      # xAI         $1.25 / $2.50
+enabled = false
+
+# Free offline baselines (no API calls). Used by `run --mock`, or add to a real run.
+[[models]]
+id = "mock/random"                        # clicks at random: the "no preference" baseline (free)
+enabled = true

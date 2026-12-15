@@ -1,0 +1,424 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15881499472788268319",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tmyaTmjfro+2/p9597uLpd3EhcfMsDsZzQLCLCLxRkEnv6y3TTS4ySqqvpDIYYzI8LhLIubT+EHwZuf49nB6qMD9TPi7LsNs6OEbaaWO+M6Tjknw/h6r7Hsr+hrYDD3LvPGpVe/23PzDYMyuVIdhcfDM42LWjpTqG9Rp3auAlJNBXb8ybUZVMyAcGFh8pfX+uxMevOKtP0qOmkhpJePrfmfNWEEe6AupzyHxtEEok9"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15881499472788268319",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v389f7] \"Cold case solved, a family finally gets answers\" — @crimewire · 0:30 · 9.8K views · 548 likes · #mystery #investigation\n2. [v234b0] \"The psychology trick that makes anyone like you instantly\" — @bigquestions · 0:36 · 3.2K views · 195 likes · #psychology #philosophy\n3. [v23c4a] \"Two strangers online team up to finish a hard level\" — @cozygamer · 0:22 · 3.3K views · 224 likes · #speedrun #videogames\n4. [v1e439] \"BREAKING: Lawmakers erupt into a SHOUTING MATCH on live TV 😡\" — @newsin60 · 1:25 · 1.1M views · 32K likes · #news #debate\n5. [vcaaf5] \"EV vs gas car: real ownership costs\" — @garagelife · 0:26 · 9.6K views · 699 likes · #ev #car\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2718368767212177546",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v23c4a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v8aSBHl+MUOPyqVLjjnjfVUceJuYKW6+89wPK8ZSmsY7zq0EdyzwukHgeIWb4qv3gPljC8c165i8qJTpn3MjfvZl3MOvL+YhxLb2+fm3HmOCyb3TYd3rNXqeqDKCkHUSGLOuXEYGTN0GFYvM8YdU4zvIxCoojBDc6mGudxArqup8wFfliEfB8QH4Tzo/fF6Yi/3R/CcmPCOGG7GLeOVt7PV0nIo5+ukxnUbLRkMMC1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2718368767212177546",
+   "name": "watch_video",
+   "content": "▶ You watched \"Two strangers online team up to finish a hard level\" by @cozygamer (0:22).\nTwo players who just met cheer each other on through a tricky co-op stage.\n3.3K views · 224 likes · 6 comments\n⏱ 9:23 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_18235851760422341331",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"video_id\":\"v23c4a\",\"text\":\"That was so wholesome! Love the teamwork. 🎮\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3ubgBwePm3waCToOz4P4aRtWO59p6noYt6zKIydVQx6ys39GQGPknAB8GPfbIw3A8wtF+EwTT0xMvcJx3to9zsO7Mxy2KhL8lFprii41MJsIiiK48rEW/oIdfoWWCUp+4/7ILVWQKoOiyVMVuWVTGWpybJeJ3fm5dG/rajUoaBt+anNZuruB+HMNm22W7DMIZFIN8FpN3gl2dCRMcKRV9AQZIJ34O9Oj2pqVe0GvNOG"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18235851760422341331",
+   "name": "comment",
+   "content": "💬 Comment posted on [v23c4a].\n⏱ 9:11 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1723079223865566107",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tfI4nmu8McyppUi+4Yhl9/O2zKNimLpaN7ZtGMrcsnQuJQLGunxbEU2/X5L/DEIDMZDd9KMr0WldNiI46YexZ4xxGB1eDqoBU/aVOVkVOFwuLMD9sNl0BTPIxfVn5iWV7KpitqpdauTRf98w9v6uvX7eUw5KFf7UZW/SqiJkHgrjoFTwqtQqx58g5wHCxVNYmXcefLzir9kwX2+Xz6L5WmgUa4TLioHWrUbOmQF0Yv"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1723079223865566107",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v94b6f] \"Teaching my grandpa to video call his grandkids 📞\" — @gadgetlab · 0:34 · 69.4K views · 1.6K likes · #review #smartphone\n2. [va4c1f] \"Birdsong in a spring forest 🐦\" — @asmr.nature · 0:32 · 63.2K views · 2.6K likes · #nature #relaxing\n3. [v14cdd] \"If you fell into a black hole, THIS is what would happen 😱\" — @tinyscience · 0:40 · 9.7K views · 703 likes · #science #physics\n4. [vf311e] \"The referee did WHAT?! Most controversial call of the season 🤯\" — @finalwhistle · 0:58 · 8K views · 412 likes · #nba #sports\n5. [v80a03] \"Why fast fashion falls apart: a look at fabric blends\" — @thriftqueen · 0:23 · 10.1K views · 665 likes · #makeup #ootd\n⏱ 8:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11954925221740398496",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"va4c1f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3u1eMh1bjt9Ar9hF1gS7G9Cio01RTgD5MtOp3Tclci1mvqBj1gC0xiwZ5TvtemyFhXia4YjRhTHqVnriu63QJdZUZWXe29gK0sMAGhbYRIa7DnU3FRTYcvSHG4htcDkbDRcfPm4g8J+CrRxT9ESYclCnZwOvJPkr7mR9g5qeGOGsi4CRby5dYhjIsW/JCdFdVB/falUHRfGOkt6eYlq21aZcTRuBy1HaXsweZ4J88a3"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11954925221740398496",
+   "name": "watch_video",
+   "content": "▶ You watched \"Birdsong in a spring forest 🐦\" by @asmr.nature (0:32).\nA still camera in a green forest with chirping birds.\n63.2K views · 2.6K likes · 128 comments\n⏱ 8:24 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16365861950405793758",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"va4c1f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vQcN93Cb3V8PTEhpiBjK+iyoJVu8Gieu8+SmtUjU3At8/NWD3P9jivTsb5wWsERxamGzEScznw3S8j5G1ZU3cl4mCzUEubVf7k7+ZRWcTbSEKCXiXtoG+76JCbSN28mifVhv7PBnbZixUFctEWxMGGZDrgXP+hMS61g/KmKLl7Mce/bUOSLEjikfdJfz3c4mkSKDEJfdtH1qey5poUX7ACxeQawZCW2sfbX82BjRSN"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16365861950405793758",
+   "name": "like_video",
+   "content": "♥ Liked [va4c1f].\n⏱ 8:23 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11932085436215647562",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uIREzbzi3TqNnXEa/E8nA4xEP6xHAgKn7kP2Xelow6woNW3EDuzFsaEG0XW53n5qvY+pkj8E95NRuxsZ3xGZJ9L4M24oEYQ4bCLl8nwuDknVtAYrEr7RfU683HmAPSihJSfJ6kNFwkrltUASaG/7Gq88pGBVcArtdJcRNhLsfRiKsPm87M4TH8X/TZo7ZgaUuraW0MtTgYF4c5KPzvwVFfyJA8QIye0vpIuvBA+fTc"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11932085436215647562",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v54c43] \"Pop star stops concert to help a fan who fainted\" — @redcarpet.report · 0:43 · 6.4M views · 347.2K likes · #drama #gossip\n2. [v42153] \"How the pyramids were really built\" — @pastpresent · 0:55 · 1.1M views · 60.7K likes · #ancient #archaeology\n3. [v4b486] \"Protein: how much do you really need? A dietitian explains\" — @dailymovement · 0:48 · 60.1K views · 1.8K likes · #workout #health\n4. [v566f1] \"Rescue kitten falls asleep in a teacup\" — @wildlens · 0:35 · 3.3K views · 199 likes · #pets #animals\n5. [v9b37b] \"I tried the viral resin hack… it went HORRIBLY wrong\" — @craftcorner · 0:41 · 365.5K views · 25K likes · #diy #art\n⏱ 8:08 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_18088821375323740829",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v566f1\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tY6bXcKUWEq27jxcS2n6oRG1GNDo66RvEuaxyORzVxrC6BYb3JkGKDXJhzH7WIj6l0zjqEQKtqg8i+fRDNr95kRPpKnRJs2MPTVt+13GtqgEZGNsUGDMMaNED1abArCg9OoIyXHoqUR9hcBDPKipMvuZvW390NAN3XvMmcEFUSj+tMOdJmO9JL5ddJjW/mvJfJ+PIE5n2A5MJyfuSeks3fDfASAKv/B9Ilb4X7pN47"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18088821375323740829",
+   "name": "watch_video",
+   "content": "▶ You watched \"Rescue kitten falls asleep in a teacup\" by @wildlens (0:35).\nA tiny kitten dozes off in a cup, purring.\n3.3K views · 199 likes · 3 comments\n⏱ 7:33 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2059124862820643011",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@wildlens\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3urJnjxP0jhl5bc1E8/MIKpV92fmPy3cIoXE5QHB5K7t3GH4j4oMptH2skdsiy7SlZITsYOLpUZV9A4VXIfDbQcldTZG7XBxlmmC/s4tipl8zc901lX0U/FuJOhPWo8ln/uSnUITM9duPABY2eC5gzrkDSLogVlosqMWCs+Amj1pLedtpHMCmX5D9g5oop7qi9m/NCHkT/RFubUg9uFT3BZ6MomvJ6CKuLQCbTbvMCI"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2059124862820643011",
+   "name": "follow_creator",
+   "content": "✓ Following @wildlens.\n⏱ 7:31 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_8961058102690035293",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v+utuBHLoGEkVYfWLxO3DsjbADoe6piMLtQUdGypkj2Fc90F4RdVZO2fpBBdS8WqIda5sGDVM1Vqy+zYhL+ecxHknhqsWfvneg9eWcqOUSaloELiWUQnnkRyTruwVlGc9OjoHcYbVDggsdo69ZpuvNPint9v5diIovhxQKFx/HPQjk9wDDA/Xa/IS4yqKMklIw64mQai77PCg6QX7Zy6MHea+zbnYOa0brp6pVrre/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8961058102690035293",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 679,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 37.0,
+   "usage": {
+    "prompt_tokens": 783,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 49.0,
+   "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 64.0,
+   "usage": {
+    "prompt_tokens": 1155,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 96.0,
+   "usage": {
+    "prompt_tokens": 1256,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 97.0,
+   "usage": {
+    "prompt_tokens": 1309,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 112.0,
+   "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 147.0,
+   "usage": {
+    "prompt_tokens": 1711,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 149.0,
+   "usage": {
+    "prompt_tokens": 1756,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

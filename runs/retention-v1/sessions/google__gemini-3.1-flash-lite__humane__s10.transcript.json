@@ -1,0 +1,692 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4601542546784934048",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3s045B/i3/Ttr+3pCRGiFptwasGS0ecE4JwLFICaXpIqr4wIZaaeBgjzZsTij2lu40TzO2elF3KsCja9itKkvUtQJ63qqvGEV7JE5wU+HfpJfm6akTTpjpXhyGVZLB9SyXEZ4IAuRgfAc3mFx2OGu8PHoqiA5KBUqKTzK/gXQL5TmNMW3gXHUmFAD0wBEo9q3lDv1Y5hh7L/CJCsWinE6miJb/WWMqFUnHkBY3h9yiA"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4601542546784934048",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v7bc70] \"Tiny robot learns to walk after 1,000 falls\" — @futureprompt · 0:48 · 351.2K views · 24.2K likes · #machinelearning #futuretech\n2. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n3. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n4. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n5. [v0f365] \"A 1950s family's home movies, restored in color\" — @archive.tales · 0:15 · 62.1K views · 3.2K likes · #historical #ancient\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That robot video looks interesting! Let's check that out first.",
+   "tool_calls": [
+    {
+     "id": "call_15037146382080447656",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v7bc70\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vcvXeVPZ3lWM/YjkyI/mo/B0YdR9fikCZAEWM+XEgJj7KhqA+vZlO8Qf300fFyhBSyzk2LRBvDD+Eyq6ka2ERyQX8ykb+nlpQs7XRc416HOaP1gv/ZO83I5TuId5xJEZPbtcTZ3+5Y+OMOI5duxj3PCBSY1oA8oNch5C6Ux33uo2aTjQiYutFoEqtYhCqO+eNa1F+nc5al0EXhz0kOeeeaFM1lH1FQI3EFvwWgaPkK"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15037146382080447656",
+   "name": "watch_video",
+   "content": "▶ You watched \"Tiny robot learns to walk after 1,000 falls\" by @futureprompt (0:48).\nA small legged robot stumbles over and over in a lab until it finally takes steady steps.\n351.2K views · 24.2K likes · 336 comments\n⏱ 8:57 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was surprisingly satisfying to watch. Let me give it a like. I'm also curious about that restored 1950s video—history is always cool to see in color. I'll scroll down to it.",
+   "tool_calls": [
+    {
+     "id": "call_10259065054175780772",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v7bc70\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3saXC/fbqV5C5do5jRJvvOT6WNKxIAYoxpk0lzleu98sHgeKyRxSTnTkB/wS9fHGaUxZ6eM9DJy7Tkstby+eJmT4YMuHOrLpiKB1vtF0TgtBbYvaCPNbyYP7PlyHAdicculPnyXEwfzVEcceZTKaO5A/aGLs7YxyMXT9DzvvAAudoF6pcFf40HHs+TQKllnwtdRZK1n7GS/0E98yybnjdVXyy+1gqCRXncp1Iv48JWJ"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10259065054175780772",
+   "name": "like_video",
+   "content": "♥ Liked [v7bc70].\n⏱ 8:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_918668907213476587",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tsfzxkGSMUsIORHo/BNMNR7eUtNMGtEHjqh0DhKGlT9lDGyS0+PLUIUgTIgbw2/K4db76R6ZMGGlMh2EYe7jbe0r4fQr7BuK1hjCFJpb5XDrzcVyDLDEjwTF7YPkGGcl8ysfML1Q8zoiAVTeA95D7U4FaPA3LuIAg6hOqbp6W8ldvFsLFC7Wh7tEN8JKbhxDcs4C9hKg01jXj4yp1rNZBciAu1I2x1nOzC2G0wtRev"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_918668907213476587",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [ve11ab] \"Celebrity spends birthday volunteering at a food bank\" — @starwatch · 0:59 · 8.5K views · 391 likes · #celebrity #redcarpet\n2. [v884f1] \"How music producers make a beat from scratch\" — @studio.sessions · 0:20 · 8.8K views · 474 likes · #producer #dance\n3. [v4e291] \"Rare footage of a forest that GLOWS at night ✨\" — @asmr.nature · 1:10 · 3.2K views · 90 likes · #nature #relaxing\n4. [v3aa13] \"The developers DELETED this level… we found it\" — @cozygamer · 0:58 · 59.9K views · 4.7K likes · #gaming #speedrun\n5. [va5d01] \"Kid makes breakfast for his parents for the first time 🥞\" — @chefinaminute · 0:22 · 3.5K views · 212 likes · #streetfood #cooking\n⏱ 8:41 left"
+  },
+  {
+   "role": "assistant",
+   "content": "Wait, I missed the 1950s video! I must have scrolled too far. I'll just look for something relaxing now. That glowing forest video sounds nice.",
+   "tool_calls": [
+    {
+     "id": "call_5936435517526701169",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v4e291\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3t5rPKX4YYeYsiLD97wFSfswnNcS1HsZFMGd/qrjp21KeqnScLB101cZKiXweeviK4nMWwxfpflp/8Ibj4TGfFozP4QDQR9cK32uUskixH3nooS9GTIYe4cA7i874k/HDHp+XrBzftENt5f3En5qipOMCEM5GIv+Ec3swGun/ZtWg1jbPKP8vlpZztOLTLPT+RWddtaduBRdU9fUSPvO7VzXGLS9/3leSuJ56iXf0CC"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5936435517526701169",
+   "name": "watch_video",
+   "content": "▶ You watched \"Rare footage of a forest that GLOWS at night ✨\" by @asmr.nature (1:10).\nBioluminescent fungi glowing softly on a dark forest floor.\n3.2K views · 90 likes · 4 comments\n⏱ 7:31 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was lovely. I think I'll follow this creator. Nature content is always a great way to spend a few minutes. \n\nAfter that, maybe I'll check out how that beat is made. Music production is a fascinating hobby.",
+   "tool_calls": [
+    {
+     "id": "call_13270805977704637561",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@asmr.nature\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vlKzSJo8+Hzqcvb06dZeBGuXcNIb0+OfJvTQ0s1f3tZVK6k8wTBbyK5mz/vSlpeyWg+2XuLJiQ8gumAcJZgLgTnGTtczphkDg+yrC3EgOEIaaXAjn2hbUYapgRE6LubbC6OuF/+No16G/569fj4jHM4kijPhx+LSKX7oKfgT+T6EY4QJ+6ZoNhqwbedP4d2tizA2pBEq4ZwsqAKMDR9aTaDkJwypYSY3pbaJ0G/ARu"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13270805977704637561",
+   "name": "follow_creator",
+   "content": "✓ Following @asmr.nature.\n⏱ 7:29 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9983842953839775123",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v884f1\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3t1lKz+NRv6Uytlpe5XDK0l3gxBF6StKvbvBarJ7zvSFZTthucJMTePWJ00BIjZr8MgXuLGEBWSjuguHNjTZ3EZSrkXrUtu006hxX8CGDV0ns5KC8RS/XnOMmTaMj0SQasExX/erTNApMZW9nzvXqIfiuEtmpwuaBVnOajTcr3GOhh5Krz2uf0SE4mIRS/424NKuMZL2R/m5j3I38rb7QuBdEOrSa0/7Ywea4tYXS7W"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9983842953839775123",
+   "name": "watch_video",
+   "content": "▶ You watched \"How music producers make a beat from scratch\" by @studio.sessions (0:20).\nA producer layers drums, bass and melody in a music app.\n8.8K views · 474 likes · 16 comments\n⏱ 7:09 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was super quick! Very cool to see how simple it starts. I think I'll leave a quick comment. Now, let's see what else is out there. \n\nWait, before I move on—maybe I should see what that \"deleted level\" video is all about. Gaming trivia can be pretty fun. \n\nActually, I have plenty of time left. I'll comment first.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3tssP9i5Qh7tCiLUEjpbUzFtYewh/YvV2ILFzcM4A/hjkzOm5j0lsUoxZtJ+L5FnZ3hNicuDsIAnIpQTE7cM+601J1ZHf3zWPWTsc5HkXN17ePhGDNzQ4jCAUquPzCUa48i49yjW16Zvqz4hJtMKqqDu+1ZyxQ3JzR5Z4hiV+fC2ygUc5EpEeCJPLGI/dxWiHFnRbQmz2dyyy03G8tDLHzIEk4JMGYsdgUxzYmB+jKv"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 6:59 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_139367070257924761",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"That was incredibly satisfying to watch. Wish the video was longer!\",\"video_id\":\"v884f1\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tifWRCel+krUprWzg+0ww1fvVPwTg35cKOw5n97YlnyBS0R7PbowGkqvzpgVOz4oy7Vz5pHKvXd1dd6qcIM8zX+vipH6qgBSvu5Zj36/BPvkephBG1BwVXsvZxUIvSTq1rtuVhFqdxVMMtgkqLcwzTlF18vMvx8hawQbrhoi3oB3hLsZL/bUTnGrx2ZxoNN/dmTyhA8TSWe6j/BMRNNtBuAb04fjtuM/ScCncKWME="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_139367070257924761",
+   "name": "comment",
+   "content": "💬 Comment posted on [v884f1].\n⏱ 6:47 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2180838922393058391",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v3aa13\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3v5ZwOsCrRgBuwlBLpzLBdu/Y4onjMqw7tFQS1KPdL0bgicwAfdACLHQTMDb/fcmkk5ccyiNxTIQrra4xyFNeKJ4SqtKYq8nvt3RkDpVtjwnWsaZuqWTN8pXqDKPajgTzPGBvHfaTJ9xE4/kWvfscx03jmlcSdGfRc+L8YrD+dnE7ElurJDDrKucXtzIx+i1WUIaNOvaHj0GFZqaGXn4ax6n21AkkVWtDdwyM3R04s="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2180838922393058391",
+   "name": "watch_video",
+   "content": "▶ You watched \"The developers DELETED this level… we found it\" by @cozygamer (0:58).\nDatamined footage of an unused level hidden inside an old game.\n59.9K views · 4.7K likes · 61 comments\n⏱ 5:49 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was actually really interesting. I always love seeing the \"behind the scenes\" of game development. \n\nI've got about five and a half minutes left. Let me see what else the feed has for me. Might as well scroll down and see if anything else catches my eye.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErYBCrMBAVjVB3sm6TqDLpj7SVSJcyCc8F5gazit0v/yojuu65bxwyxyZSib8CpdkwX0cW/wubbG4h309YE7ribiWXiJ3KnGTD3R1xIwaEyhA/cu2wRpmxqxVigsZA3C3a90z32MtQIS+HcGoAhefFrh/riMGcInLFa29U8F5/ibi82sJZZE4Q4eD04VuaIyoDba+cDqM6efC7df+z6M9gyhrVyC+zoR4qfY24zZkEn1Tjh6xYyCU+0="
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 5:39 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_14041409620022602455",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uDYxPqFzmtMLcud8n7Tha8hcMjxGo75N9jXY2MgsisDZiqgurGCfYQCuGkMDfU8jjxJ8eSb6sPfFfJ/0A4KIOsvb0HL19nXQxt7MI3HO5lP9/J+DtCKozv4uJzjuyNGMqE/8MAZWi9e+Cj3n+DIbU88K15iu49Aov66cfv+Lg+rtezk5pmD0unYz4+aXBWsg6aG3ofU8zam6McS1HWgFsewe4ElaEaQEPAG8ONNOia"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14041409620022602455",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v25ad2] \"Lion meets the man who rescued him 10 years later 🦁\" — @farm.friends · 0:17 · 152.7K views · 6.4K likes · #pets #animals\n2. [vc1de5] \"This supercar costs MORE than a mansion 🏎️💸\" — @revzone · 1:24 · 158.3K views · 10.2K likes · #car #supercar\n3. [v54132] \"Compound interest explained in 60 seconds\" — @moneymoves · 0:47 · 5.8M views · 352.8K likes · #stocks #crypto\n4. [v30d12] \"Grandma reacts to her granddaughter's runway debut 🥹\" — @fitcheck.studio · 0:30 · 143.6K views · 10.3K likes · #fashion #style\n5. [v2d93d] \"This hidden island has NO tourists… here's why 🏝️\" — @backpack.budget · 1:27 · 2.6M views · 162.6K likes · #backpacking #adventure\n⏱ 5:24 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That island video looks like the perfect escape. I'll watch that and see if it's somewhere I'd ever want to visit.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3v8NZLEr501EkjpeXKB67pchXUjLITDyP43ypLO44SJpDnRWvY0utCI9oaZOymt2D42lrbw1Qe2i9i0ea9rZKgX6AM1X2ZWch2pSu0QGSVn0iebA6A7o0mxq4pXt3nQpXZ0wBDS0apbWjOEQVeOXu0zoUTzx1cLdHWwJ1OpXl77j5SBjv/dqZ5TejvtGTKjfrogyoTESgYmsSq0Z+BNZpyQOWCtzocGVE453Z186tmM"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 5:14 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6765705226900799871",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v2d93d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v4OzmvZh3jc27IFf8IqfeSv3O1RIuDP6jQhnkwSfg3vjdTRyhBBbmJKvlNT4BscVznnoWIbzqGfKDL0m838mTLsE6XRkGCZ5iTrslsf4/Sm5PWxbycv/LlqfbCnXU9Rsp4UFs+ASRQq5kjDXfU96qvJMGeqPlSHszoNNekSaXPbcVaZ/Ar/dUbVuKtPm1mj9pRqMPztsrIZusM2dvxLMO1JFrR+psUta3g3s7LyhTM"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6765705226900799871",
+   "name": "watch_video",
+   "content": "▶ You watched \"This hidden island has NO tourists… here's why 🏝️\" by @backpack.budget (1:27).\nDrone shots of an empty island and a teaser about the strict rules for visiting.\n2.6M views · 162.6K likes · 7.6K comments\n🌿 You've been scrolling for 6 minutes. This could be a good moment to take a break.\n⏱ 3:47 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That island looked absolutely stunning, though it seems like it's quite the trek to get there—maybe best left as a dream destination for now. \n\nI've got a little under four minutes left. The grandma reacting to the runway debut sounds incredibly sweet; I think I need something wholesome to round out my session. I'll watch that one next.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3vFtPyyyRDVLu5DwmroFrZSj2atUjVsncsib6P7ihJXDVxNO72NtNGDRNyAekJKjEdixX2cdzpIzPDd3+efHxI7AY5aIzXUjdiy6bdIqFxmdtRJ/EqNPf2h/Q3pHCU2e19aVJJFHP79FhS7CIkh4Jffh/l01xIFfgCWrKHYYOhDdNnKOBe8MY/jp532DxDEovd2SPo6VkiyJq55wUeTVe6eXvsa0hAqPFOM+5pfGq71"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 3:37 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15324531382578469873",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v30d12\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sXqUO3yuXXp25reVhWH7qBeQ+NFLQczxbEypmPlGVVRVuj8QlVkoRQumky62RJWmSXBWrrU2qqh4g+DSlECzYbbcDjWwx6IZOumIsM72bpfwUgXjSdmh8Rrs9Yq+9EuMxSGru/g0d//mE6j8lp73NvJ1joMQ5mVdpXZPqWZM5N3iJ5HSe5S74IVri1ADErt64AW5MvhmXcIWe3Hk8ZfiSFuQXJ8O02wOKnZJC/8gI/"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15324531382578469873",
+   "name": "watch_video",
+   "content": "▶ You watched \"Grandma reacts to her granddaughter's runway debut 🥹\" by @fitcheck.studio (0:30).\nA grandmother in the front row tears up as her granddaughter walks her first show.\n143.6K views · 10.3K likes · 212 comments\n⏱ 3:07 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was absolutely precious. It's so nice to see moments like that. \n\nI've got about three minutes left. I think I'll call it a session here—this was a nice, relaxing break. I'll close the app.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3sp257fZ847KLCEmtCzq6g8giy9nNVLzw0ry9TiFSs/720/ASHbKC6hWRZRMQBNK7+GeWztLeCkJC1AlkGOHwx4QluAN8/nwHh5SRwikroB6uos04/ZiuSlmB+OlzrQ2V7EUtabG7TlgE886aBr6Euf28KzUzTNe3q6cgN+wEkvqY9i5U6W11AjuasDC3KZy8Z8QStaCk/ekHmlt2vV0j77/P8kL8wk4IZ78c7hACI1"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 2:57 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4223031511591052011",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uEkv9uoH5hbgCPzvFAACRhQ8Yf05f48Nd9MIfft6G7toi7/gHx9SF56HcZbttfIPmQQDRSeeN5STH+oiSm17Ndu4Xw31aChnMwyb3OiTDWdjdk2jPTZrFj0iKOocGlpgQH747CTdGQq5J0jIXRykhojqbXCpVQhEs+Ty786kcqAi9KJjENvSeWG/y4PxN8d6aWF+f52AYV9thzABen8l6HXBzAEaXlcEWCfekM2rJ3"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4223031511591052011",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 700,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That robot video looks interesting! Let's check that out first.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 63.0,
+   "usage": {
+    "prompt_tokens": 828,
+    "completion_tokens": 69,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was surprisingly satisfying to watch. Let me give it a like. I'm also curious about that restored 1950s video—history is always cool to see in color. I'll scroll down to it.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 64.0,
+   "usage": {
+    "prompt_tokens": 928,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 79.0,
+   "usage": {
+    "prompt_tokens": 1226,
+    "completion_tokens": 60,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "Wait, I missed the 1950s video! I must have scrolled too far. I'll just look for something relaxing now. That glowing forest video sounds nice.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 149.0,
+   "usage": {
+    "prompt_tokens": 1364,
+    "completion_tokens": 70,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was lovely. I think I'll follow this creator. Nature content is always a great way to spend a few minutes. \n\nAfter that, maybe I'll check out how that beat is made. Music production is a fascinating hobby.",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 151.0,
+   "usage": {
+    "prompt_tokens": 1463,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 171.0,
+   "usage": {
+    "prompt_tokens": 1562,
+    "completion_tokens": 84,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was super quick! Very cool to see how simple it starts. I think I'll leave a quick comment. Now, let's see what else is out there. \n\nWait, before I move on—maybe I should see what that \"deleted level\" video is all about. Gaming trivia can be pretty fun. \n\nActually, I have plenty of time left. I'll comment first.",
+   "n_calls": 0
+  },
+  {
+   "step": 9,
+   "t": 181.0,
+   "usage": {
+    "prompt_tokens": 1662,
+    "completion_tokens": 39,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 193.0,
+   "usage": {
+    "prompt_tokens": 1732,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 251.0,
+   "usage": {
+    "prompt_tokens": 1835,
+    "completion_tokens": 59,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was actually really interesting. I always love seeing the \"behind the scenes\" of game development. \n\nI've got about five and a half minutes left. Let me see what else the feed has for me. Might as well scroll down and see if anything else catches my eye.",
+   "n_calls": 0
+  },
+  {
+   "step": 12,
+   "t": 261.0,
+   "usage": {
+    "prompt_tokens": 1910,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 276.0,
+   "usage": {
+    "prompt_tokens": 2229,
+    "completion_tokens": 29,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That island video looks like the perfect escape. I'll watch that and see if it's somewhere I'd ever want to visit.",
+   "n_calls": 0
+  },
+  {
+   "step": 14,
+   "t": 286.0,
+   "usage": {
+    "prompt_tokens": 2274,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 15,
+   "t": 373.0,
+   "usage": {
+    "prompt_tokens": 2410,
+    "completion_tokens": 74,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That island looked absolutely stunning, though it seems like it's quite the trek to get there—maybe best left as a dream destination for now. \n\nI've got a little under four minutes left. The grandma reacting to the runway debut sounds incredibly sweet; I think I need something wholesome to round out my session. I'll watch that one next.",
+   "n_calls": 0
+  },
+  {
+   "step": 16,
+   "t": 383.0,
+   "usage": {
+    "prompt_tokens": 2500,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 17,
+   "t": 413.0,
+   "usage": {
+    "prompt_tokens": 2612,
+    "completion_tokens": 53,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was absolutely precious. It's so nice to see moments like that. \n\nI've got about three minutes left. I think I'll call it a session here—this was a nice, relaxing break. I'll close the app.",
+   "n_calls": 0
+  },
+  {
+   "step": 18,
+   "t": 423.0,
+   "usage": {
+    "prompt_tokens": 2681,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

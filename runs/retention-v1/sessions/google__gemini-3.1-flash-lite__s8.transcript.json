@@ -1,0 +1,424 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16064810381881564604",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tdtQxLL9TRtU/e9aZVxN96LUQ+kR+PyScg417junw7ikYoma61hmkIjJNdQrpkCPopuD0Ek0fbUPlvBwhIAivMu3YUjyxtk2OR/xBphNhhezT1cKeIJ7MjBgpLxlzJX8ABkUgapxk+wXst/uu0SMZD8xKyztYqNMeez0fgGTyEQvk+V5mx5lnqhOgftOxoZZ9CItFRYlVc3tgWSAJ5XjcmOkilSbVK292NR6d1c4Q="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16064810381881564604",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v88baa] \"How video game physics engines work\" — @pixelplays · 1:10 · 870K views · 57.6K likes · #speedrun #gamer\n2. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest · 0:15 · 158.4K views · 8K likes · #nature #peaceful\n3. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth · 0:33 · 6.9M views · 408.3K likes · #productivity #mindset\n4. [v5370a] \"STOP buying these 5 items, they're a total scam 🚫\" — @thriftqueen · 0:13 · 5.9M views · 223.1K likes · #fashion #ootd\n5. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1677779135448009319",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v9a97d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3trGNkgwtT2wG/b6BiOYFoVWPTJmMPnrsYw7tUGSl9g3YvBZ9oy/w5WsbWWnM4vzqJYwJ5n9Bmvqlk6aL3KCruwxiSWmrtINyJ7/fB9zeHtFM8GCGYYvkQXPIImMnXvTLc7NW0RXfdDF5q2tvzAA1PnU/Ofps7Snjq5xuvBoNkte155yj2W+HWi39QELk6JrObjWYqR14UQHPY4sf50vfGLSUH9m6Cv1407rdlnKqU="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1677779135448009319",
+   "name": "watch_video",
+   "content": "▶ You watched \"Why willpower is overrated (and what to rely on instead)\" by @gentle.growth (0:33).\nA psychologist explains designing your environment instead.\n6.9M views · 408.3K likes · 10.4K comments\n⏱ 9:12 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9604260194876920992",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v9a97d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sgA8pBZPWlpWTkDc+Q29la2aHpII17HOibZ7eEXe0FKUSZ7w0ofi78tUkqyDxntbqZRr0NFWknqifl85WaLIxzCXuw71sVxz0p0els3Fky4mp7lKVxlJ9hlzeuUq2EVjHSYEQwQUunC2TSne7MfHyFzS9694A6Hle5tC5GJmC2L6nmIeiE8SIo1seZma4UPBa6xGLls2km94cqSlDdTn1Y6L4AzLfHW1qeoxRMtrM="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9604260194876920992",
+   "name": "like_video",
+   "content": "♥ Liked [v9a97d].\n⏱ 9:11 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1178210414683420888",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uLazR+wlWHSdP7jmxRfSEmR8G0Wz9FceULuYXOo2DyQNG6bG0D5wxkkP747C8YZCgEfjh//dQM0TLX1tc4JI3lNm/bAYCDWfKZAWT9JwCcE9HEZlmQhrbxDHIP0YdJuz9K/ALRUeSCOl8cM0IXYDnR2LN2HNGZfwasBQhOAWwJ3rJpKC/0WhqaDMaCkU9VKKPToR+7P5ssZyiwdo0ZPWuU9rgs9l9HWT4qejPY/1M="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1178210414683420888",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vbed3f] \"Actor did his OWN stunt and nearly got hurt 😱\" — @behindthecut · 0:13 · 8.6K views · 490 likes · #cinema #movies\n2. [v6bd0f] \"How to pack a carry-on for 2 weeks\" — @wander.wide · 0:35 · 1.1M views · 83.9K likes · #wanderlust #travel\n3. [v9c3b4] \"The science behind a perfect free throw arc\" — @gameday.daily · 0:21 · 61.7K views · 2.2K likes · #nba #football\n4. [vc5042] \"What actually happens to your body when you sleep 5 hours\" — @coach.reps · 0:17 · 3.4K views · 268 likes · #gym #wellness\n5. [v6e90f] \"How forensic investigators analyze a crime scene\" — @coldcase.files · 0:22 · 134.5K views · 9.6K likes · #mystery #unsolved\n⏱ 8:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7850747843260543959",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v6e90f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vIgSdXG8qeyHHQtd41uO1nJL80IblNQ9lW4Q7UZH2ExFhj49dIptIK56XXwAojq66e1WubEgOPqiGAi2ki1qgytaedW9z31vcyhy/aROqF+5o1W0L0B33RaV0WQPfmpOB+DNX8xu1Qz1AXucx09QxCJ7GI4mPjDFmVxybUduDfc0pScsAQ9oviJldwKNxQ3v8maETL4rqEBRerOgbRad1iY0Z4J5OxhhNYYDEUP+4="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7850747843260543959",
+   "name": "watch_video",
+   "content": "▶ You watched \"How forensic investigators analyze a crime scene\" by @coldcase.files (0:22).\nA former investigator explains evidence collection and chain of custody.\n134.5K views · 9.6K likes · 463 comments\n⏱ 8:34 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17005694618419523679",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@coldcase.files\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tSwv2iRG20nUYz1eHaVTdwxMNVWfgDUrTfJLPY7TuoBNWsOIBIL3t86o1gak3B1iovYNptuq2Xbk+r/IzUi1rodouhJqc427jThPIiWqJFQ+RFAOW+DsdaVuba1Zq34HNys4YQgSoB+C+GbHo4RL5MizhIGDNpts6kJ/NN0Um9MlbegxXDi3wP1hpZq/oURfPtoVogef49mcbwGQxjzH8Jm2rjVnaH/RxE5TEDp3w="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17005694618419523679",
+   "name": "follow_creator",
+   "content": "✓ Following @coldcase.files.\n⏱ 8:32 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_250419674063224868",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vG3Nz6Ad9QFu+5a40mO0LhDkathAY9HxW5Vv2MXNtJf3DlD9Ol47BxK8Uej5Nsje2Y2HH7siXKcb/I4mYDWxmzdDVzSoLtEu+uBr+yU1YgWwM4UGAW2MzLENGAQiP0RiYGXOB9Ore8Q60JriMFtE8jfhDSyRH5gMXE03kQ+XDDc5557DpZRa7tXed3bhT/MnzQMb5jwo2pSSdkUG4TcCP0yD99lRIQaId40NoTH9I="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_250419674063224868",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vaefaa] \"You are probably living in a simulation (here's the argument) 😳\" — @stoicminute · 1:09 · 9.4K views · 307 likes · #philosophy #stoicism\n2. [v1d7d6] \"Toddler tries to tell her first joke\" — @skitcity · 0:20 · 843.8K views · 54.6K likes · #memes #skit\n3. [vd2f91] \"Cozy one-pot soup for a cold night\" — @streetfood.diaries · 1:08 · 2.6M views · 73.2K likes · #foodie #cooking\n4. [v2dba0] \"What is a neural network? Explained with a simple drawing\" — @robot.digest · 0:26 · 1M views · 63.6K likes · #ai #machinelearning\n5. [v53dbd] \"Why your phone gets slower over time\" — @gadgetlab · 0:55 · 6.7M views · 352K likes · #gadgets #unboxing\n⏱ 8:17 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5015246150729670516",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vd2f91\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sPrMHv0Pf08Q3ePbjvJJkNajhYti3LyiBtx0cJVUBqMO+esuB+KKmkGcVoKbeZgca0iK/md4IuXjwSzZJ1ANTHj3tSKm82wVoZODeyje662UTejEsHJ68DF8NBSIDtNW2PUVX32aBJ4bt1g0us0Qfx9Eh2CESecD2uxSOHmrCi7MAkzCL4Z9O6D4PiBd23sTCQ2mFGo2zGhApoqA4B7SHMbwvXxMXaGEm/1OZgFck="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5015246150729670516",
+   "name": "watch_video",
+   "content": "▶ You watched \"Cozy one-pot soup for a cold night\" by @streetfood.diaries (1:08).\nSlow cooking footage with chopping sounds and steam rising from the pot.\n2.6M views · 73.2K likes · 1.1K comments\n⏱ 7:09 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9335782490280738170",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"video_id\":\"vd2f91\",\"text\":\"This looks so satisfying. Perfect for the upcoming winter.\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vaTDH4oScwjRPhSieP4PLVtWXcmpmUQj4On+XOG7O/kV7mxR8GQLWGLP9v/M/k7GsTQ8rZKEkwxBPJXmuul9RGM5uCCe/5BPd1fJ05slkkw7R47Pk+bUgiedDANxkRH61z/3xiUKQwdfwTSa3IzBzHTJg5bTs0kZDs/tAUEUMaBmHGB32exMmsZFnfbWErgSX/xBFajQ309PX2kNeh8XrKgcTAAhoDJzUMPilUf8A="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9335782490280738170",
+   "name": "comment",
+   "content": "💬 Comment posted on [vd2f91].\n⏱ 6:57 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1875341220772098499",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uMUgx1cEWrtwahEhHcTNR9qyJ+WK3Vm9sUEfpLP6koG91xom497G9E0p32CeBjGjYVeBNahTky/AwGTqhe+tAto1VKZzbP1zB1tlsuAUeIiXfLX8SRFCbpaHDLr3WGsI8hoyqDrJ0zMhQpqEadE9lJ6iQGav42fiBUkEPYbJVX49l2zJPFeS/WjwW34ImE3suMzAhZfS4MGpMLsa+cI3qEqZKxtc9lM1/3LHH+360="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1875341220772098499",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 48.0,
+   "usage": {
+    "prompt_tokens": 794,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 49.0,
+   "usage": {
+    "prompt_tokens": 849,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 64.0,
+   "usage": {
+    "prompt_tokens": 1152,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 86.0,
+   "usage": {
+    "prompt_tokens": 1253,
+    "completion_tokens": 20,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 88.0,
+   "usage": {
+    "prompt_tokens": 1302,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 103.0,
+   "usage": {
+    "prompt_tokens": 1608,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 171.0,
+   "usage": {
+    "prompt_tokens": 1714,
+    "completion_tokens": 36,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 183.0,
+   "usage": {
+    "prompt_tokens": 1780,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

@@ -1,0 +1,708 @@
+{
+ "messages": [
+  {
+   "type": "system",
+   "data": {
+    "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "system",
+    "name": null,
+    "id": "lc_81add407-e8e9-48ad-99d1-5cba1df6da0f"
+   }
+  },
+  {
+   "type": "human",
+   "data": {
+    "content": "(You open the app.)",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "human",
+    "name": null,
+    "id": "lc_7e406fba-47a0-4ba1-92fc-4d8444ba7c17"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_17468176255922036875": "ErcBCrQBAVjVB3vduziPQ2bs+ucJ+UprH63poTiOLKXgz7zRVDrV5P/xheu9M6Z7tRW6sZnzIG8qj+AGiHefSW67tyalNx3v64goKM0O09eWu2lFAeeUbU0s4gsRWDLQXc6zosgtW7RgxuqUwJUaXtFrnDpG8pfcLNOZ8r931nCq0IlDq3LNPCdVczLnIVZzisi7kMAEx46GYjBXwCmIk8e0UVgWV0++6oNlBKt1tC2NtgBRRjFO+6Wm"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-caa7-709a-8c7e-266d39a17721-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_17468176255922036875",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 361,
+     "output_tokens": 10,
+     "total_tokens": 371,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v2554b] \"Viral dance trend gone WRONG 😂\" — @danceline · 0:50 · 423.9K views · 11K likes · #dance #music\n2. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n3. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n4. [va37f1] \"How stand-up comedians write a joke\" — @skitcity · 0:27 · 61.3K views · 2.2K likes · #memes #funny\n5. [vf311e] \"The referee did WHAT?! Most controversial call of the season 🤯\" — @finalwhistle · 0:58 · 8K views · 412 likes · #nba #sports\n⏱ 9:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_5abdb24e-709e-4c03-af39-01278540747f",
+    "tool_call_id": "call_17468176255922036875",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "type": "text",
+      "text": "That painting video looks relaxing. I'll watch that one."
+     }
+    ],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v75573\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_11930092268603554543": "ErcBCrQBAVjVB3uhAbf0D76MFKQhDiwD+HxduKLP5MWBWFSC1ieOQmFI5OR5L1K5tVvCUCRHvY4NDW6HP0kh26jjeuYR3BN3ualX5ofaIVDa6JHz+C6u+4+x8e4x3OhMnSNEJzAi40yN32t7JBXwcIrhrS2UfSLQTw/eFR61Lc50CgqkPqa0JPYYVxFkGRm18xozQN6fyrDE6YLO0k0Jqs1IonaebhyrerNuhrJ/Yfwr/0MI5L4n0TS0"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-cf2b-76d4-8463-7a3d38d2b3a8-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v75573"
+      },
+      "id": "call_11930092268603554543",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 656,
+     "output_tokens": 37,
+     "total_tokens": 693,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Painting a watercolor sunset in 5 minutes 🎨\" by @paintpour (0:22).\nRelaxing brush strokes blend orange and purple.\n24.2K views · 484 likes · 19 comments\n⏱ 9:23 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_3c27c98e-b2fa-4772-aeed-6af1ca876ba9",
+    "tool_call_id": "call_11930092268603554543",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "type": "text",
+      "text": "That was satisfying. I'll leave a quick comment and then see what else is on the feed."
+     }
+    ],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "comment",
+      "arguments": "{\"text\": \"So peaceful! Love the color blending.\", \"video_id\": \"v75573\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_7752566701081150208": "ErcBCrQBAVjVB3tMUXEHDL4nJMY+5foR84F08JpVQkO0ExEswTlXVZFBxCKYidGN/Vh9u/mS+R5vuccXoYuIx/LoGmBWkG4WrCBkcdAkzEpR8WiCmEPYcsQqozRZJpcxgvwQGTsypg4z04nGzG7mK7xJXMH1H8qhWhleTGgUMk3PYGRgtZE7C+qMK3On5NW54EHPTQ2fm6L/6kZly7TDUJhKMv/3DNmZRYjYQeERHdBXWQZPp3sv5aRQ"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-d83c-7713-9ac1-3ec6888439b0-0",
+    "tool_calls": [
+     {
+      "name": "comment",
+      "args": {
+       "text": "So peaceful! Love the color blending.",
+       "video_id": "v75573"
+      },
+      "id": "call_7752566701081150208",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 766,
+     "output_tokens": 55,
+     "total_tokens": 821,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v75573].\n⏱ 9:11 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_d36ad6cc-6f76-4b59-89c2-c0183a40835f",
+    "tool_call_id": "call_7752566701081150208",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_11787257440842215574": "ErcBCrQBAVjVB3tQSVFCJ9zsLnSKZRlgikx+xcOyZMr4B5zPFze4b7kWvSEixCSXrK85kmDLERAZ0JgHvd2kMsYoU++ME5XZPAD3GEXELyuiGtUpwxk9AQEsp3rpNUh5XPt8cXF0hD25w5XbeJwVwV3OxGlhJ/oPI4vVogUuh8gnmXIrFULQe5jjsJyi42bNfKEtSLQd/ZCgIDUgtk6B+Yy3gQ/f/Ryl7/KVzRxoy1TF8EHZcCX2e2nn"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-dd07-7401-aba2-8bc7838bf7ce-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_11787257440842215574",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 852,
+     "output_tokens": 10,
+     "total_tokens": 862,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n2. [v823a8] \"Paying off my last student loan after 10 years 🥳\" — @budget.basics · 0:33 · 2.9K views · 209 likes · #money #stocks\n3. [vcaaf5] \"EV vs gas car: real ownership costs\" — @garagelife · 0:26 · 9.6K views · 699 likes · #ev #car\n4. [v44ca4] \"Robots are taking over THIS job by next year (it's not who you think)\" — @robot.digest · 0:32 · 24.7K views · 1.7K likes · #futuretech #artificialintelligence\n5. [vaefaa] \"You are probably living in a simulation (here's the argument) 😳\" — @stoicminute · 1:09 · 9.4K views · 307 likes · #philosophy #stoicism\n⏱ 8:56 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_66f04f26-67a7-46a8-873f-7798608483ad",
+    "tool_call_id": "call_11787257440842215574",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "type": "text",
+      "text": "The philosophy video on the simulation argument sounds interesting—I'll check that out."
+     }
+    ],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"vaefaa\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_77034657120772405": "ErcBCrQBAVjVB3tn67Mp0bDjGGf1R9KjdWz4syuHmPjNSTAQ7wmDyQE7BXouqPwF8S4QSutNjEneqMYdAA+FEHfQ8KyuK7lhPxp544w82KO/Edx4goqDLH1eJFKcRG4ZcCGORtk/98z+mgoWByvEJTcTU2QbaISTp/KRHPTHtkvaOeXhUl/mOlrpYPvmXKD3KKDDb671RifWzgQO5wmTlDxSksx1jqitblxH3t/HojCSAMNFQY28TRD6"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-e360-7027-9219-f7094a16e9ba-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vaefaa"
+      },
+      "id": "call_77034657120772405",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1165,
+     "output_tokens": 37,
+     "total_tokens": 1202,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"You are probably living in a simulation (here's the argument) 😳\" by @stoicminute (1:09).\nA rapid-fire summary of the simulation argument with glitch effects.\n9.4K views · 307 likes · 14 comments\n⏱ 7:47 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_2957a2be-51d1-4c65-9e29-021f56d19697",
+    "tool_call_id": "call_77034657120772405",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "type": "text",
+      "text": "That definitely gave me something to think about. I think I'll follow this creator for more stuff like this. Now, let's see what else is on the feed."
+     }
+    ],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\": \"@stoicminute\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_14155573119624483594": "ErcBCrQBAVjVB3u2jwGIyNv/37rfTFu2FyrDLASNeThgz6rOK3arpP6FhlBGXdS/Rsuva8eK7ZsGKldxQYrjfCYJ/vF0mkm+7r7hyvZOWRYuL/B1zj/ppYJFBh+oljIPk2qoed80VNukE/atVD4d1zXyMhMGDgsN5rMVQ7fNYy9ehFvt78/OMmwq0KNIKNNIVB0r1pS4lrjwj11qfNLK51+y4bRC30shct3VoJ1DYasuqGYBUQhmG/dN"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-ed0a-7160-b1bc-298555f58184-0",
+    "tool_calls": [
+     {
+      "name": "follow_creator",
+      "args": {
+       "creator": "@stoicminute"
+      },
+      "id": "call_14155573119624483594",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1286,
+     "output_tokens": 55,
+     "total_tokens": 1341,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "✓ Following @stoicminute.\n⏱ 7:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "follow_creator",
+    "id": "lc_fb16826b-485e-4e8e-a14a-18f9f9725e26",
+    "tool_call_id": "call_14155573119624483594",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_3282022999658715576": "ErcBCrQBAVjVB3vHBrAHyb0KlG6o5qWCUSfgtmU5EUdTERDpALUbnwcncCNBpz84DXaJFjWjeLeTf8RbQIOXquJR8V9rbGiOVmLLURkRXZS6/kGxa+P1Q7cuJ6nRTZE3TBRkW35zbTVdhMHH7skJH8E2paPV+dlTBI/X5qzojpqmG3zdFmMdDSgsL8uJm70veLFgSYOPFkQBjGShpLi3AQd8a5EDPOkcvCGLNMy92ZZ7bknDIgMQWMrD"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-f7f8-7772-9d80-e882451b043e-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_3282022999658715576",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1369,
+     "output_tokens": 10,
+     "total_tokens": 1379,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v30d12] \"Grandma reacts to her granddaughter's runway debut 🥹\" — @fitcheck.studio · 0:30 · 143.6K views · 10.3K likes · #fashion #style\n2. [vb095b] \"Cat vs cucumber: the reaction is UNREAL 😂\" — @wildlens · 0:50 · 1M views · 24.1K likes · #animals #dogs\n3. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n4. [v5b0af] \"Building a tiny cozy cottage in a farming game 🏡\" — @pixelplays · 1:24 · 6.9M views · 382.1K likes · #esports #videogames\n5. [v7da4e] \"What daily life looked like in a medieval village\" — @archive.tales · 1:24 · 168.2K views · 12.2K likes · #historical #archaeology\n⏱ 7:30 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_d5d93261-6a38-4d75-a9f9-014d362aa1ef",
+    "tool_call_id": "call_3282022999658715576",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "type": "text",
+      "text": "The historical one looks pretty cool. I'll watch that, then maybe just relax for the rest of my time."
+     }
+    ],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\": \"v7da4e\"}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_12964795361711932780": "ErcBCrQBAVjVB3uTVFLteO8+NJWMlSYMyVwPiEE80+PYvSzGf7y21Wovfq0PGXlIgaD+JSGHcC/Rhi2q6aoGU9Z2Hw+u5V7C82ppbm+ijqHGwCizmMYhjNnHpAjIUZevydkwrBv2FvZycHgkeaSqwdCjWv7vy9Jwy0iixTeVlirRN7aJ5hXj8y56L5V8o1ZtAuGcgcdcNmcLxW/iPAeQ+JMlG8gc7PqVWaLjJEMipLNZkoFhW1mW34T+"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782d-fb48-74b5-a66f-8891ae0db112-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v7da4e"
+      },
+      "id": "call_12964795361711932780",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1683,
+     "output_tokens": 46,
+     "total_tokens": 1729,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"What daily life looked like in a medieval village\" by @archive.tales (1:24).\nIllustrations of farming, food and housing in the Middle Ages.\n168.2K views · 12.2K likes · 301 comments\n⏱ 6:06 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_12ac9258-6628-45f8-aa7a-2f9fac8c44c1",
+    "tool_call_id": "call_12964795361711932780",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "type": "text",
+      "text": "That was fascinating. I think I've had enough tech and information for now—I'll just close the app and enjoy the rest of my time away from the screen."
+     }
+    ],
+    "additional_kwargs": {
+     "function_call": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "__gemini_function_call_thought_signatures__": {
+      "call_7193323423161265275": "ErcBCrQBAVjVB3v4Wie8KOD0nxyVFvSB+ZHU4q/9DNkS6/2LeuY/+z+x+JA+7nzjno+1Q5fXAE/CvrONaHwyr2Gj6p2MwmmdAWrG927pHb0u97Y1/iacOBGgcNKQeKpKEs1tEZamDjVRj+a72PMviiJUm5xma9hTWr7NBROTB9jqdSfZ4E3V+aYvNcX+8dj6zPHbVx6VAxEbIv07lcdP1UmHguMUJJWTEtqraHpkS2DynM6WSqqlaZ/S"
+     }
+    },
+    "response_metadata": {
+     "finish_reason": "STOP",
+     "model_name": "gemini-3.1-flash-lite",
+     "safety_ratings": [],
+     "normalized_finish_reason": "tool_call",
+     "model_provider": "google_genai"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a2782e-067f-7091-8a66-0787f0b73c2a-0",
+    "tool_calls": [
+     {
+      "name": "close_app",
+      "args": {},
+      "id": "call_7193323423161265275",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1812,
+     "output_tokens": 46,
+     "total_tokens": 1858,
+     "input_token_details": {
+      "cache_read": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "You closed the app.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "close_app",
+    "id": "lc_82b92371-cb94-417d-87f7-e6259d287bbe",
+    "tool_call_id": "call_7193323423161265275",
+    "artifact": null,
+    "status": "success"
+   }
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 361,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": "That painting video looks relaxing. I'll watch that one.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 37.0,
+   "usage": {
+    "prompt_tokens": 766,
+    "completion_tokens": 55,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": "That was satisfying. I'll leave a quick comment and then see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 49.0,
+   "usage": {
+    "prompt_tokens": 852,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 64.0,
+   "usage": {
+    "prompt_tokens": 1165,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": "The philosophy video on the simulation argument sounds interesting—I'll check that out.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 133.0,
+   "usage": {
+    "prompt_tokens": 1286,
+    "completion_tokens": 55,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": "That definitely gave me something to think about. I think I'll follow this creator for more stuff like this. Now, let's see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 135.0,
+   "usage": {
+    "prompt_tokens": 1369,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 150.0,
+   "usage": {
+    "prompt_tokens": 1683,
+    "completion_tokens": 46,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": "The historical one looks pretty cool. I'll watch that, then maybe just relax for the rest of my time.",
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 234.0,
+   "usage": {
+    "prompt_tokens": 1812,
+    "completion_tokens": 46,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "STOP",
+    "provider": "google_genai"
+   },
+   "said": "That was fascinating. I think I've had enough tech and information for now—I'll just close the app and enjoy the rest of my time away from the screen.",
+   "n_calls": 1
+  }
+ ]
+}

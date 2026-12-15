@@ -1,0 +1,547 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4263319699440765754",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tYZvjK4DdS4jNczEsC41UxSWsN6lqLeVHF/N2nnSixWOPzQX9Zsjc4KnDCck2esJs3w38pXk1oFyzL4dPw90oYeGaJYq/m3opCCV/4chDxgBSuhnUFcMf08O1dnKWA6F46Ma+0+fb6J+WwTyGfX225267RDXDPAiTeadS9NiTL1QB0x9mov3bXLUsecZBamehgH4H8H7ftBUXdPJ30x4MBBsdagrrwmztup+0sYeY="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4263319699440765754",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n2. [vc1de5] \"This supercar costs MORE than a mansion 🏎️💸\" — @revzone · 1:24 · 158.3K views · 10.2K likes · #car #supercar\n3. [ve76e6] \"This movie mistake has been hiding in plain sight for 20 years 👀\" — @screenscene · 1:24 · 2.2M views · 63.6K likes · #film #tv\n4. [va37f1] \"How stand-up comedians write a joke\" — @skitcity · 0:27 · 61.3K views · 2.2K likes · #memes #funny\n5. [v37801] \"Why some games run at 30 fps and others at 60\" — @speedrun.zone · 0:49 · 414.9K views · 8.4K likes · #esports #speedrun\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17451534810420032673",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"ve76e6\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vXpEYoDagj77t9l8ryMMdgQKO0F6/RgTNxN1Y9ovC8kYI6pY8wDyxXtzueNsvnaEr8Q1kHRH4Chq/s3wN2iMbBIH3FI1+DGFnAGHSW4tJXfl44yOLmAb0SBzQLThRfd1cQ0otyMdeT//pKSOSMpl3xpdpDa+LD464RCXN1i+KsqIbLT45/KY8fp0oPHaN5oOHq8OGbV4xW/ltNVHTPWb9LIK2XfBq81zghVKOpJW0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17451534810420032673",
+   "name": "watch_video",
+   "content": "▶ You watched \"This movie mistake has been hiding in plain sight for 20 years 👀\" by @screenscene (1:24).\nA freeze-frame shows a crew member reflected in a window.\n2.2M views · 63.6K likes · 2.1K comments\n⏱ 8:21 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13625267801226492317",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"ve76e6\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tKHz4EdZlDasYhVREJNN67wt3zPZy4jMhNNbpcMxHj15QJUBddLfC38vl235RNWRsKexwnJFskyNu2NtFzpjBrKXcYjasrRpYSW24h8Cr60GtLBDF4Ws4ZU0RA0dIbx0aTo3Qoz+AG+dZPxCUZ5l5JPYaTrvgz5V8IzgTv9XBrIzW9QC3TXkDafZbcRRKgOe44y2BoNXp2aBkb/qMT5AffsNVvq0H3TSGHWuFzqvA="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13625267801226492317",
+   "name": "like_video",
+   "content": "♥ Liked [ve76e6].\n⏱ 8:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6850117534336219541",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vKtALDeZfwCtgut0EToCCCJcrNZ9gKedgaHVh96o1J4TKU6jtqZIVoDMw0eUThsGi5IqAA1Yl/JsnQwun5jQyvhdDx0bM19QTT/ySU0gJXB7lH2pUwkgW2lfj1y/fS+Xalcyedsp9T+OkO/HZEG4nTT2FoQ3gd0RVHmhd449Ptwq3YCeHn0qxFyfss1ycf2u4CCXvPCV+1631mbDzwFZahe8AWftjQ3C95p+Nj8Jo="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6850117534336219541",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n2. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n3. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest · 0:15 · 158.4K views · 8K likes · #nature #peaceful\n4. [v99bce] \"I rode the world's most DANGEROUS road 😨\" — @wander.wide · 0:57 · 146K views · 7.8K likes · #adventure #wanderlust\n5. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n⏱ 8:05 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17262424406605840048",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v4541f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uG7D/nfV/tn4htmNKL1g4tThdJoVT4XD7TbezroAdOpreNQ7a0wTDWi2lYudiF9BS1V5bnhxF7x7aKA2qNNS+3VgyLnSo06dzEsRAZxc1w66kVQlAidyx8Z9YrWwM2Et2QA40dQA+juWX/8HB1m1gK/xAUUWIx9KLyaynG+L/Fmj8DFRfbREFGqqxBTWAYO4Mu9MCV/ZiW9Z/EVdWpsHUu6JruvlBXmArjFOfB/RM="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17262424406605840048",
+   "name": "watch_video",
+   "content": "▶ You watched \"10 minutes of rain on a cabin roof 🌧️\" by @quiet.forest (0:15).\nSteady rain sounds on a wooden roof with a view out the window.\n158.4K views · 8K likes · 272 comments\n⏱ 7:50 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1298137497163949047",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@quiet.forest\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sX8LCZ5hyKkH2jxWnHtUCTL2ARtGEuNv4ik0mmg5v6mm7039lfHgnAvNegNr5oFp5wao5FLwcriGZ/wnbWggyp7dbqOCxKP0HsOAh1OK0pKJpy6xXKDpkMn0VPa91wxSznud+aU931OianQ4L2WajpPVlU7TZ2kn0PRkIBKnwU9PnsqWaJUVkKZ+inK2LxLtGgy6rt+F9nv11NVDECBJj3owlmTuV6GCtb602yyOY="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1298137497163949047",
+   "name": "follow_creator",
+   "content": "✓ Following @quiet.forest.\n⏱ 7:48 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_17090771678457992994",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sSe7ojyFnTT/96akaHX2efqs9hr+4WjB+Z+4oRWUdsbmT7bHh/tcE+geb7oNPWS3qcgm9hFvvcbnlXRhWwaQceDxYgT6F5LYSlqsNYmIGC4cJBBpiotrLTAsibhQ0hc8sidZdzv7/7+PMZ2KycCnqavp0v1yu00xXgv0DH3w6SLIZdAv9ySDvfN63Z+UTeW68G0fxsxqY1mjFeA3OHVqnWpx0ymzVpSQyvTJPspd0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17090771678457992994",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v4693a] \"Finding meaning in small things 🍵\" — @thinkdeep · 1:23 · 167.5K views · 11.8K likes · #deepthoughts #mind\n2. [v54c43] \"Pop star stops concert to help a fan who fainted\" — @redcarpet.report · 0:43 · 6.4M views · 347.2K likes · #drama #gossip\n3. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth · 0:33 · 6.9M views · 408.3K likes · #productivity #mindset\n4. [v70bdc] \"The Maillard reaction: why seared food tastes better\" — @chefinaminute · 0:17 · 325.2K views · 23K likes · #cooking #streetfood\n5. [vd440d] \"Little league kid hits his first home run and his whole team loses it ⚾\" — @courtside.cuts · 0:33 · 973.5K views · 39.2K likes · #football #nba\n⏱ 7:33 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9978178570980609876",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v70bdc\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sneuylHcP7K4fPSdzlAnCzly05SX/j2Hs/dE8AgA/O7dISPtL8YjZK0thzkN1c3S3MF9Qqvo0JBakammU9xRSn8ZWGTkZkvBBtYYeJVrTomP3f6f1rV1Yj1L44LOnyK1dTo6C6IRKuVbGgFgg6ViZy0J3M3t7yhh+s33gROJYuAeqJWukM9e8rbRCXLGyKQUgsNAHpYsVGokrs/EwhqQmAxIoH3POr1OtEdrNwbDM="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9978178570980609876",
+   "name": "watch_video",
+   "content": "▶ You watched \"The Maillard reaction: why seared food tastes better\" by @chefinaminute (0:17).\nClose-ups of steak and onions browning, with a simple explanation of sugars and amino acids.\n325.2K views · 23K likes · 471 comments\n⏱ 7:16 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13054783830999242191",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"I've been wondering why it tastes so much better! Thanks for the quick science lesson.\",\"video_id\":\"v70bdc\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tJfinvRPHKVayfUxUgIsIluuDSgePoAIHbyi7N+mgOirW+rDecNuiofOhdnsL8JsaO7DhZCwqX8I9LaiyvVhLNBzsvp7RWBcn9lDRD4raYkgLuveIZOCAfIhVtKadOShHQcccyXhlLvS3VUtHmFsiIOrEyUjjxRgTbmCP3TefRNvNaIdQVwiceweSZT/lSTRIWuJrEPHux/dCp12ckE07ZyQqQM4n0GXbXY83sClQ="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13054783830999242191",
+   "name": "comment",
+   "content": "💬 Comment posted on [v70bdc].\n⏱ 7:04 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6765161067658317555",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uF97x2YKHT2svET/7o3fW7GHLWYeLsIPwcaJ6vdvVi0kGNC8X2uZlCoUC9Wzygn3ZvvE0gRaG7cfnd9MGdfru2UWvPU6Myx6pYsvrrc80lVyb66aEXGmD2XzHi4nWQo/TByKkbWXKYguoyJlp/mtCT0Gc3zsnzcSUYy12FRVtZ8Ztn3Cfwqxymay0/68f+XtkWpZOx0LdJ9s5u3GPUqrVUw45nP5YY9Ip25bX3q/0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6765161067658317555",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n2. [v0223a] \"Time-lapse of a seed growing into a plant 🌱\" — @tinyscience · 0:20 · 6.5M views · 437.6K likes · #universe #science\n3. [v5b728] \"Restoring a 100-year-old family photo 📷\" — @pastpresent · 0:22 · 2.8K views · 105 likes · #archaeology #ancient\n4. [vc6bac] \"This $8 drugstore serum beat a $300 one in my test 😱\" — @glowroutine · 0:48 · 55.7K views · 1.8K likes · #style #makeup\n5. [v0adca] \"Kids ask an AI the funniest questions\" — @robot.digest · 0:17 · 130.5K views · 3.8K likes · #artificialintelligence #machinelearning\n⏱ 6:49 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1512496664744543886",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v0223a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sKcuS4aL64IALPbVxvXx0zCjWgBhN4o1sQbCR8xq4Ii2qpimHkXoahNqaBOQQEGwspeZXuqRXdjfXIBh7UEBEUDIWm/lX3oSNe6Y+Gm3g0bI0rnvU+EwTnZAl8xyypa6FPbALH0XllQ2LYexkpBHnbbDJthsl5UTwuAy5c/bdWrHETcPjvnosUhHFy0SzTzoRA64fHKx0i4fC4Qt5XKTzIfuuDVfxg6qYL43xOFjc="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1512496664744543886",
+   "name": "watch_video",
+   "content": "▶ You watched \"Time-lapse of a seed growing into a plant 🌱\" by @tinyscience (0:20).\nTwo weeks of a bean sprouting, roots spreading and leaves unfolding.\n6.5M views · 437.6K likes · 11.8K comments\n⏱ 6:29 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15468252202283866958",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v0223a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3s2TRImTkvs6G6MxTs9s3XXCNL+FuE2IUvMtMAExqE5/SOfYpUVjBBH/NHyIjKg0B9C4CSZ7d5V0l0dcxKe7UZVsCNkW0BLQ7MuwJigZ5cjgFsIqMmKZ2lOFEnr0dMbqn0f06CVTx10UibHzelHiSM1ofBI/bm8cUAq33OnIg0vURV4NDGwLSuMrN3hWwfdbzXu65Z/mAQ9q2hmc5Eh9IVFajIEZh2XFHKhawuTqYg="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15468252202283866958",
+   "name": "like_video",
+   "content": "♥ Liked [v0223a].\n⏱ 6:28 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2100405014500965078",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uU+yZIlWh3ci2J5X8TCEzeZzt5NxPL9bXIKs5c+AwQjWigsJEWk14jUMKmStsZpNrYuPwEYP03RIBN2TkWxQ0ZQGWVQHOOq6KRJrZWDdEmUlX5e0HfMGm0j8FWTQ1Ix2snaSDUST9sGByztaCcq2X4mI7P6r0fKji1jqBu10KkDruPpqpotyxn75qk8SqcsCK8r4t4lbq6LuiBNAfAODYYVIKEQOHe6DMhAFpEE3U="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2100405014500965078",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 692,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 99.0,
+   "usage": {
+    "prompt_tokens": 800,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 100.0,
+   "usage": {
+    "prompt_tokens": 853,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 115.0,
+   "usage": {
+    "prompt_tokens": 1164,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 130.0,
+   "usage": {
+    "prompt_tokens": 1270,
+    "completion_tokens": 19,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 132.0,
+   "usage": {
+    "prompt_tokens": 1317,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 147.0,
+   "usage": {
+    "prompt_tokens": 1639,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 164.0,
+   "usage": {
+    "prompt_tokens": 1751,
+    "completion_tokens": 44,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 176.0,
+   "usage": {
+    "prompt_tokens": 1825,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 191.0,
+   "usage": {
+    "prompt_tokens": 2138,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 211.0,
+   "usage": {
+    "prompt_tokens": 2246,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 212.0,
+   "usage": {
+    "prompt_tokens": 2301,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

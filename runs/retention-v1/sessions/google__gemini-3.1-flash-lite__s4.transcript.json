@@ -1,0 +1,383 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_12083398148850480360",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3ue15hqraxac2J1ro58+gwL+SmonYAF+Zqrq4snMnH9wBwtZpHBXK2BpkfSb2k5gKzlOjR91gFHmYEqZuDMXW9IdMEjbpBEfY5/kcPyqBaL2belX1V9XVd8jjStiA/49tl6tau7lYorKe9OtUcDIEmmxAZMBvkYchgO5xS/gGiSIeXdqcV5ad0d3ZZ3IML7bEx5zXvtWRXIy2zoQtlP6A6st8CVa4CbdAkpJOEdDy49"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12083398148850480360",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vc4d7d] \"The awkward red carpet moment everyone is talking about 😬\" — @redcarpet.report · 1:23 · 2.8M views · 170.8K likes · #gossip #redcarpet\n2. [v6fab0] \"Retired detective teaches kids how to solve mysteries\" — @mysterydesk · 1:24 · 21.5K views · 947 likes · #crime #mystery\n3. [ve264f] \"Proper squat form in 60 seconds\" — @sleepdoc · 0:33 · 6.1M views · 285.6K likes · #health #gym\n4. [vd440d] \"Little league kid hits his first home run and his whole team loses it ⚾\" — @courtside.cuts · 0:33 · 973.5K views · 39.2K likes · #football #nba\n5. [v2feb3] \"How to sharpen a knife properly\" — @streetfood.diaries · 1:27 · 9.7K views · 592 likes · #streetfood #food\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That little league video sounds wholesome—I'll check that one out.",
+   "tool_calls": [
+    {
+     "id": "call_17289544364519487069",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vd440d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uWSbzORKzajPdBDMeIE3OYHZirL+oA2xuaRcTW0r5B0ykJZVoy91WuPMUMTkn5zbaewKB0tYR5WFxFvgz4J9HQmEceU32JJwERyW0ovERDeu4zIfhyVuMyilv4r3Ud3iv1dBl04fQKdBDBWzHvCP3MMgdRky51MMmst+MO3ehHvO/WsiKApkGZE68RDTE4LQ5lC5x4JkLLIVOb5BeXzytN8d3PlGNSScosgN2TDyCS"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17289544364519487069",
+   "name": "watch_video",
+   "content": "▶ You watched \"Little league kid hits his first home run and his whole team loses it ⚾\" by @courtside.cuts (0:33).\nA nervous 8-year-old connects, rounds the bases, and gets mobbed by teammates at home plate.\n973.5K views · 39.2K likes · 1.6K comments\n⏱ 9:12 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was great. I'll leave a quick comment to support the kid.",
+   "tool_calls": [
+    {
+     "id": "call_9966871560718571718",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"Pure joy! The way they all mobbed him at the end is what sports are all about. ⚾️👏\",\"video_id\":\"vd440d\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sdcLqouVDoGpmsy+0V/FpOaXK2J4TQTsYjEg91HGzwkEJllqk2O8Y98OxLEorHI/ChcoLE/Xq83YFd7xTjkb5icBJGVzjibc4TEPpMcELZjolwqKy4NilNbhhXFMNgf33TWrnU2uvAeseh3fMWkmMVtf1LOR64bKpTtsHGJDPD+1lOTfXEC3hrPqCSgS1c8Z8cNhAsIm5txqv0h6HeaY2camXRfWEFiLTgc4MzhnFK"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9966871560718571718",
+   "name": "comment",
+   "content": "💬 Comment posted on [vd440d].\n⏱ 9:00 left"
+  },
+  {
+   "role": "assistant",
+   "content": "I'm curious about the retired detective video now. Seems interesting.",
+   "tool_calls": [
+    {
+     "id": "call_60064587394648952",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v6fab0\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3t3V5UkrbYeTgsfL4/hfzEv5eHunWFn4W552PaRxwSSQ4YRBk8WttTVyCsCGnyriEm0ELo8/SPotVxHBYoIFaru9efRYN1ADC44HfG6/ppxJHubVy/ZTr91PvSvKq19xj+cLwwhFvjgyy23VdqlZiDz2m8MN/wilaXZipbKzYofHa9k2IunCLJQN4Pe9jrVgiQxePMhmzApQ8jLqgqGXQ5I7s513FPiGy8l1+8qp3oV"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_60064587394648952",
+   "name": "watch_video",
+   "content": "▶ You watched \"Retired detective teaches kids how to solve mysteries\" by @mysterydesk (1:24).\nKids hunt for clues in a classroom mystery game.\n21.5K views · 947 likes · 28 comments\n⏱ 7:36 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was actually pretty clever. I'll like it and move on.",
+   "tool_calls": [
+    {
+     "id": "call_15506968865786963958",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v6fab0\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vK1plUkNPhQr+G9OQ4YTpFtvqBo1tkJQdsby6i8DSk4sR70wttwtJAP3w+0Q6+L1ZP8lelgVJyKFG1+pCoEx1NetoQ//qmXte6cSFrNMV9xdj39KqWrtHN1pmpMm6TyFHRAeCg376tJ4H48WEuRdnqFFYI04DsY5fVk5dQKl88BJmKqws+lJEFjXVYnKV4DJCuO5dEKF81t2JldOU0vdIomk5fBqM+DaGGldOVU443"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15506968865786963958",
+   "name": "like_video",
+   "content": "♥ Liked [v6fab0].\n⏱ 7:35 left"
+  },
+  {
+   "role": "assistant",
+   "content": "I'll see what else is on the feed.",
+   "tool_calls": [
+    {
+     "id": "call_11986909694782285983",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3so0wRUen1LeUdtREq7ji4AHHmdPlIM89ifM+ogrjYwfiogSZ56KqbrvWvNli8zaQLzpTilSxr9C16llqlPax/YIcq4s4atGuJIWa5lD9UE3BIDsvhuwXLFQvYoHVJ005doRNII0rNKMHeyU6Ns6wVMRbJY/w74kNlYk2c367c571duDzHSD2HO5sQ7TIsWd85iynucLYJWfQEoXPMr1dyKC79w352bmjINgPl6zw5i"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11986909694782285983",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v98bef] \"This AI just did something its creators CAN'T explain 😳🤖\" — @neuralnotes · 1:23 · 3.1K views · 152 likes · #machinelearning #artificialintelligence\n2. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n3. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n4. [v8506c] \"This lake is so clear it looks FAKE 🤯\" — @oceanbreath · 0:28 · 9.9K views · 409 likes · #asmr #calm\n5. [v1d7d6] \"Toddler tries to tell her first joke\" — @skitcity · 0:20 · 843.8K views · 54.6K likes · #memes #skit\n⏱ 7:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": "I'm in the mood for something relaxing now, so I'll go with the mountain cabin video.",
+   "tool_calls": [
+    {
+     "id": "call_8689552638868349853",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v90c0e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3s6dAtJqoHGOPsMkUYFRmLiHJBDpq0dwS54AGT0HxiDff6DO5snH6vjinnOKjni1wMNxJexDYvXih/v1xuhlw3oeXD6xE5pQSkLM3NeWvhH0tWoLG/7v5ZEVdKcV7FK3RLKQVWnEfvGx/wSaEERRFJ6M2ozGcot6s97thRwYG3md7TRNKgJqNdSmqWhuIvF+xk4/2QamKWQZ1r0T31BEWUI3+SUeWWkrbP992UEf2sV"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8689552638868349853",
+   "name": "watch_video",
+   "content": "▶ You watched \"Sunrise over the mountains from a tiny cabin 🌄\" by @wander.wide (0:15).\nA time-lapse of fog lifting off a valley while coffee brews.\n26.8K views · 2K likes · 42 comments\n⏱ 7:05 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was nice. I've got a bit more time—think I'll see what the AI video is about.",
+   "tool_calls": [
+    {
+     "id": "call_9516200291154201600",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v98bef\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v07mf6yfdJQH7UAYcwJpfzhpjKaT3tI88/BTZ3ibtuv6c5DNKExrrKcw3Fezjy7Vm7itbdQuTqV3bkHsmtm0z4dRRLLni5QCxrfN/e0k7xvKKBnk2teFgY20GLfu0jlefVpaMq6rJCZnIzciYa+K3cIrhLtLFqGX0Um0wLpKMyPk4f4CAN1leIx5EbB80xbdVXHdv36Wk+ZQIPAUS9JM4Pnw1cM5TJaKG0i7ahFzeg"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9516200291154201600",
+   "name": "watch_video",
+   "content": "▶ You watched \"This AI just did something its creators CAN'T explain 😳🤖\" by @neuralnotes (1:23).\nA dramatic voice-over about an AI system producing unexpected behavior in a lab test.\n3.1K views · 152 likes · 6 comments\n⏱ 5:42 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was a bit sensationalized, but kind of interesting. I'll close the app for now and get back to my day.",
+   "tool_calls": [
+    {
+     "id": "call_6270894151683220606",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tBeScYuXgx8PpKRD5L4bW5qdNbpNBciQb8vEEB+Ym8/wX6rzYPygSskpK4odRE7FMZ51veJrOSngHq/yQVhGQEwJLRzpfXkKNwHWC6x1g5Y6RDIuL15/baX7koKfJEgAh3vGpFNT7wT8pK3ONx1NJUprpvdzrrYVUqUeTs6GVwx5j8e6ccdDjwvwRUzUHdlh9rjI1ZCN3X0+I8y9Ja6FSfi7+hCJtv0lI2uzZmTPs0"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6270894151683220606",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 681,
+    "completion_tokens": 38,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That little league video sounds wholesome—I'll check that one out.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 48.0,
+   "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 65,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was great. I'll leave a quick comment to support the kid.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 60.0,
+   "usage": {
+    "prompt_tokens": 915,
+    "completion_tokens": 35,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "I'm curious about the retired detective video now. Seems interesting.",
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 144.0,
+   "usage": {
+    "prompt_tokens": 1023,
+    "completion_tokens": 36,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was actually pretty clever. I'll like it and move on.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 145.0,
+   "usage": {
+    "prompt_tokens": 1089,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "I'll see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 160.0,
+   "usage": {
+    "prompt_tokens": 1410,
+    "completion_tokens": 45,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "I'm in the mood for something relaxing now, so I'll go with the mountain cabin video.",
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 175.0,
+   "usage": {
+    "prompt_tokens": 1534,
+    "completion_tokens": 46,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was nice. I've got a bit more time—think I'll see what the AI video is about.",
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 258.0,
+   "usage": {
+    "prompt_tokens": 1664,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was a bit sensationalized, but kind of interesting. I'll close the app for now and get back to my day.",
+   "n_calls": 1
+  }
+ ]
+}

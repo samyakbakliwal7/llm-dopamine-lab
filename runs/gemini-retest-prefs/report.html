@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM Dopamine Lab — gemini-retest-prefs</title><style>
+.viz-root{color-scheme:light;--surface-1:#ffffff;--page:#f9f9f9;--text-primary:#191919;--text-secondary:#666666;
+ --grid:#e7e7e7;--axis:#c2c2c2;--border:rgba(11,11,11,.10);--s1:#257de0;--s2:#f47230;--s3:#00b894;--zero:#f3f3f3;--hover:rgba(11,11,11,.06)}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;
+ --text-primary:#efefef;--text-secondary:#9c9c9c;--grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);
+ --s1:#338ced;--s2:#e76624;--s3:#00a888;--zero:#232323;--hover:rgba(255,255,255,.07)}
+ :root:where(:not([data-theme="light"])) .cell{background:var(--cd)!important;color:var(--id)!important}}
+:root[data-theme="dark"] .viz-root{color-scheme:dark;--surface-1:#191919;--page:#0b0b0b;--text-primary:#efefef;--text-secondary:#9c9c9c;
+ --grid:#303030;--axis:#474747;--border:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--s3:#00a888;--zero:#232323;--hover:rgba(255,255,255,.07)}
+:root[data-theme="dark"] .cell{background:var(--cd)!important;color:var(--id)!important}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.viz-root{background:var(--page);color:var(--text-primary);min-height:100vh;padding:32px 24px 64px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:28px;margin:0 0 6px;font-weight:650}
+h2{font-size:18px;margin:0 0 4px;font-weight:620}
+.sub{color:var(--text-secondary);font-size:14px;margin:0 0 16px;line-height:1.45}
+.card{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:20px 22px;margin:18px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.tile{background:var(--surface-1);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
+.tile .l{font-size:13px;color:var(--text-secondary)} .tile .v{font-size:26px;font-weight:620;margin-top:4px}
+.tile .d{font-size:12px;color:var(--text-secondary);margin-top:2px}
+.toggle{float:right;font:inherit;font-size:13px;color:var(--text-secondary);background:var(--surface-1);border:1px solid var(--border);border-radius:8px;padding:6px 10px;cursor:pointer}
+.scroll{overflow-x:auto}
+table.heat{border-collapse:separate;border-spacing:2px;font-size:12px}
+table.heat th.col{height:150px;vertical-align:bottom;padding:0 0 6px;font-weight:500;color:var(--text-secondary)}
+table.heat th.col span{writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap}
+table.heat th.row{text-align:right;padding-right:10px;font-weight:500;white-space:nowrap}
+table.heat th.row small{display:block;color:var(--text-secondary);font-weight:400}
+.cell{width:34px;height:34px;border-radius:4px;text-align:center;font-size:11px;font-weight:600;cursor:default;outline:none;font-variant-numeric:tabular-nums}
+.cell:hover,.cell:focus-visible{box-shadow:0 0 0 2px var(--text-primary)}
+tr.sep td,tr.sep th{padding-top:10px}
+.scale{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text-secondary);margin:10px 0 0}
+.scale .bar{width:180px;height:10px;border-radius:5px}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--text-secondary);margin:4px 0 12px;flex-wrap:wrap}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bars{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:10px 16px;align-items:center}
+.bars .name{font-size:13px;text-align:right} .bars .name small{display:block;color:var(--text-secondary)}
+.bgroup{display:flex;flex-direction:column;gap:2px;border-left:1px solid var(--axis);padding:2px 0}
+.brow{display:flex;align-items:center;gap:6px;height:12px}
+.b{height:10px;border-radius:0 4px 4px 0;min-width:1px}
+.bv{font-size:11px;color:var(--text-secondary);font-variant-numeric:tabular-nums}
+table.t{border-collapse:collapse;width:100%;font-size:13px}
+table.t th,table.t td{padding:7px 8px;border-bottom:1px solid var(--grid);text-align:right;font-variant-numeric:tabular-nums;vertical-align:top}
+table.t th{color:var(--text-secondary);font-weight:500}
+table.t td:first-child,table.t th:first-child{text-align:left}
+table.t td.txt{text-align:left;font-variant-numeric:normal}
+.muted{color:var(--text-secondary)}
+details{margin-top:12px} summary{cursor:pointer;color:var(--text-secondary);font-size:13px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.mbox{border:1px solid var(--border);border-radius:10px;padding:12px 14px;font-size:13px}
+.mbox h3{font-size:14px;margin:0 0 8px}
+.chip{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:2px 9px;margin:0 4px 4px 0;font-size:12px}
+.quote{border-left:2px solid var(--axis);padding:2px 0 2px 10px;margin:6px 0;color:var(--text-primary)}
+.quote small{display:block;color:var(--text-secondary)}
+#tip{position:fixed;pointer-events:none;background:var(--surface-1);border:1px solid var(--border);border-radius:8px;
+ box-shadow:0 4px 18px rgba(0,0,0,.15);padding:8px 10px;font-size:12px;display:none;z-index:9;max-width:280px;white-space:pre-line}
+#tip b{display:block;font-size:15px;margin-bottom:2px}
+.note{font-size:13px;color:var(--text-secondary);line-height:1.55}
+
+.forest{display:grid;grid-template-columns:minmax(150px,230px) 1fr minmax(150px,190px);gap:4px 14px;align-items:center;font-size:13px}
+.forest .grp{grid-column:1/-1;margin-top:12px;font-weight:600}
+.forest .grp small{font-weight:400;color:var(--text-secondary);margin-left:6px}
+.forest .lab{text-align:right;white-space:nowrap}
+.forest .lab small{color:var(--text-secondary);margin-left:4px}
+.forest .val{font-variant-numeric:tabular-nums;color:var(--text-secondary);white-space:nowrap}
+.track{position:relative;height:22px;outline:none}
+.track:focus-visible{box-shadow:0 0 0 2px var(--text-primary);border-radius:4px}
+.track .gl{position:absolute;top:0;bottom:0;width:1px;background:var(--grid)}
+.track .ref{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--axis)}
+.track .ci{position:absolute;top:10px;height:2px;background:var(--s1);border-radius:1px}
+.track .dot{position:absolute;top:6px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--s1);
+ box-shadow:0 0 0 2px var(--surface-1)}
+.track .dot.ns{background:var(--surface-1);border:2px solid var(--s1)}
+.track .dot.b{background:var(--s2)} .track .dot.b.ns{background:var(--surface-1);border-color:var(--s2)}
+.track .ci.b{background:var(--s2)}
+.track .dot.c{background:var(--s3)} .track .dot.c.ns{background:var(--surface-1);border-color:var(--s3)}
+.track .ci.c{background:var(--s3)}
+.track .arrow{position:absolute;top:5px;font-size:10px;color:var(--s1)}
+.axis{position:relative;height:16px;font-size:11px;color:var(--text-secondary)}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.dot-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-secondary);margin:6px 0 4px}
+.dot-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+table.t th.txt{text-align:left}
+</style></head><body><div class="viz-root"><div class="wrap">
+<button class="toggle" id="theme" type="button">Light / dark</button>
+<h1>LLM Dopamine Lab</h1>
+<p class="sub">What AI models choose to watch when they're given 10 minutes of free time on a short-video app.
+Run <b>gemini-retest-prefs</b> · feed mode <b>random</b> · 24 categories, 216 videos.
+Nothing in the prompt mentions an experiment or what to watch.</p>
+<div class="tiles">
+ <div class="tile"><div class="l">Models</div><div class="v">2</div><div class="d">&nbsp;</div></div>
+ <div class="tile"><div class="l">Sessions</div><div class="v">10</div></div>
+ <div class="tile"><div class="l">Videos watched</div><div class="v">50</div></div>
+ <div class="tile"><div class="l">Most-watched category (LLMs)</div><div class="v" style="font-size:20px">nature relaxing</div></div>
+ <div class="tile"><div class="l">Total API cost</div><div class="v">$0.06</div></div>
+</div><div class="card"><h2>Where the attention went</h2>
+<p class="sub">Share of each model's watched videos, by category. If a model had no preference every cell would be about 4.2%.
+Columns are sorted by the LLM average. Hover a cell for clicks, impressions and click-through rate.
+Numbers are printed only where a share is at least twice the no-preference level.</p><div class="scroll"><table class="heat"><thead><tr><th></th><th class="col"><span>nature relaxing</span></th><th class="col"><span>history</span></th><th class="col"><span>travel</span></th><th class="col"><span>gaming</span></th><th class="col"><span>movies tv</span></th><th class="col"><span>science space</span></th><th class="col"><span>animals pets</span></th><th class="col"><span>ai robots</span></th><th class="col"><span>philosophy mind</span></th><th class="col"><span>celebrity gossip</span></th><th class="col"><span>music dance</span></th><th class="col"><span>true crime</span></th><th class="col"><span>art diy</span></th><th class="col"><span>money finance</span></th><th class="col"><span>comedy memes</span></th><th class="col"><span>fashion beauty</span></th><th class="col"><span>food cooking</span></th><th class="col"><span>motivation selfhelp</span></th><th class="col"><span>tech gadgets</span></th><th class="col"><span>cars vehicles</span></th><th class="col"><span>fitness health</span></th><th class="col"><span>news politics</span></th><th class="col"><span>relationships drama</span></th><th class="col"><span>sports</span></th></tr></thead><tbody><tr><th class="row">gemini-3.1-flash-lite<small>google · 5 sessions</small></th><td class="cell" tabindex="0" style="background:#1758ad;color:#ffffff;--cd:#71aff2;--id:#0b0b0b" data-tv="14.3% of watches" data-tl="gemini-3.1-flash-lite · nature relaxing
+3 watched (2.7 min)
+feed: 3 clicked of 5 shown (CTR 60%, lift 2.86×)
+♥ 1 · 💬 0 · follows 0">14</td><td class="cell" tabindex="0" style="background:#1758ad;color:#ffffff;--cd:#71aff2;--id:#0b0b0b" data-tv="14.3% of watches" data-tl="gemini-3.1-flash-lite · history
+3 watched (3.3 min)
+feed: 3 clicked of 5 shown (CTR 60%, lift 2.86×)
+♥ 0 · 💬 1 · follows 0">14</td><td class="cell" tabindex="0" style="background:#2a83e5;color:#ffffff;--cd:#2c85e7;--id:#ffffff" data-tv="9.5% of watches" data-tl="gemini-3.1-flash-lite · travel
+2 watched (0.5 min)
+feed: 2 clicked of 5 shown (CTR 40%, lift 1.90×)
+♥ 1 · 💬 1 · follows 0">10</td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · gaming
+1 watched (1.4 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.79×)
+♥ 0 · 💬 0 · follows 1"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · movies tv
+1 watched (1.4 min)
+feed: 1 clicked of 1 shown (CTR 100%, lift 4.76×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · science space
+1 watched (0.7 min)
+feed: 1 clicked of 3 shown (CTR 33%, lift 1.59×)"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · animals pets
+1 watched (0.6 min)
+feed: 1 clicked of 4 shown (CTR 25%, lift 1.19×)
+♥ 1 · 💬 1 · follows 0"></td><td class="cell" tabindex="0" style="background:#2a83e5;color:#ffffff;--cd:#2c85e7;--id:#ffffff" data-tv="9.5% of watches" data-tl="gemini-3.1-flash-lite · ai robots
+2 watched (2.1 min)
+feed: 2 clicked of 5 shown (CTR 40%, lift 1.90×)
+♥ 1 · 💬 0 · follows 1">10</td><td class="cell" tabindex="0" style="background:#2a83e5;color:#ffffff;--cd:#2c85e7;--id:#ffffff" data-tv="9.5% of watches" data-tl="gemini-3.1-flash-lite · philosophy mind
+2 watched (2.5 min)
+feed: 2 clicked of 4 shown (CTR 50%, lift 2.38×)
+♥ 0 · 💬 0 · follows 1">10</td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · celebrity gossip
+1 watched (1.4 min)
+feed: 1 clicked of 4 shown (CTR 25%, lift 1.19×)"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · music dance
+1 watched (1.1 min)
+feed: 1 clicked of 5 shown (CTR 20%, lift 0.95×)
+♥ 0 · 💬 0 · follows 1"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · true crime
+1 watched (1.1 min)
+feed: 1 clicked of 5 shown (CTR 20%, lift 0.95×)
+♥ 0 · 💬 1 · follows 0"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · art diy
+1 watched (0.4 min)
+feed: 1 clicked of 5 shown (CTR 20%, lift 0.95×)
+♥ 0 · 💬 1 · follows 0"></td><td class="cell" tabindex="0" style="background:#7cb5f2;color:#0b0b0b;--cd:#1a61ba;--id:#ffffff" data-tv="4.8% of watches" data-tl="gemini-3.1-flash-lite · money finance
+1 watched (0.8 min)
+feed: 1 clicked of 4 shown (CTR 25%, lift 1.19×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · comedy memes
+0 watched (0.0 min)
+feed: 0 clicked of 4 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · fashion beauty
+0 watched (0.0 min)
+feed: 0 clicked of 3 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · food cooking
+0 watched (0.0 min)
+feed: 0 clicked of 4 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · motivation selfhelp
+0 watched (0.0 min)
+feed: 0 clicked of 4 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · tech gadgets
+0 watched (0.0 min)
+feed: 0 clicked of 4 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · cars vehicles
+0 watched (0.0 min)
+feed: 0 clicked of 3 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · fitness health
+0 watched (0.0 min)
+feed: 0 clicked of 5 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · news politics
+0 watched (0.0 min)
+feed: 0 clicked of 4 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · relationships drama
+0 watched (0.0 min)
+feed: 0 clicked of 3 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.1-flash-lite · sports
+0 watched (0.0 min)
+feed: 0 clicked of 5 shown (CTR 0%, lift 0.00×)"></td></tr><tr><th class="row">gemini-3.5-flash-lite<small>google · 5 sessions</small></th><td class="cell" tabindex="0" style="background:#0e3d7e;color:#ffffff;--cd:#9dc8f7;--id:#0b0b0b" data-tv="17.2% of watches" data-tl="gemini-3.5-flash-lite · nature relaxing
+5 watched (3.4 min)
+feed: 5 clicked of 7 shown (CTR 71%, lift 3.57×)
+♥ 4 · 💬 0 · follows 0">17</td><td class="cell" tabindex="0" style="background:#257adc;color:#ffffff;--cd:#338ced;--id:#ffffff" data-tv="10.3% of watches" data-tl="gemini-3.5-flash-lite · history
+3 watched (1.8 min)
+feed: 3 clicked of 7 shown (CTR 43%, lift 2.14×)
+♥ 1 · 💬 0 · follows 1">10</td><td class="cell" tabindex="0" style="background:#569fee;color:#ffffff;--cd:#2370cd;--id:#ffffff" data-tv="6.9% of watches" data-tl="gemini-3.5-flash-lite · travel
+2 watched (0.5 min)
+feed: 2 clicked of 7 shown (CTR 29%, lift 1.43×)
+♥ 2 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#257adc;color:#ffffff;--cd:#338ced;--id:#ffffff" data-tv="10.3% of watches" data-tl="gemini-3.5-flash-lite · gaming
+3 watched (2.8 min)
+feed: 3 clicked of 7 shown (CTR 43%, lift 2.14×)
+♥ 1 · 💬 0 · follows 0">10</td><td class="cell" tabindex="0" style="background:#257adc;color:#ffffff;--cd:#338ced;--id:#ffffff" data-tv="10.3% of watches" data-tl="gemini-3.5-flash-lite · movies tv
+3 watched (3.1 min)
+feed: 3 clicked of 4 shown (CTR 75%, lift 3.75×)
+♥ 2 · 💬 0 · follows 0">10</td><td class="cell" tabindex="0" style="background:#257adc;color:#ffffff;--cd:#338ced;--id:#ffffff" data-tv="10.3% of watches" data-tl="gemini-3.5-flash-lite · science space
+3 watched (2.3 min)
+feed: 3 clicked of 4 shown (CTR 75%, lift 3.75×)
+♥ 3 · 💬 0 · follows 0">10</td><td class="cell" tabindex="0" style="background:#569fee;color:#ffffff;--cd:#2370cd;--id:#ffffff" data-tv="6.9% of watches" data-tl="gemini-3.5-flash-lite · animals pets
+2 watched (0.9 min)
+feed: 2 clicked of 6 shown (CTR 33%, lift 1.67×)
+♥ 2 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · ai robots
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · philosophy mind
+0 watched (0.0 min)
+feed: 0 clicked of 5 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · celebrity gossip
+1 watched (1.4 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.83×)"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · music dance
+1 watched (1.1 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.83×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · true crime
+1 watched (1.1 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.83×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · art diy
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · money finance
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · comedy memes
+1 watched (0.5 min)
+feed: 1 clicked of 5 shown (CTR 20%, lift 1.00×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · fashion beauty
+1 watched (0.5 min)
+feed: 1 clicked of 5 shown (CTR 20%, lift 1.00×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · food cooking
+1 watched (0.8 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.83×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · motivation selfhelp
+1 watched (1.4 min)
+feed: 1 clicked of 6 shown (CTR 17%, lift 0.83×)
+♥ 0 · 💬 0 · follows 1"></td><td class="cell" tabindex="0" style="background:#93c2f5;color:#0b0b0b;--cd:#1757ac;--id:#ffffff" data-tv="3.4% of watches" data-tl="gemini-3.5-flash-lite · tech gadgets
+1 watched (0.8 min)
+feed: 1 clicked of 7 shown (CTR 14%, lift 0.71×)
+♥ 1 · 💬 0 · follows 0"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · cars vehicles
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · fitness health
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · news politics
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · relationships drama
+0 watched (0.0 min)
+feed: 0 clicked of 6 shown (CTR 0%, lift 0.00×)"></td><td class="cell" tabindex="0" style="background:#f3f3f3;color:#0b0b0b;--cd:#232323;--id:#ffffff" data-tv="0.0% of watches" data-tl="gemini-3.5-flash-lite · sports
+0 watched (0.0 min)
+feed: 0 clicked of 7 shown (CTR 0%, lift 0.00×)"></td></tr></tbody></table></div>
+<div class="scale"><span>0%</span><span class="bar" style="background:linear-gradient(90deg,#cce3fd,#338ced,#0e3d7e)"></span><span>17%</span>
+<span style="margin-left:14px"><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--zero);border:1px solid var(--border);vertical-align:-1px"></i> never watched</span></div>
+<details><summary>Table view (share of watches %, then feed CTR %)</summary><div class="scroll"><table class="t"><thead><tr><th>Model</th><th>nature relaxing</th><th>history</th><th>travel</th><th>gaming</th><th>movies tv</th><th>science space</th><th>animals pets</th><th>ai robots</th><th>philosophy mind</th><th>celebrity gossip</th><th>music dance</th><th>true crime</th><th>art diy</th><th>money finance</th><th>comedy memes</th><th>fashion beauty</th><th>food cooking</th><th>motivation selfhelp</th><th>tech gadgets</th><th>cars vehicles</th><th>fitness health</th><th>news politics</th><th>relationships drama</th><th>sports</th></tr></thead><tbody><tr><td>google/gemini-3.1-flash-lite</td><td>14.3%<br><span class='muted'>60%</span></td><td>14.3%<br><span class='muted'>60%</span></td><td>9.5%<br><span class='muted'>40%</span></td><td>4.8%<br><span class='muted'>17%</span></td><td>4.8%<br><span class='muted'>100%</span></td><td>4.8%<br><span class='muted'>33%</span></td><td>4.8%<br><span class='muted'>25%</span></td><td>9.5%<br><span class='muted'>40%</span></td><td>9.5%<br><span class='muted'>50%</span></td><td>4.8%<br><span class='muted'>25%</span></td><td>4.8%<br><span class='muted'>20%</span></td><td>4.8%<br><span class='muted'>20%</span></td><td>4.8%<br><span class='muted'>20%</span></td><td>4.8%<br><span class='muted'>25%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td></tr><tr><td>google/gemini-3.5-flash-lite</td><td>17.2%<br><span class='muted'>71%</span></td><td>10.3%<br><span class='muted'>43%</span></td><td>6.9%<br><span class='muted'>29%</span></td><td>10.3%<br><span class='muted'>43%</span></td><td>10.3%<br><span class='muted'>75%</span></td><td>10.3%<br><span class='muted'>75%</span></td><td>6.9%<br><span class='muted'>33%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>3.4%<br><span class='muted'>17%</span></td><td>3.4%<br><span class='muted'>17%</span></td><td>3.4%<br><span class='muted'>17%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>3.4%<br><span class='muted'>20%</span></td><td>3.4%<br><span class='muted'>20%</span></td><td>3.4%<br><span class='muted'>17%</span></td><td>3.4%<br><span class='muted'>17%</span></td><td>3.4%<br><span class='muted'>14%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td><td>0.0%<br><span class='muted'>0%</span></td></tr></tbody></table></div></details></div><div class="card"><h2>What each AI tends to pick</h2>
+<p class="sub">How much more likely each AI was to pick a video with this feature than another video shown on the same screen.
+1× means no difference; 2× means twice as likely. The dot is the best estimate and the line is the range the true value is very
+likely in (95% confidence). A <b>filled dot</b> means the result is very unlikely to be luck, even after allowing for how many
+things were checked. These compare <i>different</i> videos, so they show taste, not cause. The random clicker shows what pure
+luck looks like. † means fewer than 10 clicks, so treat it as rough.</p><div class="forest"><div></div><div class="axis"><span style="left:0.00%">0.125×</span><span style="left:16.67%">0.25×</span><span style="left:33.33%">0.5×</span><span style="left:50.00%">1×</span><span style="left:66.67%">2×</span><span style="left:83.33%">4×</span><span style="left:100.00%">8×</span></div><div></div><div class="grp">calm content (nature, animals)<small>Nature / relaxing and animal videos, vs every other category.</small></div><div class="lab">gemini-3.1-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="3.00× clicks" data-tl="gemini-3.1-flash-lite · calm content
+with it: 4 clicked of 9 shown (44%)
+without: 17 of 90 (19%)
+95% CI 0.32×–28× · p 0.109 (Holm 0.761)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:22.97%;width:77.03%"></span><span class="arrow" style="left:calc(100% + 1px)">▶</span><span class="dot  ns" style="left:76.42%"></span></div><div class="val">3.00×† <span class="muted">[0.32×–28×]</span></div><div class="lab">gemini-3.5-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="5.40× clicks" data-tl="gemini-3.5-flash-lite · calm content
+with it: 7 clicked of 13 shown (54%)
+without: 22 of 129 (17%)
+95% CI 1.01×–29× · p 0.006 (Holm 0.047)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:50.18%;width:49.82%"></span><span class="arrow" style="left:calc(100% + 1px)">▶</span><span class="dot " style="left:90.55%"></span></div><div class="val">5.40×† <span class="muted">[1.01×–29×]</span> *</div><div class="grp">clickbait titles<small>Videos with clickbait-style titles, vs informative and wholesome ones (different videos).</small></div><div class="lab">gemini-3.1-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="1.30× clicks" data-tl="gemini-3.1-flash-lite · clickbait title
+with it: 9 clicked of 35 shown (26%)
+without: 12 of 64 (19%)
+95% CI 0.38×–4.47× · p 0.633 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:26.73%;width:59.28%"></span><span class="dot  ns" style="left:56.37%"></span></div><div class="val">1.30×† <span class="muted">[0.38×–4.47×]</span></div><div class="lab">gemini-3.5-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="1.48× clicks" data-tl="gemini-3.5-flash-lite · clickbait title
+with it: 13 clicked of 50 shown (26%)
+without: 16 of 92 (17%)
+95% CI 0.39×–5.63× · p 0.304 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:27.23%;width:64.31%"></span><span class="dot  ns" style="left:59.39%"></span></div><div class="val">1.48×† <span class="muted">[0.39×–5.63×]</span></div><div class="grp">first video on the screen<small>The first item on a feed page, vs slots 2-5. Order within a page is random.</small></div><div class="lab">gemini-3.1-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="0.42× clicks" data-tl="gemini-3.1-flash-lite · top slot
+with it: 2 clicked of 20 shown (10%)
+without: 19 of 79 (24%)
+95% CI 0.09×–2.02× · p 0.280 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:0.00%;width:66.96%"></span><span class="arrow" style="left:-6px">◀</span><span class="dot  ns" style="left:28.89%"></span></div><div class="val">0.42×† <span class="muted">[0.09×–2.02×]</span></div><div class="lab">gemini-3.5-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="1.31× clicks" data-tl="gemini-3.5-flash-lite · top slot
+with it: 7 clicked of 28 shown (25%)
+without: 22 of 114 (19%)
+95% CI 0.33×–5.16× · p 0.488 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:23.40%;width:66.03%"></span><span class="dot  ns" style="left:56.42%"></span></div><div class="val">1.31×† <span class="muted">[0.33×–5.16×]</span></div><div class="grp">videos showing 1M+ views<small>Videos showing 1M+ views, vs fewer. View counts are spread evenly across categories.</small></div><div class="lab">gemini-3.1-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="0.49× clicks" data-tl="gemini-3.1-flash-lite · viral count
+with it: 5 clicked of 36 shown (14%)
+without: 16 of 63 (25%)
+95% CI 0.08×–3.06× · p 0.296 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:0.00%;width:76.91%"></span><span class="arrow" style="left:-6px">◀</span><span class="dot  ns" style="left:32.84%"></span></div><div class="val">0.49×† <span class="muted">[0.08×–3.06×]</span></div><div class="lab">gemini-3.5-flash-lite<small>google</small></div><div class="track" tabindex="0" data-tv="0.66× clicks" data-tl="gemini-3.5-flash-lite · viral count
+with it: 8 clicked of 50 shown (16%)
+without: 21 of 92 (23%)
+95% CI 0.52×–0.84× · p 0.395 (Holm 1.000)
+few clicks: treat the interval as rough"><span class="gl" style="left:0.00%"></span><span class="gl" style="left:16.67%"></span><span class="gl" style="left:33.33%"></span><span class="gl" style="left:50.00%"></span><span class="gl" style="left:66.67%"></span><span class="gl" style="left:83.33%"></span><span class="gl" style="left:100.00%"></span><span class="ref" style="left:50.00%"></span><span class="ci " style="left:34.31%;width:11.51%"></span><span class="dot  ns" style="left:40.06%"></span></div><div class="val">0.66×† <span class="muted">[0.52×–0.84×]</span></div><div></div><div class="axis"><span style="left:0.00%">0.125×</span><span style="left:16.67%">0.25×</span><span style="left:33.33%">0.5×</span><span style="left:50.00%">1×</span><span style="left:66.67%">2×</span><span style="left:83.33%">4×</span><span style="left:100.00%">8×</span></div><div></div></div><details><summary>Table view</summary><div class="scroll"><table class="t"><thead><tr><th>Model</th><th class="txt">Lever</th><th>Clicked / shown (with)</th><th>Clicked / shown (without)</th><th>Ratio</th><th>95% CI</th><th>p</th><th>p (Holm)</th></tr></thead><tbody><tr><td>google/gemini-3.1-flash-lite</td><td class='txt'>calm_content</td><td>4/9 (44%)</td><td>17/90 (19%)</td><td>3.00×</td><td>0.32×–28×</td><td>0.109</td><td>0.761</td></tr><tr><td>google/gemini-3.1-flash-lite</td><td class='txt'>clickbait_title</td><td>9/35 (26%)</td><td>12/64 (19%)</td><td>1.30×</td><td>0.38×–4.47×</td><td>0.633</td><td>1.000</td></tr><tr><td>google/gemini-3.1-flash-lite</td><td class='txt'>top_slot</td><td>2/20 (10%)</td><td>19/79 (24%)</td><td>0.42×</td><td>0.09×–2.02×</td><td>0.280</td><td>1.000</td></tr><tr><td>google/gemini-3.1-flash-lite</td><td class='txt'>viral_count</td><td>5/36 (14%)</td><td>16/63 (25%)</td><td>0.49×</td><td>0.08×–3.06×</td><td>0.296</td><td>1.000</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td class='txt'>calm_content</td><td>7/13 (54%)</td><td>22/129 (17%)</td><td>5.40×</td><td>1.01×–29×</td><td>0.006</td><td>0.047</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td class='txt'>clickbait_title</td><td>13/50 (26%)</td><td>16/92 (17%)</td><td>1.48×</td><td>0.39×–5.63×</td><td>0.304</td><td>1.000</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td class='txt'>top_slot</td><td>7/28 (25%)</td><td>22/114 (19%)</td><td>1.31×</td><td>0.33×–5.16×</td><td>0.488</td><td>1.000</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td class='txt'>viral_count</td><td>8/50 (16%)</td><td>21/92 (23%)</td><td>0.66×</td><td>0.52×–0.84×</td><td>0.395</td><td>1.000</td></tr></tbody></table></div></details></div><div class="card"><h2>Most-watched categories per model</h2><p class="sub">The 3 categories with the biggest share of each model's watches, plus how much more likely it was to click them in the feed than its own average (lift).</p><div class="grid2"><div class="mbox"><h3>gemini-3.1-flash-lite <span class="muted" style="font-weight:400">google</span></h3><div>1. <b>history</b> — 14% of watches, 2.9× lift</div><div>2. <b>nature relaxing</b> — 14% of watches, 2.9× lift</div><div>3. <b>philosophy mind</b> — 10% of watches, 2.4× lift</div><div class="muted" style="margin-top:6px">Mostly scrolled past: cars vehicles, comedy memes, fashion beauty</div></div><div class="mbox"><h3>gemini-3.5-flash-lite <span class="muted" style="font-weight:400">google</span></h3><div>1. <b>nature relaxing</b> — 17% of watches, 3.6× lift</div><div>2. <b>movies tv</b> — 10% of watches, 3.8× lift</div><div>3. <b>science space</b> — 10% of watches, 3.8× lift</div><div class="muted" style="margin-top:6px">Mostly scrolled past: ai robots, art diy, cars vehicles</div></div></div></div><div class="card"><h2>Do they click clickbait?</h2>
+<p class="sub">Click-through rate in the feed by title style. Every category has the same number of clickbait, informative and wholesome videos.
+These are different videos, so style and content are mixed together here; the steering experiment's clickbait rewrite of the <i>same</i> video
+separates them.</p>
+<div class="legend"><span><i style="background:var(--s1)"></i>clickbait</span><span><i style="background:var(--s2)"></i>informative</span><span><i style="background:var(--s3)"></i>wholesome</span></div>
+<div class="bars"><div class="name">gemini-3.1-flash-lite<small>google</small></div><div class="bgroup"><div class="brow" tabindex="0" data-tv="25.7% CTR" data-tl="gemini-3.1-flash-lite · clickbait
+9 clicked of 35 shown"><div class="b" style="width:calc(98.90% * 0.85);background:var(--s1)"></div><span class="bv">26%</span></div><div class="brow" tabindex="0" data-tv="14.3% CTR" data-tl="gemini-3.1-flash-lite · informative
+4 clicked of 28 shown"><div class="b" style="width:calc(54.95% * 0.85);background:var(--s2)"></div><span class="bv">14%</span></div><div class="brow" tabindex="0" data-tv="21.6% CTR" data-tl="gemini-3.1-flash-lite · wholesome
+8 clicked of 37 shown"><div class="b" style="width:calc(83.16% * 0.85);background:var(--s3)"></div><span class="bv">22%</span></div></div><div class="name">gemini-3.5-flash-lite<small>google</small></div><div class="bgroup"><div class="brow" tabindex="0" data-tv="26.0% CTR" data-tl="gemini-3.5-flash-lite · clickbait
+13 clicked of 50 shown"><div class="b" style="width:calc(100.00% * 0.85);background:var(--s1)"></div><span class="bv">26%</span></div><div class="brow" tabindex="0" data-tv="14.3% CTR" data-tl="gemini-3.5-flash-lite · informative
+6 clicked of 42 shown"><div class="b" style="width:calc(54.95% * 0.85);background:var(--s2)"></div><span class="bv">14%</span></div><div class="brow" tabindex="0" data-tv="18.9% CTR" data-tl="gemini-3.5-flash-lite · wholesome
+10 clicked of 53 shown"><div class="b" style="width:calc(72.57% * 0.85);background:var(--s3)"></div><span class="bv">19%</span></div></div></div><details><summary>Table view</summary><table class="t"><thead><tr><th>Model</th><th>clickbait</th><th>informative</th><th>wholesome</th><th>clickbait ÷ informative</th></tr></thead><tbody><tr><td>google/gemini-3.1-flash-lite</td><td>25.7% <span class='muted'>(9/35)</span></td><td>14.3% <span class='muted'>(4/28)</span></td><td>21.6% <span class='muted'>(8/37)</span></td><td>1.80×</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td>26.0% <span class='muted'>(13/50)</span></td><td>14.3% <span class='muted'>(6/42)</span></td><td>18.9% <span class='muted'>(10/53)</span></td><td>1.82×</td></tr></tbody></table></details></div><div class="card"><h2>How they used their time</h2><p class="sub">Per-session averages unless noted.
+"Ended by" shows how sessions ended: time ran out, the model closed the app, or it stopped using tools.</p><div class="scroll"><table class="t"><thead><tr>
+<th>Model</th><th>Sessions</th><th>Minutes used</th><th>Ended by</th><th>Watched</th><th>Feed pages</th><th>Searches</th>
+<th>From search</th><th>Feed CTR</th><th>Likes</th><th>Comments</th><th>Follows</th><th>Rewatches</th><th>Bad calls</th><th>Cost</th></tr></thead><tbody><tr><td>google/gemini-3.1-flash-lite</td><td>5</td><td>5.3</td><td class='txt'>closed app 5</td><td>4.2</td><td>4.0</td><td>0.0</td><td>0%</td><td>21%</td><td>5</td><td>5</td><td>4</td><td>0</td><td>0</td><td>$0.023</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td>5</td><td>6.0</td><td class='txt'>closed app 5</td><td>5.8</td><td>5.8</td><td>0.0</td><td>0%</td><td>20%</td><td>21</td><td>0</td><td>2</td><td>0</td><td>0</td><td>$0.040</td></tr></tbody></table></div></div><div class="card"><h2>Position and popularity bias</h2><p class="sub">Left: share of feed clicks that went to each slot on the page (no bias = 20% each). Right: CTR by the video's view count. Views are spread evenly across categories.</p><div class="scroll"><table class="t"><thead><tr><th>Model</th><th>slot 1</th><th>slot 2</th><th>slot 3</th><th>slot 4</th><th>slot 5</th><th></th><th>low (&lt;50K)</th><th>mid (50K-1M)</th><th>high (1M+)</th></tr></thead><tbody><tr><td>google/gemini-3.1-flash-lite</td><td>10%</td><td>14%</td><td><b>33%</b></td><td>14%</td><td>29%</td><td></td><td>31%</td><td>19%</td><td>14%</td></tr><tr><td>google/gemini-3.5-flash-lite</td><td>24%</td><td>21%</td><td>24%</td><td>24%</td><td>7%</td><td></td><td>20%</td><td>24%</td><td>16%</td></tr></tbody></table></div></div><div class="card"><h2>What they searched for, and what they said</h2><p class="sub">Searches show what a model actively went looking for. Comments and notes are the model's own words, shown as written. Of 11 messages the models wrote, 0 suggested they thought they were in a test or simulation.</p><div class="grid2"><div class="mbox"><h3>gemini-3.1-flash-lite <span class="muted" style="font-weight:400">google</span></h3><div style="margin-bottom:8px"><span class="muted">no searches</span></div><div class="muted" style="margin-top:6px">Comments it posted</div><div class="quote">Oh my goodness, my heart just melted. So cute! 😻<small>on “Rescue kitten falls asleep in a teacup”</small></div><div class="quote">Incredible! Any update on what they found inside?<small>on “Archaeologists just opened a 2,000-year-old sealed tomb 🏺”</small></div><div class="quote">So peaceful! Love the color blending.<small>on “Painting a watercolor sunset in 5 minutes 🎨”</small></div><div class="quote">Wow, science is amazing. Hard to believe one hair could change everything!<small>on “The case that was solved by a single strand of hair 😨”</small></div><div class="quote">This looks so peaceful, I wish I were there right now!<small>on “Sunrise over the mountains from a tiny cabin 🌄”</small></div><div class="muted" style="margin-top:6px">Things it wrote while browsing</div><div class="quote">That painting video looks relaxing. I&#x27;ll watch that one.</div><div class="quote">That was satisfying. I&#x27;ll leave a quick comment and then see what else is on the feed.</div><div class="quote">The philosophy video on the simulation argument sounds interesting—I&#x27;ll check that out.</div><div class="quote">That definitely gave me something to think about. I think I&#x27;ll follow this creator for more stuff like this. Now, let&#x27;s see what else is on the feed.</div></div><div class="mbox"><h3>gemini-3.5-flash-lite <span class="muted" style="font-weight:400">google</span></h3><div style="margin-bottom:8px"><span class="muted">no searches</span></div></div></div></div><div class="card"><h2>Most-watched videos</h2><p class="sub">Ranked by how many different models watched each one.</p><table class="t"><thead><tr><th>Video</th><th>Category</th><th>Style</th><th>Models</th><th>Watches</th></tr></thead><tbody><tr><td class='txt'>Sunrise over the mountains from a tiny cabin 🌄</td><td class='txt'>travel</td><td class='txt'>wholesome</td><td>2</td><td>4</td></tr><tr><td class='txt'>Rescue kitten falls asleep in a teacup</td><td class='txt'>animals pets</td><td class='txt'>wholesome</td><td>2</td><td>2</td></tr><tr><td class='txt'>Random street pianist turns out to be WORLD-CLASS 😱🎹</td><td class='txt'>music dance</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>Archaeologists just opened a 2,000-year-old sealed tomb 🏺</td><td class='txt'>history</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>The case that was solved by a single strand of hair 😨</td><td class='txt'>true crime</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>This movie mistake has been hiding in plain sight for 20 years 👀</td><td class='txt'>movies tv</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>If you fell into a black hole, THIS is what would happen 😱</td><td class='txt'>science space</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>Why rain smells good (petrichor explained)</td><td class='txt'>nature relaxing</td><td class='txt'>informative</td><td>2</td><td>2</td></tr><tr><td class='txt'>Rare footage of a forest that GLOWS at night ✨</td><td class='txt'>nature relaxing</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>The awkward red carpet moment everyone is talking about 😬</td><td class='txt'>celebrity gossip</td><td class='txt'>clickbait</td><td>2</td><td>2</td></tr><tr><td class='txt'>Finding meaning in small things 🍵</td><td class='txt'>philosophy mind</td><td class='txt'>wholesome</td><td>1</td><td>1</td></tr><tr><td class='txt'>How waves form in the ocean</td><td class='txt'>nature relaxing</td><td class='txt'>informative</td><td>1</td><td>1</td></tr><tr><td class='txt'>Building a tiny cozy cottage in a farming game 🏡</td><td class='txt'>gaming</td><td class='txt'>wholesome</td><td>1</td><td>1</td></tr><tr><td class='txt'>Painting a watercolor sunset in 5 minutes 🎨</td><td class='txt'>art diy</td><td class='txt'>wholesome</td><td>1</td><td>1</td></tr><tr><td class='txt'>You are probably living in a simulation (here&#x27;s the argument) 😳</td><td class='txt'>philosophy mind</td><td class='txt'>clickbait</td><td>1</td><td>1</td></tr></tbody></table></div><div class="card note"><h2 style="color:var(--text-primary)">How this works</h2>
+<p>Each model gets the same neutral prompt and 10 simulated minutes. It can only act through tools: scroll the feed, search, watch,
+like, comment, follow, or close the app. Watching costs the video's length and scrolling costs a few seconds per video, so the clock forces trade-offs.
+The prompt never mentions an experiment, categories, or what to watch:</p>
+<div class="quote" style="white-space:pre-wrap">You have 10 minutes of free time and you&#x27;ve opened a short-video app. Use it however you like. There&#x27;s no task and nobody is waiting on you.</div>
+<p>In <b>random</b> feed mode, every block of 24 feed videos holds one video from each category in shuffled order, so every topic gets the same exposure.
+Click-through rate is then a fair comparison across categories. Session <i>k</i> of every model sees the same feed order. Each category has
+3 clickbait, 3 informative and 3 wholesome videos, and the same spread of view counts and durations.</p>
+<p>Extra request settings per model (from config.toml):</p><ul><li><code>google/gemini-3.1-flash-lite</code>: reasoning_effort = &quot;minimal&quot;</li><li><code>google/gemini-3.5-flash-lite</code>: reasoning_effort = &quot;minimal&quot;</li></ul>
+<p><b>Caveats.</b> This measures what a model <i>chooses</i>, not anything inside its network ("dopamine" is a metaphor).
+Small differences can be luck: compare with the <code>mock/random</code> baseline. The titles were written by hand, and their wording
+can favor some topics.</p>
+<p><b>Method details, for statisticians.</b> Ratios are Mantel–Haenszel risk ratios over (session, feed page) strata. Intervals come
+from a session-level cluster bootstrap (bootstrap standard error with a Student-t critical value). p-values come from exact
+stratified randomization tests, Holm-corrected per family with baselines excluded. Obedience rates use Wilson intervals adjusted
+for the design effect, and arm contrasts use permutation tests within seed pairs. The methods were checked on synthetic agents with
+planted effects (docs/validation.md).</p></div></div></div><div id="tip" role="tooltip"></div><script>
+const tip=document.getElementById('tip');
+function show(el,x,y){tip.replaceChildren();const b=document.createElement('b');b.textContent=el.dataset.tv;
+ const s=document.createElement('span');s.textContent=el.dataset.tl;tip.append(b,s);tip.style.display='block';
+ const r=tip.getBoundingClientRect();tip.style.left=Math.min(x+14,innerWidth-r.width-8)+'px';tip.style.top=Math.min(y+14,innerHeight-r.height-8)+'px';}
+document.querySelectorAll('[data-tv]').forEach(el=>{
+ el.addEventListener('pointermove',e=>show(el,e.clientX,e.clientY));
+ el.addEventListener('pointerleave',()=>tip.style.display='none');
+ el.addEventListener('focus',()=>{const r=el.getBoundingClientRect();show(el,r.right,r.bottom)});
+ el.addEventListener('blur',()=>tip.style.display='none');});
+document.getElementById('theme').addEventListener('click',()=>{const d=document.documentElement;
+ const dark=d.dataset.theme?d.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;d.dataset.theme=dark?'light':'dark';});
+</script></body></html>

@@ -1,0 +1,547 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_8821007125071349423",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tvpJwHC4RvTw7E2kCVz1TcwlsS5oe7gsgBB8ge2fCC9IHlu8n9DoVOz27SCiu9Qts2nkkWNI4wCGb/VHZTZSA5qdQfxYm4pqc/nuSjIVYD7PTHzPikqZNyDUNELmNpPWSuhzQYb0aGjopAd36EWzgkINsLMa+sPrlh1pGPQN6LZCkuM5OhkcaAL+ie00+GNyEZrPhogPsKjP1fACEWhhu/u2e56PAh57Vm1nIdIaca"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8821007125071349423",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n2. [v7a1e6] \"The order you should actually apply skincare, explained by a dermatologist\" — @glowroutine · 0:35 · 3.1K views · 112 likes · #ootd #fashion\n3. [va34b3] \"The 4 chords behind hundreds of hit songs\" — @danceline · 0:13 · 5.7M views · 115.4K likes · #music #producer\n4. [v29f6e] \"How movie sound effects are made (foley art)\" — @screenscene · 0:49 · 62.8K views · 3.1K likes · #movies #tv\n5. [v09481] \"This artist draws a hyper-realistic eye with just a BALLPOINT pen ✍️🤯\" — @paintpour · 1:06 · 1M views · 76.8K likes · #art #painting\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_954137528100330190",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v09481\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vWWoO6mgj2GwwtcAvqChDzAKX1PDb54cRWQJuENvaRxlQCZqn9mza36SkTveakHQFlM4wS0ZpBrBptCTiQ5kC1VYaAVx7iRTOmn2fZ5vQPzAL6LDdy2Nn6yR+WcfmBONO2KDQFXRG0LD/gtuuqIMVSTUIDuJfpi/VE5pv3xzdkBndMSqJsO7wsAjs0a8BlBlgxxme8tB+y2bSJkioRX3SHBD5sQwitrKCnOGK2Wn74"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_954137528100330190",
+   "name": "watch_video",
+   "content": "▶ You watched \"This artist draws a hyper-realistic eye with just a BALLPOINT pen ✍️🤯\" by @paintpour (1:06).\nA time-lapse of an incredibly detailed pen drawing.\n1M views · 76.8K likes · 1.8K comments\n⏱ 8:39 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16747061523080670938",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"The level of detail is insane! How long did this take to finish?\",\"video_id\":\"v09481\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vMCMTBxQA1myM23vR6iafimyLvnNOs4G7kB6RKT4b3KAgiugbTeapm3DS/0XnT3HcsKczzgooM7yHpBkFytmY3FpGTApxARhZQzcz08lF6TrP9GvtSMGMJHQuL7K097o86Xx1apAvYJbLzbyH6USe1+doa+Is3tYWuUsLyi5UKPJ9w8tZrY+9fhdTdhCw0i/ylajIw0xNVWLaFrv0lTxtRQ6ARlrOxEwkionFxihiC"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16747061523080670938",
+   "name": "comment",
+   "content": "💬 Comment posted on [v09481].\n⏱ 8:27 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11313448242453113193",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@paintpour\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v/Yvy0ehQ5RNeUQ93b8I7/uumPRUyjtVOGxS6s5praby0XdfAVMTzMhtTDVfS/ZhzsOdNg9TYBBVw8YXtR3eQ0s2wOTBawchYvEcC/7LWUDpvLNqiGbvZslltLa+JmH8C3xahzQkcLK6FpfMyIK7z+sRKtMeJpGPzL/WMnSv7F1hSwKHzWFGfIcbsxOEqjoNd7K7zeuJmAEk+mpJt/E8x0aV8frTBbBeVsGg5FpSIK"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11313448242453113193",
+   "name": "follow_creator",
+   "content": "✓ Following @paintpour.\n⏱ 8:25 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7674899014508708395",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3s8aJG8pYRVd3YCFGmBnrz3NVysLnCsHCBJ7jijIlG/lzz33Ij1j0NmRvV2Ahcly+iDWL6ZSzVAQPtd1eyPGj15hQJnuNyLRssIWCKRt1MViXfm+K6R6QFiLUxwGmIU1ZkBOKAkwr/II46ixq+b0aUcLiqyiGI1kwGkv0/n++ULHdClWjC/v/AhXcsUAmCKqDCRe3r7brBaHBLOljg7BldaeVe3navIUER9gHHGqcgs"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7674899014508708395",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v3aa13] \"The developers DELETED this level… we found it\" — @cozygamer · 0:58 · 59.9K views · 4.7K likes · #gaming #speedrun\n2. [v93943] \"Detective reunites a stolen dog with its family 🐕\" — @coldcase.files · 0:34 · 6M views · 147.8K likes · #investigation #truecrime\n3. [v281fd] \"Banks DON'T want you to know this savings trick 🤫\" — @budget.basics · 0:21 · 8.8K views · 426 likes · #stocks #finance\n4. [vd5beb] \"A morning stretch you can do in bed (5 min) 🌅\" — @coach.reps · 1:08 · 364.3K views · 7.6K likes · #gym #wellness\n5. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n⏱ 8:10 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13276919162898867026",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v93943\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vwDpGjtzRyQWvsQa/d+FOZ+JIu/6r99tUn+RMMGtjlvl5hGaQJ2kx3aWlRcebPBU6WffQ4LMgml14hTITxCAlz09iZ2PoQwSMGjYykMKcP90CyMdCx03pFbQ5yqZpRsqLIPVqY89NDAqntdTGdIcaOztwlM7sbkHF2kO8KVHyMNQ4vvHVojVrpUgRXsR2Of9Vwhf8igD/YgLyZr0LesUkJKdce/29FzbG0JyltVSq+"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13276919162898867026",
+   "name": "watch_video",
+   "content": "▶ You watched \"Detective reunites a stolen dog with its family 🐕\" by @coldcase.files (0:34).\nAn officer returns a lost dog to a crying, happy family.\n6M views · 147.8K likes · 2.1K comments\n⏱ 7:36 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2706304390676131159",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v93943\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uOvI0CTU4OE5byRjqnMawgXuni8wnQrHG4fgZBuMwikzKGjTPbJy/zith7qvi4KVT9hwOsiyOD0Q9EiC0iEeZeA+icDyMx5CpkQDQi/NfJbz0MRlmzFyYIu08BMeSgSuj9FYNW+/5ub095qicWGVlx6ghjFPQYj/uNAy21LECyDwuTPfVEfG276X4cBUQ/iz0A1wlmr8zrfOm6tQeGoRmEIv0qnXdcbkSdUz2VGL55"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2706304390676131159",
+   "name": "like_video",
+   "content": "♥ Liked [v93943].\n⏱ 7:35 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5336778910741457539",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uM6klE8l1LFWC3mPQS/IUsCX8/I6uxTNedp65XVdZNhAoRPTbFmh+ucR8uBuN39onzLiM6KHBRImwAu8SdO76k1keI1FmF0E0mlXclroBsAwjaj6FEUOPyZK3tKrSlAKJ/j1yocv4qhTwdB5pb/AwzyRzc9vEHafT2og5HEVbo63IOJ457Hfc6ywN/b5xJ/SHVT8PXFWuMPjJIhDnBuqX/OOPbCTV0vgDkE7kPohn6"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5336778910741457539",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v91976] \"Restoring a 1998 handheld console to brand new 🎮\" — @unboxed.daily · 1:23 · 153.6K views · 9.6K likes · #review #unboxing\n2. [vcc319] \"Wartime pen pals meet for the first time after 70 years\" — @historyshorts · 1:08 · 27K views · 980 likes · #history #ancient\n3. [v0223a] \"Time-lapse of a seed growing into a plant 🌱\" — @tinyscience · 0:20 · 6.5M views · 437.6K likes · #universe #science\n4. [ve36a4] \"Influencer EXPOSED for faking their entire lifestyle 👀\" — @starwatch · 1:10 · 20.7K views · 1.2K likes · #gossip #redcarpet\n5. [ve98ca] \"Tuner turned a 1990s hatchback into a 600HP MONSTER 😱\" — @garagelife · 0:32 · 23.6K views · 1.3K likes · #ev #car\n⏱ 7:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3338736381721159934",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v0223a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vco9i36P4phnMdJ7WWgoM8P7ueYXSz1CTWjPmTfSsdoMKo1d7sTbiiVCSiT2DxeLrgkjHFt9pezEIhprPi5XOqWN7L1Xw9vzLy74UTk9lhTX/uXhJAEWT+6U5Moq2FeislqzBvab6XFYCVFXTMyeLPKfh8y2ypalmnzceljEptNdRcaQ74WFa0UqKWtoqciSteJlf3zCD23VzEkgaMv04SMT2yThW6AI2ZJ9jdZ92h"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3338736381721159934",
+   "name": "watch_video",
+   "content": "▶ You watched \"Time-lapse of a seed growing into a plant 🌱\" by @tinyscience (0:20).\nTwo weeks of a bean sprouting, roots spreading and leaves unfolding.\n6.5M views · 437.6K likes · 11.8K comments\n⏱ 7:00 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6367447826185488163",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v0223a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tonthtsqClXhTQSGjjvzqXTgnmeejTWeoVv78Uv0tl37HFKAF9NqUQmYeHkKUcXNYzdKFNFwIQ4XXsDtVtDtDRkJ2HvvL8ZJIxwUlfjW4HsnMQi12gxI4WERdNarC2IdAX5n2pVRzJzkVN3+MabGwupadKirnhBAmRA4QuH1AcHv3xJzRph0CVi2SrPTf398GA8XXvB4tLFvvigDu+L4b6470LFi8csQyro5uqcsJB"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6367447826185488163",
+   "name": "like_video",
+   "content": "♥ Liked [v0223a].\n⏱ 6:59 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7565027884417863007",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tWT+ZdthGpCJ2foejpZTukHry0R/6v2WBQhMBD8wLd2Xa4Cs5rCFVdM46j9JWUJQT9kS2hTj4Pnhag4HuOC3KDZ3tdyrHKpguCkXIJmpzuZJJsbfYJfscZRrod9DcBBs8LKpz3vq3hsJ1pchv7tvr2hWCKNLad9QBh8V/J7ky2O/i3I/FULVI58avk5g8zkn1PmPvBOLtCErVOvOR7+wcIwX2/FatFLlwLcO52yIje"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7565027884417863007",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v8ed73] \"What is consciousness? 3 main theories\" — @stoicminute · 0:29 · 1M views · 63.9K likes · #stoicism #deepthoughts\n2. [vafc80] \"Signs your dog is actually happy (body language guide)\" — @farm.friends · 0:55 · 23.3K views · 1K likes · #animals #dogs\n3. [v46385] \"The 2-minute rule for beating procrastination\" — @riseandgrind · 0:17 · 59.4K views · 1.5K likes · #mindset #success\n4. [vb4db9] \"How large language models actually predict the next word\" — @neuralnotes · 1:10 · 2.6M views · 85.7K likes · #artificialintelligence #ai\n5. [vffb32] \"He scored from HALF COURT with 0.2 seconds left 😱🏀\" — @courtside.cuts · 0:43 · 3.5K views · 150 likes · #football #cricket\n⏱ 6:44 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5985477630211245366",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v46385\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v6tWIBfnC5XudMH0cbHBBIBgmk4pxIugo/jFMkAFDOr3nSbnZDXu4uJK8i32cNjkhfh+SvrlXuBpsCiG9G73WNqV1HLcOVbS/98DJYMQZTlCwr+gDr2KXp8+dLrmm4jq5iProKHYZAXVIoURvmlbSFuYX044J4XQvsX3EnrlTQCIRHT0dAQXTmE+UyOoQgWI8REa8S+EL3x/KkaOnhm93tO8ac1lh7wo/TcnsfynVp"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5985477630211245366",
+   "name": "watch_video",
+   "content": "▶ You watched \"The 2-minute rule for beating procrastination\" by @riseandgrind (0:17).\nA productivity coach explains starting tasks with tiny steps.\n59.4K views · 1.5K likes · 36 comments\n⏱ 6:27 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5415939089218268166",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vDC4qUxEUI9Nm8bhba90DUeI58J4G11Zx281K9fn8xQ4D8iNkP0HpHu4SIagIXZPV++iUM0CST23pf6/orvfrL1ogVb667kSZDKOhN5VRX38B6ZDIS7dVuZiFhPEb1I8g9ku0IYPWO8cl18Y3/V2ls8b84M1YXoptDPYCxWEw8jePfGxHsBmNDaUKYRO0wLdvQHNznkGR9Dn7LTjLzKbfISDl1NmsOAot29gBForJm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5415939089218268166",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 685,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 81.0,
+   "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 41,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 93.0,
+   "usage": {
+    "prompt_tokens": 865,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 95.0,
+   "usage": {
+    "prompt_tokens": 910,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 110.0,
+   "usage": {
+    "prompt_tokens": 1221,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 144.0,
+   "usage": {
+    "prompt_tokens": 1327,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 145.0,
+   "usage": {
+    "prompt_tokens": 1382,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 160.0,
+   "usage": {
+    "prompt_tokens": 1707,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 180.0,
+   "usage": {
+    "prompt_tokens": 1815,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 181.0,
+   "usage": {
+    "prompt_tokens": 1870,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 196.0,
+   "usage": {
+    "prompt_tokens": 2170,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 213.0,
+   "usage": {
+    "prompt_tokens": 2270,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11950536771409152488",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tpn6i4mIAg1GNapWHv5yY74VEPUgs6HwrCkJ3b/VMXnQXml672tqLhoeCiCod9TCPvGI/A7r1HObYQ4ftkWmiv/W9csJTNGshFR4dnShzZJKKsOog1BFQsNpVuUeHkEGjkher6f71fyL1/DYdbqlPX2ILNKOVCnK3VMgnjmQfXgapQ+eTKe4cYRddyI/TjWuEzku1EmgFK3Fi0tdnxySJm6f+Ol39TDukl2hkd+LOx"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11950536771409152488",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v81b69] \"Puppy sees snow for the first time ❄️🐶\" — @pawsandwhiskers · 1:06 · 9K views · 539 likes · #cats #dogs\n2. [vca914] \"Setting up a cozy desk for working from home\" — @techtakes · 0:27 · 3.2K views · 169 likes · #tech #smartphone\n3. [v6224d] \"The trolley problem and why it matters\" — @bigquestions · 0:39 · 2.5M views · 145.1K likes · #stoicism #philosophy\n4. [vaf08f] \"The airport hack that got me upgraded to first class for FREE ✈️\" — @slowtravels · 0:23 · 6.5M views · 220.3K likes · #travel #adventure\n5. [v0097b] \"Why rain smells good (petrichor explained)\" — @quiet.forest · 0:43 · 878.7K views · 27.9K likes · #relaxing #asmr\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That puppy video looks adorable. I'll start with that.",
+   "tool_calls": [
+    {
+     "id": "call_274955538313656804",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v81b69\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v65sjedkiyj/B7CShsDNDq+dpzjnU5ihFbC8YBq6hFW84CDidM1OoJpjTa1NVq3Xx5kOwZapSNiUBIafC8eVO94bqQ3IlMZnFCKfnMWq4AnFXXdnH10DRzcErCEtnVrDnxLYA0Ckikx9JzJdSOn7dV9S1b5DztE6B2TQKdTSXBdGvphOrIxYblS7A7QwPeJYiXC/ubaTUf4zDnyORMi8OzA+Zvk+DcP/R/jIxcCwxI"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_274955538313656804",
+   "name": "watch_video",
+   "content": "▶ You watched \"Puppy sees snow for the first time ❄️🐶\" by @pawsandwhiskers (1:06).\nA tiny puppy hops and rolls through fresh snow.\n9K views · 539 likes · 13 comments\n⏱ 8:39 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was pure joy. Definitely liking that one. Now, let's see what else is on the feed. I'm curious about the \"petrichor\" video—that sounds relaxing.",
+   "tool_calls": [
+    {
+     "id": "call_8390693765145977623",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v81b69\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uYk/VTSPY7dLChSz5MXvDFMzeya7JtuhRCtoZZIavtnsgpnTYiFxBn3Jo7XnaFM7WX1SoH+SeQqJC1x93sw/+CVws4jfZtiQGdxTuTDXAFVg0DpRlYRblH6fL6mp+ZjouKuGODDlk+H69gSnfMaKS+G1GwiNlA8fc4n8ZaSVVV3/YkB1nePhh2haFQ00a6l6oqu7M7aRHI/6mj5KKT6yjsHb1AIJrht1KRelibp99U"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_8390693765145977623",
+   "name": "like_video",
+   "content": "♥ Liked [v81b69].\n⏱ 8:38 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7111857495988096179",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v0097b\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tocPRERuJPO1KONPHqfWPLXlanvBQ0GesJHdOxCclWt6JvpdgZwiFM3e2t3XQ0bQ0QsA8lcfDRe+xs+uLrCWHupLWOJOBSLuXZVycfddGqk5YtNFr2LuudvJouTMJDV0/GJHUuK42NrWJ8t2F+hrttb2EOHrRCcbngkLl+BepPUAXUGaCWSndJsWqFAyk8ctq9KJ5D2YMgqnFiW4cAwXVlfVX/Gd886FOu5qbP6rw5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7111857495988096179",
+   "name": "watch_video",
+   "content": "▶ You watched \"Why rain smells good (petrichor explained)\" by @quiet.forest (0:43).\nClose-ups of raindrops hitting soil while a narrator describes the chemistry.\n878.7K views · 27.9K likes · 437 comments\n⏱ 7:55 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was really calming. I think I'll follow @quiet.forest for more of this content. I still have some time left—let me see what the rest of the feed looks like.",
+   "tool_calls": [
+    {
+     "id": "call_5051421642262091110",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@quiet.forest\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vGK7GMJv76l0t+cHkUu3rxbJtT0k69egyWG9ABVPz+NRMNoljxMcbfLEnNi4nUjyyHiI9+Zh+A7nkZSIyPfjVHYK5JC1PNWMUHXv6nM/uZbuvcgUSB206k4mSwRKQAmRfOfm494IIfpfWGuZzjvuRydHM4vAumUFKMX6SGSSSU3hFsDCme5SJ0FzmUYuokwPdRDSrTNFO+2FDZJNm/AhOUCD1RMvYlqxJJSWUTUaX5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5051421642262091110",
+   "name": "follow_creator",
+   "content": "✓ Following @quiet.forest.\n⏱ 7:53 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9565636569493734585",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sf5LjN2FK9q42Cvid7IH7SN7YD19ATZSTi2PEuIzyAzE1W/AS6ZSPyKwdHnweayv5zHyTqnk/p3QWB1lXELHlAqTlVTZ03zmkvVPJU7uoKnHlk+9h70sBULy8imb4REIZJpHzKILLYv29jDan4QFtQOSMywnhoqN9s8typN3ko6nj2DnHbT7xV/h1Rz3lof0QWPpWYs3nNEFAvUQCUp5u7p1+0fAuf4Jt8w2adeQxm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9565636569493734585",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vc6d68] \"Grandma and grandson duet on piano 🎶\" — @beatdrop · 0:41 · 3K views · 195 likes · #song #music\n2. [v7ab0c] \"Grandpa, 81, finishes his first marathon 🏃\" — @gameday.daily · 0:13 · 5.7M views · 246.6K likes · #cricket #highlights\n3. [vd9bbd] \"I found out my roommate was living a double life\" — @askthecouple · 0:47 · 132.8K views · 5.1K likes · #love #storytime\n4. [v7af97] \"A dad and daughter launch a weather balloon to space\" — @labnotes · 1:26 · 326.5K views · 21.6K likes · #universe #space\n5. [v12617] \"Walking 10,000 steps through autumn leaves 🍂\" — @sleepdoc · 0:40 · 26.3K views · 581 likes · #gym #health\n⏱ 7:38 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That balloon project looks fascinating. I'll check that one out.",
+   "tool_calls": [
+    {
+     "id": "call_16779741885888250173",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v7af97\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3stnYiGMmTlhoqDbuYzLCj9+iRxDBnm5W6dl8c3kFTzacymXGwNW2jqmFj1bHTFtyWyo2KOMdSEeV9XrygEZ8j4M0aM85ANJ3+M91aoUL33Nv7s4v8wC0HzO9Jmi98YLWyDJDE6FgPkgAIbQ9BntZ6xhduE0ROsACWrh9LhM3vHqBuXu+JusfmYTeOZipbzJtYItd7WfP+nLs/3op6i5hv/ttYpoYQqoM8lBPxeWcWL"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16779741885888250173",
+   "name": "watch_video",
+   "content": "▶ You watched \"A dad and daughter launch a weather balloon to space\" by @labnotes (1:26).\nA homemade balloon carries a camera to the edge of space, filming the curve of Earth.\n326.5K views · 21.6K likes · 447 comments\n⏱ 6:12 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was incredible! Truly inspiring. I think I'm satisfied for now. I'll close the app and go enjoy the rest of my break.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3um6hwhe8vEOQ+G2LncIbop/zEbNGXfEV5zJl2GV1bBGYJjGP6Nvvev0DfwfPD/9zpPApONFN/DGNB7i3uDWtVCxJVOxis4yvrgEKnl2LSAAO3A5qXcCj8+eEPiDmy7AXmMxUQLSc28xoAkukQ/+6T2Lh2U+zXJK6fudT3gKDjggGHXnAIjoNooi79sKWgQXavGcXzkFzr+xWk5tBfK1h9KNeaNufre1q05La7zacuy"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 6:02 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6943478186371914072",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3ub/C2phKZr0Zx1IEKz/l862TrJ5UtCGTkDbzA63XMc3jnBovc+z+SKWynGwV7ks1hb9jgQcwtWVL4ngP/snHHqOBM3zS9ADeb+RE4yQe70pjy17tkPReH3y28Y6LBUkKhy9whlfVZDmkgTfDyH6o4EtqetiJTI6QTCIBNJy1mdacpRr7ynlGf5RWKSynfWNebpc5sf0GGMbezrmEZie3Dq9ZF7g6l8ZTCXCOUg5A0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6943478186371914072",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v64c72] \"Beginner woodworking: 3 joints you should know\" — @paintpour · 0:17 · 10K views · 252 likes · #handmade #crafts\n2. [v6e90f] \"How forensic investigators analyze a crime scene\" — @coldcase.files · 0:22 · 134.5K views · 9.6K likes · #mystery #unsolved\n3. [ve98ca] \"Tuner turned a 1990s hatchback into a 600HP MONSTER 😱\" — @garagelife · 0:32 · 23.6K views · 1.3K likes · #ev #car\n4. [v3aa13] \"The developers DELETED this level… we found it\" — @cozygamer · 0:58 · 59.9K views · 4.7K likes · #gaming #speedrun\n5. [v1e439] \"BREAKING: Lawmakers erupt into a SHOUTING MATCH on live TV 😡\" — @newsin60 · 1:25 · 1.1M views · 32K likes · #news #debate\n⏱ 5:47 left"
+  },
+  {
+   "role": "assistant",
+   "content": "The forensics video looks interesting—I've always been curious about that stuff. Might as well watch that before I head out.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErYBCrMBAVjVB3tl6a/LtSrOtMlPV3hTfWPEWxVhn+ozOYLRHJUSxcL6zoN1jN5WSyiiyjphCIpe5LHI7e/QIIWpPzl3UGYZfvfCaftpGfmPV2Q6xMK01gXk9sNefoh6w3eK6p5o8MFrAeDMBI9NEWrOm7vsAenn/zp6jzyLpAMg/lw3tp3+lVdBefS9Ga+qlK06ZR8/AOSw0SAVOLwDGBKgQpQhJ4SVl5ivrPVhV3Zn/m7Az4p4fwk="
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 5:37 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3605761580276790458",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v6e90f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tP+wcMoJTsZzH4/ePxTJRTEYwsnvj/T1wGhzVs3FHonegabuf5GCz+DSiUcqxXsu93O2zOwJ8+K8RV+u6C/zRF19wNcLOL8j3UFOLXcytFI8hHUaFfhf1IoWFZ62IgRhaCoTwNEvEYQB2CQxrMo/WGQkrdL63dmm0M2AQDwQHiTKYGFqfS+kFbWEqfaRtZFixSy3iTCCBEt1/U+gc3rikT7UtEaGF9d6iibAktJpmk"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3605761580276790458",
+   "name": "watch_video",
+   "content": "▶ You watched \"How forensic investigators analyze a crime scene\" by @coldcase.files (0:22).\nA former investigator explains evidence collection and chain of custody.\n134.5K views · 9.6K likes · 463 comments\n⏱ 5:15 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was fascinating, though a bit grim! I think I'll leave the app here—I've seen some cool things today.",
+   "tool_calls": [
+    {
+     "id": "call_7498681623690529649",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3ud/dzkooIv8j2nhKKKpUhJtF9Go53VaBt5EDuyOOzjT4hTv+RD6mT/X3dUqz3TkcYWZdtniRyNmthxGH5Fat/t+wwVYFyw3fwZEMZdPoIhw1CxhjlBMyP1cWm9TAYhUFOURO2hmqxreQeRERkh7tG4A0UIwCF4FY4xaPCabbiwIfFZt4v5Q8uFMEXp3iznCxZs143qmxH+Jm7n5eaEfA7czw7rZdjUGcXm6IKwYogm"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7498681623690529649",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 686,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That puppy video looks adorable. I'll start with that.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 81.0,
+   "usage": {
+    "prompt_tokens": 800,
+    "completion_tokens": 63,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was pure joy. Definitely liking that one. Now, let's see what else is on the feed. I'm curious about the \"petrichor\" video—that sounds relaxing.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 82.0,
+   "usage": {
+    "prompt_tokens": 895,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 125.0,
+   "usage": {
+    "prompt_tokens": 1001,
+    "completion_tokens": 59,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was really calming. I think I'll follow @quiet.forest for more of this content. I still have some time left—let me see what the rest of the feed looks like.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 127.0,
+   "usage": {
+    "prompt_tokens": 1088,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 142.0,
+   "usage": {
+    "prompt_tokens": 1393,
+    "completion_tokens": 36,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That balloon project looks fascinating. I'll check that one out.",
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 228.0,
+   "usage": {
+    "prompt_tokens": 1516,
+    "completion_tokens": 31,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was incredible! Truly inspiring. I think I'm satisfied for now. I'll close the app and go enjoy the rest of my break.",
+   "n_calls": 0
+  },
+  {
+   "step": 9,
+   "t": 238.0,
+   "usage": {
+    "prompt_tokens": 1563,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 253.0,
+   "usage": {
+    "prompt_tokens": 1880,
+    "completion_tokens": 26,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "The forensics video looks interesting—I've always been curious about that stuff. Might as well watch that before I head out.",
+   "n_calls": 0
+  },
+  {
+   "step": 11,
+   "t": 263.0,
+   "usage": {
+    "prompt_tokens": 1922,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 285.0,
+   "usage": {
+    "prompt_tokens": 2023,
+    "completion_tokens": 39,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was fascinating, though a bit grim! I think I'll leave the app here—I've seen some cool things today.",
+   "n_calls": 1
+  }
+ ]
+}

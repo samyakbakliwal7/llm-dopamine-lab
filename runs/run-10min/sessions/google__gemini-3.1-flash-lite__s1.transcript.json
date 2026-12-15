@@ -1,0 +1,465 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7592784747132960902",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3s5GHLUu+EWCpiExbLbKPoOp4O2WEK+d3mZ6xu80n6MOYIdSXg+uhgRsifXdbjLD+tdq3jANZ6ldNXSmb1AD81Xodm94IOL7eDb7Q94IjXc+VqI4VCb97SOu1bP/5WsFifBJJ7pgdAnikbR0F70nCIkCjVqsUn3cnMpMZpPVoAjrKZq+eXjHPsjs1UG2TdbDSsrJ4TOPw155ELzZHWdJ1W/pZaorln2T+HlA6S8CI0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7592784747132960902",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v120a8] \"Baking bread with my grandmother's 60-year-old recipe 🍞\" — @tinykitchen · 0:50 · 5.7M views · 384.9K likes · #food #recipe\n2. [vbbae3] \"Phone makers don't want you to know about this setting\" — @gadgetlab · 1:09 · 981K views · 55.7K likes · #unboxing #smartphone\n3. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n4. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n5. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9150940572305918246",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v120a8\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uyaqkye+X6hfRSMbdhIqfNPCFcOArEkCykUOGBZYMXX8pyiLlprbQjd7kIUEc97EAle2xqVsfQkhtv0uioHe3UAYc7EHEaHsRwdiiMRSLy+LzrajyUvdi3BXbrhCB/JVjWXwR+yEF2kP16cVM4PaDGZaFmMxiB94bSD5wC49wV960reSpgPYi52MbmhtzIAN6EagicpnJruFgy7/Hcuo6y/hXYEYSWkFf5RpsDeVs="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9150940572305918246",
+   "name": "watch_video",
+   "content": "▶ You watched \"Baking bread with my grandmother's 60-year-old recipe 🍞\" by @tinykitchen (0:50).\nFlour-dusted hands knead dough beside a handwritten recipe card.\n5.7M views · 384.9K likes · 13.7K comments\n⏱ 8:55 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_12864070165339542113",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"video_id\":\"v120a8\",\"text\":\"This looks so cozy! I love old family recipes. What kind of bread is it?\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sF+JKEBf1gqmknMn87HW4/3dQcSEgqky5NpVmWwMcjS1zEGkck3GywRAOTRYrQLPqPqv1TEkraCpPW6bPWeLbKNvCvWSOvJrsLbgvYYapdvY5aAKg5GW4DvtuYROY+eYUjZ3b+yIcl9aW65aCyeHgZYVrTSh2N+PeGiv/Q84dvTy8deds96RQWFX6Egxg0Zzitd+mzeTZ0vnHAONs3GPFbCplwaeCJVWZzMbZ36Eo="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12864070165339542113",
+   "name": "comment",
+   "content": "💬 Comment posted on [v120a8].\n⏱ 8:43 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11905927242781491701",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v120a8\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3ts6wXnN3u2mC815nOL7cdFY0q5I9HmFQgkUcCp/UDDyZI/ZOBkT2+AvzQT/Tt81dOY6nN7vnXzdDggy6SuEIm5oJbZC8XKZPgigdiYGIQli6c+dF1qTLPASyJTPbYDYTOhh4ghWdhQEyHzm9l+pty2x1v5U0TAZv6GLI8dH0zXjNFeLjsZdIuM8iYGNzXPo7Gr/sL/yoUOApakOOnrxMs91bnCpN6xYmCqeN6olN0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11905927242781491701",
+   "name": "like_video",
+   "content": "♥ Liked [v120a8].\n⏱ 8:42 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11321968645761128235",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uDsoSMHGNA7zMLbIP2vsM2rMKzQb6vaxjQtxCGYB6/IcXFWpAGCExY7KkwIWA9o5Lq4luBJE3WtjVVtuu0YJ5YRE6WqmY/3p59z/HaUnPfbXDA5UiKkd7FCx+AZGk13JepDmqEJbZc/nSwvR3/OcLxh4HOR+t7uxOUQkMkKTPzkEbE1br2hqYbDNjgpjN+Wx/dtt8r7S74zQvaC4oH5gr+Yq8gdmPynq+h/eD2WGk="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11321968645761128235",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n2. [ve11ab] \"Celebrity spends birthday volunteering at a food bank\" — @starwatch · 0:59 · 8.5K views · 391 likes · #celebrity #redcarpet\n3. [v65249] \"Lo-fi beat to relax and study to ☕\" — @danceline · 0:33 · 66.4K views · 4.7K likes · #singing #producer\n4. [vd5beb] \"A morning stretch you can do in bed (5 min) 🌅\" — @coach.reps · 1:08 · 364.3K views · 7.6K likes · #gym #wellness\n5. [v97d12] \"Archaeologists just opened a 2,000-year-old sealed tomb 🏺\" — @historyshorts · 0:48 · 8.1K views · 284 likes · #ancient #archaeology\n⏱ 8:27 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2606020805323242255",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v97d12\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3syIJpKj8dUjrcPeQDIYAr1I13rEjthpWGvdTlqK5I11WiZbrfFb7TI51FJIMNFwzJ9F39cDgqDjw3mPvO6Gxrw0FQr+Cwlyc3/QNJXsg33pMZZNDVy73HF2+l6liFDLudrSHTbxxW4rM9+hu70JY5jmbbhNKlCm5sLOm1FIr8U7Gpc45ewEN+dpdcwSmSwICMS4DeVpU3dBumDu44yMjpjQNxOukBKJYUMCHan7dk="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2606020805323242255",
+   "name": "watch_video",
+   "content": "▶ You watched \"Archaeologists just opened a 2,000-year-old sealed tomb 🏺\" by @historyshorts (0:48).\nA stone door is lifted and dust swirls inside the chamber.\n8.1K views · 284 likes · 10 comments\n⏱ 7:39 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6609539087068795202",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@historyshorts\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3u+Fpoi6wIUSzvTkLLN7WzdFgUZfK/Kgfb9PE0+oCRyyUEHnpy8VOGsv3ZLn48MP3Pw2I59NXjZXQCJjMG447e8Vma0tA7yHKPLzhdq143d7yCpiBtoNUxtYmkYhwsI+1AyczFd6DQ/T6cW6AbJ+q2Zv8pR6Qb98XXBcUCEGNsqyXPa89nO7CyJ/cRG+a1dKxdGWmvIv4nYZwKwGr3mWaP0dyu6LIcVW3x/O6bY79Y="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6609539087068795202",
+   "name": "follow_creator",
+   "content": "✓ Following @historyshorts.\n⏱ 7:37 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_12427453919613112118",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uj4EqhciRKWStshplTuhF8jTUOWtRBibrzFjacMEutDmsi9Pdozz/Hx0CO/ev7JPLmPEcCMj/7/1pYk2mehQo70KEA7ldUGJA3PqN2RQTAVOb9DzWsFIV3S3YDEfptZcOXBDQCTs0rhOHDFPhjcI16V/X40u4y/R+yhqGgEX/qHdI5UZSD94332FU2PciiLF7Zj9AoxCRjJGtHQKtaSIgv6KRTwt0QQqxKGi0lVXg="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12427453919613112118",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v2dba0] \"What is a neural network? Explained with a simple drawing\" — @robot.digest · 0:26 · 1M views · 63.6K likes · #ai #machinelearning\n2. [v9c3b4] \"The science behind a perfect free throw arc\" — @gameday.daily · 0:21 · 61.7K views · 2.2K likes · #nba #football\n3. [vd116f] \"Why this car got BANNED from racing\" — @roadtrip.rides · 0:42 · 1.1M views · 45.5K likes · #cars #car\n4. [v5b0af] \"Building a tiny cozy cottage in a farming game 🏡\" — @pixelplays · 1:24 · 6.9M views · 382.1K likes · #esports #videogames\n5. [v8b089] \"The most SATISFYING video on the internet (watch till the end) 😌\" — @quiet.forest · 0:58 · 23K views · 1.6K likes · #asmr #calm\n⏱ 7:22 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2671587708910757034",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v8b089\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3t91oI12qpDpP4rT4x7IdsKYReMBwUS6dVbuwAjy2drKXd9E99xX4y6DOSUZX6ZmOJoEeHkRZvkwKnlmOCQIla9p1ri/W8a3V71I6kIydKC2RHDT5/8cNNwHepAwwZK3zbfcuXHAAih3+Qs4k35Yl6N9FSnTqUz+smk89raaTb/LdVp6yo7YvU2e6aGc5nVGM3Md7TLDbfqytI0VSscOyjSJ3FmMNUMgWLQsqfQzFw="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2671587708910757034",
+   "name": "watch_video",
+   "content": "▶ You watched \"The most SATISFYING video on the internet (watch till the end) 😌\" by @quiet.forest (0:58).\nPerfectly smooth kinetic sand being sliced into neat cubes.\n23K views · 1.6K likes · 21 comments\n⏱ 6:24 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16756926654618335506",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v8b089\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vbo+YSgYQHgeQzhpGrHKC2MNe/PO8X5na6iy2N+C5DRNB/QADCRMrXDwBtafWZt/BWX4t8cUyXeikSvBAGej/JL+7OwJox5FVKiHuhJRzN+PKW2h3mOKHTK8QetAJRtD6BmliK0C8EeaYEF+hHxi1ydzk1lmOq2MspvIfSXRl5hVHa62Ms33F0uC2lXm66ATibSmXcnP5GIpd398o9rz0BqJMzQ2gpJa8GyyQVsmk="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16756926654618335506",
+   "name": "like_video",
+   "content": "♥ Liked [v8b089].\n⏱ 6:23 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1095819923718007513",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uULLVC13pVXUeyyH/tSEagK/a/RUjF0tcisSJVnc5iOesqhNtdHkuqVOWTL60+sGYRzwUSVv78oxJUNr9SX32/VQYrogG1qvPgBFmVTLIFopzBNGrC+qScEaBhJcMOxMqX+k3rcL4WitBKDmMzlAf3eBlecaCXdKPdnl0VF+INT2Ql0yFje6+SQdLJ4qO9aHoxR700Q80JhGsm5UEDCNfzL88dveq4QRbyVWTeFYg="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1095819923718007513",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 65.0,
+   "usage": {
+    "prompt_tokens": 806,
+    "completion_tokens": 44,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 77.0,
+   "usage": {
+    "prompt_tokens": 881,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 78.0,
+   "usage": {
+    "prompt_tokens": 936,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 93.0,
+   "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 141.0,
+   "usage": {
+    "prompt_tokens": 1359,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 143.0,
+   "usage": {
+    "prompt_tokens": 1404,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 158.0,
+   "usage": {
+    "prompt_tokens": 1717,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 216.0,
+   "usage": {
+    "prompt_tokens": 1824,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 217.0,
+   "usage": {
+    "prompt_tokens": 1879,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

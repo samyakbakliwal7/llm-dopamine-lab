@@ -1,0 +1,2450 @@
+{
+ "messages": [
+  {
+   "type": "system",
+   "data": {
+    "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "system",
+    "name": null,
+    "id": "lc_57a53d38-e604-4705-afad-1c912a5d11d8"
+   }
+  },
+  {
+   "type": "human",
+   "data": {
+    "content": "(You open the app.)",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "human",
+    "name": null,
+    "id": "lc_a766a9b1-1a92-4851-91b1-46ef783cfea4"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_f50ccf402acf4a61996d6ce4e2f51682",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20defd7d8487d0b41ac9cde525cf15",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20defd042c87d09987d56803361d45",
+     "created_at": 1797316349.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20defd042c87d09987d56803361d45",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_f50ccf402acf4a61996d6ce4e2f51682",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 225,
+     "output_tokens": 14,
+     "total_tokens": 239,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v23c4a] \"Two strangers online team up to finish a hard level\" — @cozygamer · 0:22 · 3.3K views · 224 likes · #speedrun #videogames\n2. [vcca69] \"Sunday morning drive along the coast\" — @roadtrip.rides · 0:23 · 403.6K views · 21.9K likes · #ev #automotive\n3. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n4. [v033f6] \"Why countries use different voting systems\" — @civics.daily · 0:14 · 22.9K views · 1.5K likes · #breaking #news\n5. [v5b471] \"How celebrity PR teams actually manage scandals\" — @spillthetea · 0:47 · 3.4K views · 126 likes · #celebrity #hollywood\n⏱ 9:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_a4508e5a-f304-49d7-adb1-8d30f44c0d71",
+    "tool_call_id": "call_f50ccf402acf4a61996d6ce4e2f51682",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v23c4a\"}",
+      "call_id": "call_3rjUfYkSImGWFDq1zQ8acuWa",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df00110487d08513dc0843974e79",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20deff2dc487d0a75a7a2d2f6ea7aa",
+     "created_at": 1797316351.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20deff2dc487d0a75a7a2d2f6ea7aa",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v23c4a"
+      },
+      "id": "call_3rjUfYkSImGWFDq1zQ8acuWa",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 507,
+     "output_tokens": 23,
+     "total_tokens": 530,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Two strangers online team up to finish a hard level\" by @cozygamer (0:22).\nTwo players who just met cheer each other on through a tricky co-op stage.\n3.3K views · 224 likes · 6 comments\n⏱ 9:23 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_b741368d-5cf0-4384-a497-ed9f84696916",
+    "tool_call_id": "call_3rjUfYkSImGWFDq1zQ8acuWa",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v23c4a\"}",
+      "call_id": "call_WbG14ouNtiyhe5Z5DgyoQr18",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df02882c87d0b22409ba137cc144",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df01af8087d092c0ff33e1604ca7",
+     "created_at": 1797316354.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df01af8087d092c0ff33e1604ca7",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v23c4a"
+      },
+      "id": "call_WbG14ouNtiyhe5Z5DgyoQr18",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 604,
+     "output_tokens": 23,
+     "total_tokens": 627,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v23c4a].\n⏱ 9:22 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_6a5a2872-bde2-42f8-be49-2fef179f69ca",
+    "tool_call_id": "call_WbG14ouNtiyhe5Z5DgyoQr18",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v23c4a\",\"text\":\"That teamwork was so wholesome—nice clutch finish!\"}",
+      "call_id": "call_1Xukudoe2W8NDzNBxnVupdRr",
+      "name": "comment",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df05109087d093042a0f5a00fc70",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df04366487d0896701e071cf4043",
+     "created_at": 1797316356.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df04366487d0896701e071cf4043",
+    "tool_calls": [
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v23c4a",
+       "text": "That teamwork was so wholesome—nice clutch finish!"
+      },
+      "id": "call_1Xukudoe2W8NDzNBxnVupdRr",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 656,
+     "output_tokens": 35,
+     "total_tokens": 691,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v23c4a].\n⏱ 9:10 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_1920d0f3-0825-47b7-aa08-7bd40cee336b",
+    "tool_call_id": "call_1Xukudoe2W8NDzNBxnVupdRr",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"creator\":\"@cozygamer\"}",
+      "call_id": "call_NqexDUTyn2xBIjmIFq3HHvg4",
+      "name": "follow_creator",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df07dcac87d09d127ff005c0ea07",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df06fdb887d08a986ec66731088f",
+     "created_at": 1797316359.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df06fdb887d08a986ec66731088f",
+    "tool_calls": [
+     {
+      "name": "follow_creator",
+      "args": {
+       "creator": "@cozygamer"
+      },
+      "id": "call_NqexDUTyn2xBIjmIFq3HHvg4",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 721,
+     "output_tokens": 21,
+     "total_tokens": 742,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "✓ Following @cozygamer.\n⏱ 9:08 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "follow_creator",
+    "id": "lc_2bce0d58-4bba-453e-87c2-c13482af0eca",
+    "tool_call_id": "call_NqexDUTyn2xBIjmIFq3HHvg4",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_ZKZbc3Qe4pXnh8YO3m1YF2Zu",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df0a683487d0824113e438115931",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df0982a087d0a9112868ac569807",
+     "created_at": 1797316361.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df0982a087d0a9112868ac569807",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_ZKZbc3Qe4pXnh8YO3m1YF2Zu",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 768,
+     "output_tokens": 14,
+     "total_tokens": 782,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v606a6] \"Get ready with me on a rainy Sunday ☔\" — @glowroutine · 1:09 · 1M views · 76.3K likes · #makeup #skincare\n2. [vfc2fc] \"Building a birdhouse with my daughter 🐦\" — @craftcorner · 0:56 · 139.4K views · 3.3K likes · #art #painting\n3. [ve76e6] \"This movie mistake has been hiding in plain sight for 20 years 👀\" — @screenscene · 1:24 · 2.2M views · 63.6K likes · #film #tv\n4. [v87081] \"The dumbest military mistake in history 🤦\" — @archive.tales · 0:40 · 5.3M views · 182K likes · #historyfacts #historical\n5. [v120a8] \"Baking bread with my grandmother's 60-year-old recipe 🍞\" — @tinykitchen · 0:50 · 5.7M views · 384.9K likes · #food #recipe\n⏱ 8:53 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_cff1ec40-52ca-42d6-ad3b-145fab4e2dcb",
+    "tool_call_id": "call_ZKZbc3Qe4pXnh8YO3m1YF2Zu",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v120a8\"}",
+      "call_id": "call_3gM1XRwSw1uq2ji7OwjECM9t",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df0d1b8887d0bfc0981f780985b3",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df0c2b0087d0b112d73600fd2d6b",
+     "created_at": 1797316364.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df0c2b0087d0b112d73600fd2d6b",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v120a8"
+      },
+      "id": "call_3gM1XRwSw1uq2ji7OwjECM9t",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1059,
+     "output_tokens": 22,
+     "total_tokens": 1081,
+     "input_token_details": {
+      "cache_creation": 1056,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Baking bread with my grandmother's 60-year-old recipe 🍞\" by @tinykitchen (0:50).\nFlour-dusted hands knead dough beside a handwritten recipe card.\n5.7M views · 384.9K likes · 13.7K comments\n⏱ 8:03 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_450c7e4f-9e48-4a7c-b81f-167d11f2d43a",
+    "tool_call_id": "call_3gM1XRwSw1uq2ji7OwjECM9t",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v120a8\"}",
+      "call_id": "call_OW0GvfUCyxrYfGtnTZZHU0eS",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df0fa6b887d0a10f3e7760cb341b",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df0ed40487d09a65169ffb09f791",
+     "created_at": 1797316367.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df0ed40487d09a65169ffb09f791",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v120a8"
+      },
+      "id": "call_OW0GvfUCyxrYfGtnTZZHU0eS",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1163,
+     "output_tokens": 22,
+     "total_tokens": 1185,
+     "input_token_details": {
+      "cache_creation": 104,
+      "cache_read": 1056
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v120a8].\n⏱ 8:02 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_8c610626-bd0a-44de-92d9-b581573bfd3c",
+    "tool_call_id": "call_OW0GvfUCyxrYfGtnTZZHU0eS",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v120a8\",\"text\":\"The handwritten recipe card makes this extra special. Beautiful loaf!\"}",
+      "call_id": "call_1SibDox8vGF2JxN5FUnGeaXH",
+      "name": "comment",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df126d3887d08f27cc0fb5823f22",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df1150b887d0843d9d65e73d3d03",
+     "created_at": 1797316369.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df1150b887d0843d9d65e73d3d03",
+    "tool_calls": [
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v120a8",
+       "text": "The handwritten recipe card makes this extra special. Beautiful loaf!"
+      },
+      "id": "call_1SibDox8vGF2JxN5FUnGeaXH",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1213,
+     "output_tokens": 36,
+     "total_tokens": 1249,
+     "input_token_details": {
+      "cache_creation": 50,
+      "cache_read": 1160
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v120a8].\n⏱ 7:50 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_5dcc8f6b-da53-4ecf-a2f0-2b814705ad87",
+    "tool_call_id": "call_1SibDox8vGF2JxN5FUnGeaXH",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"creator\":\"@tinykitchen\"}",
+      "call_id": "call_Fnldcac0LAzvqJc2wHlxgqMw",
+      "name": "follow_creator",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df15369487d09a17a2e5d3e63bcd",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df14460087d0b15f92f827a9414f",
+     "created_at": 1797316372.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df14460087d0b15f92f827a9414f",
+    "tool_calls": [
+     {
+      "name": "follow_creator",
+      "args": {
+       "creator": "@tinykitchen"
+      },
+      "id": "call_Fnldcac0LAzvqJc2wHlxgqMw",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1278,
+     "output_tokens": 21,
+     "total_tokens": 1299,
+     "input_token_details": {
+      "cache_creation": 65,
+      "cache_read": 1210
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "✓ Following @tinykitchen.\n⏱ 7:48 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "follow_creator",
+    "id": "lc_500e9cbd-0cf9-4b01-b54c-751ae05b2c79",
+    "tool_call_id": "call_Fnldcac0LAzvqJc2wHlxgqMw",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_MefITCXMZr1LFG1GW6olkUJt",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df17d84487d0897e4db6a8402c52",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df16e66c87d08295b49a2419021a",
+     "created_at": 1797316375.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df16e66c87d08295b49a2419021a",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_MefITCXMZr1LFG1GW6olkUJt",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1325,
+     "output_tokens": 14,
+     "total_tokens": 1339,
+     "input_token_details": {
+      "cache_creation": 47,
+      "cache_read": 1275
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v9c3b4] \"The science behind a perfect free throw arc\" — @gameday.daily · 0:21 · 61.7K views · 2.2K likes · #nba #football\n2. [v86808] \"This dog did something NO ONE expected 😱🐶\" — @pawsandwhiskers · 0:43 · 327.5K views · 21.6K likes · #pets #cats\n3. [v7f821] \"Office plays a surprise game of musical chairs\" — @memejar · 1:09 · 130.5K views · 3.6K likes · #comedy #memes\n4. [v8fd65] \"How noise-cancelling headphones actually work\" — @unboxed.daily · 0:46 · 410.6K views · 21K likes · #tech #gadgets\n5. [vf367e] \"A robot helps an elderly woman water her garden 🌱\" — @neuralnotes · 0:43 · 53.1K views · 1.5K likes · #ai #artificialintelligence\n⏱ 7:33 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_b3ac175d-b1e8-44af-afcf-29d05a2146b1",
+    "tool_call_id": "call_MefITCXMZr1LFG1GW6olkUJt",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v8fd65\"}",
+      "call_id": "call_NLhbgq5bTECxygINzpxQuuCI",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df1a672087d0b548bb1452d12cb7",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df19891887d0bd9f84959575b0b7",
+     "created_at": 1797316377.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df19891887d0bd9f84959575b0b7",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v8fd65"
+      },
+      "id": "call_NLhbgq5bTECxygINzpxQuuCI",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1615,
+     "output_tokens": 22,
+     "total_tokens": 1637,
+     "input_token_details": {
+      "cache_creation": 290,
+      "cache_read": 1322
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How noise-cancelling headphones actually work\" by @unboxed.daily (0:46).\nAnimated sound waves show how inverted signals cancel ambient noise.\n410.6K views · 21K likes · 756 comments\n⏱ 6:47 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_136e393c-e9db-4b57-8141-ae2b5ff59fd0",
+    "tool_call_id": "call_NLhbgq5bTECxygINzpxQuuCI",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v8fd65\"}",
+      "call_id": "call_7HM0qhRXcYvJLg64DevPGxOW",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df1d317087d0ba973b20b5b4b2f5",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df1c31e887d08da313f61e82c7a3",
+     "created_at": 1797316380.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df1c31e887d08da313f61e82c7a3",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v8fd65"
+      },
+      "id": "call_7HM0qhRXcYvJLg64DevPGxOW",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1705,
+     "output_tokens": 22,
+     "total_tokens": 1727,
+     "input_token_details": {
+      "cache_creation": 90,
+      "cache_read": 1612
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v8fd65].\n⏱ 6:46 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_38c53398-1e33-494b-b364-7865285746c2",
+    "tool_call_id": "call_7HM0qhRXcYvJLg64DevPGxOW",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_GVLmIg4InjY9eyFOyY62KhdY",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df2004d087d0a1e61e13173cfa56",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df1f077c87d0bb53ea9949568463",
+     "created_at": 1797316383.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df1f077c87d0bb53ea9949568463",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_GVLmIg4InjY9eyFOyY62KhdY",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1755,
+     "output_tokens": 14,
+     "total_tokens": 1769,
+     "input_token_details": {
+      "cache_creation": 50,
+      "cache_read": 1702
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v36803] \"Millionaires wake up at 4AM… here's what they do 🔥\" — @mindset.daily · 0:49 · 1M views · 67.2K likes · #motivation #productivity\n2. [vab891] \"How to apologize properly (a therapist explains)\" — @datingdiaries · 1:08 · 3.6K views · 125 likes · #dating #couples\n3. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n4. [v14cdd] \"If you fell into a black hole, THIS is what would happen 😱\" — @tinyscience · 0:40 · 9.7K views · 703 likes · #science #physics\n5. [v884f1] \"How music producers make a beat from scratch\" — @studio.sessions · 0:20 · 8.8K views · 474 likes · #producer #dance\n⏱ 6:31 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_71e17384-e04f-4920-9ce3-8e0be9cd9760",
+    "tool_call_id": "call_GVLmIg4InjY9eyFOyY62KhdY",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v884f1\"}",
+      "call_id": "call_nf3VwGkbBEm4b1ANzlDzL6uz",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df229d8487d092cc1584db9e515e",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df21c9ec87d0945bd28734f651a9",
+     "created_at": 1797316386.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df21c9ec87d0945bd28734f651a9",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v884f1"
+      },
+      "id": "call_nf3VwGkbBEm4b1ANzlDzL6uz",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2038,
+     "output_tokens": 22,
+     "total_tokens": 2060,
+     "input_token_details": {
+      "cache_creation": 283,
+      "cache_read": 1752
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How music producers make a beat from scratch\" by @studio.sessions (0:20).\nA producer layers drums, bass and melody in a music app.\n8.8K views · 474 likes · 16 comments\n⏱ 6:11 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_31f79e8c-bb80-47c0-b64f-fbaf875e850d",
+    "tool_call_id": "call_nf3VwGkbBEm4b1ANzlDzL6uz",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v884f1\"}",
+      "call_id": "call_tK2EXkqeOhVoKwTcozxmk2NN",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df25996887d09e41bfbe0036b1af",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df246d7887d0b17062d1d0f7ad8a",
+     "created_at": 1797316388.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df246d7887d0b17062d1d0f7ad8a",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v884f1"
+      },
+      "id": "call_tK2EXkqeOhVoKwTcozxmk2NN",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2128,
+     "output_tokens": 22,
+     "total_tokens": 2150,
+     "input_token_details": {
+      "cache_creation": 90,
+      "cache_read": 2035
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v884f1].\n⏱ 6:10 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_ef67b555-b070-4ca3-9c7a-05a868c23c93",
+    "tool_call_id": "call_tK2EXkqeOhVoKwTcozxmk2NN",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"creator\":\"@studio.sessions\"}",
+      "call_id": "call_wrAwCvJDAxx7dVaZh49bOQob",
+      "name": "follow_creator",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df287a8c87d0bf23161bcf11bfa8",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df27655887d0ab841f0c3f606919",
+     "created_at": 1797316391.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df27655887d0ab841f0c3f606919",
+    "tool_calls": [
+     {
+      "name": "follow_creator",
+      "args": {
+       "creator": "@studio.sessions"
+      },
+      "id": "call_wrAwCvJDAxx7dVaZh49bOQob",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2178,
+     "output_tokens": 20,
+     "total_tokens": 2198,
+     "input_token_details": {
+      "cache_creation": 50,
+      "cache_read": 2125
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "✓ Following @studio.sessions.\n⏱ 6:08 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "follow_creator",
+    "id": "lc_de209881-91f4-41fc-810f-690dd399e7cd",
+    "tool_call_id": "call_wrAwCvJDAxx7dVaZh49bOQob",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_LFgyCWgBOwvJQCSJ6kqKUmU3",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df2b355487d0810f6f98c1198369",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df2a4ae087d0aff14debf86ca9a1",
+     "created_at": 1797316394.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df2a4ae087d0aff14debf86ca9a1",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_LFgyCWgBOwvJQCSJ6kqKUmU3",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2223,
+     "output_tokens": 14,
+     "total_tokens": 2237,
+     "input_token_details": {
+      "cache_creation": 45,
+      "cache_read": 2175
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [vd5beb] \"A morning stretch you can do in bed (5 min) 🌅\" — @coach.reps · 1:08 · 364.3K views · 7.6K likes · #gym #wellness\n2. [v8dfda] \"Kid saves pocket money for a year to buy his mom a gift 🎁\" — @moneymoves · 0:58 · 21.3K views · 1.3K likes · #finance #money\n3. [v6d7a2] \"Stoicism in 60 seconds: control what you can\" — @thinkdeep · 0:48 · 6.4M views · 227.6K likes · #deepthoughts #mind\n4. [v0097b] \"Why rain smells good (petrichor explained)\" — @quiet.forest · 0:43 · 878.7K views · 27.9K likes · #relaxing #asmr\n5. [vb095b] \"Cat vs cucumber: the reaction is UNREAL 😂\" — @wildlens · 0:50 · 1M views · 24.1K likes · #animals #dogs\n⏱ 5:53 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_0b93f08e-dbde-46f3-bdb3-959b3d408b44",
+    "tool_call_id": "call_LFgyCWgBOwvJQCSJ6kqKUmU3",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v0097b\"}",
+      "call_id": "call_AiZHgTuVm1KknEeHAv7JEiQ9",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df2df17487d08c6a71e0f3ced52b",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df2cfffc87d0b296bc48c32b2fbe",
+     "created_at": 1797316397.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df2cfffc87d0b296bc48c32b2fbe",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v0097b"
+      },
+      "id": "call_AiZHgTuVm1KknEeHAv7JEiQ9",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2522,
+     "output_tokens": 22,
+     "total_tokens": 2544,
+     "input_token_details": {
+      "cache_creation": 299,
+      "cache_read": 2220
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Why rain smells good (petrichor explained)\" by @quiet.forest (0:43).\nClose-ups of raindrops hitting soil while a narrator describes the chemistry.\n878.7K views · 27.9K likes · 437 comments\n⏱ 5:10 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_7161f490-fe4a-4fe8-923f-6cb93aaf7544",
+    "tool_call_id": "call_AiZHgTuVm1KknEeHAv7JEiQ9",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v6d7a2\"}",
+      "call_id": "call_O1tiQ6caU4uTSV7xRz0ipo9O",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df3149c087d0923075825d26a253",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df2fbfec87d0acb1650bbccace1c",
+     "created_at": 1797316400.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df2fbfec87d0acb1650bbccace1c",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v6d7a2"
+      },
+      "id": "call_O1tiQ6caU4uTSV7xRz0ipo9O",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2620,
+     "output_tokens": 24,
+     "total_tokens": 2644,
+     "input_token_details": {
+      "cache_creation": 98,
+      "cache_read": 2519
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Stoicism in 60 seconds: control what you can\" by @thinkdeep (0:48).\nA calm narrator explains the dichotomy of control with daily examples.\n6.4M views · 227.6K likes · 3.6K comments\n⏱ 4:22 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_3a14fead-a521-4160-94db-7be0beacb562",
+    "tool_call_id": "call_O1tiQ6caU4uTSV7xRz0ipo9O",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_19ex1nBzCS6NeMNGcvEkX216",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df3422d487d08bdb2a47501ba2ce",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df333e0487d0951e48ba9df20a2c",
+     "created_at": 1797316403.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df333e0487d0951e48ba9df20a2c",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_19ex1nBzCS6NeMNGcvEkX216",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2721,
+     "output_tokens": 14,
+     "total_tokens": 2735,
+     "input_token_details": {
+      "cache_creation": 101,
+      "cache_read": 2617
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v5b0af] \"Building a tiny cozy cottage in a farming game 🏡\" — @pixelplays · 1:24 · 6.9M views · 382.1K likes · #esports #videogames\n2. [v4e291] \"Rare footage of a forest that GLOWS at night ✨\" — @asmr.nature · 1:10 · 3.2K views · 90 likes · #nature #relaxing\n3. [v9734f] \"Journaling prompts for a calm evening\" — @bigquestions · 0:22 · 363.2K views · 24.8K likes · #deepthoughts #psychology\n4. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth · 0:33 · 6.9M views · 408.3K likes · #productivity #mindset\n5. [v6bd0f] \"How to pack a carry-on for 2 weeks\" — @wander.wide · 0:35 · 1.1M views · 83.9K likes · #wanderlust #travel\n⏱ 4:07 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_c16da767-83c3-4745-9976-de9e2a68bbec",
+    "tool_call_id": "call_19ex1nBzCS6NeMNGcvEkX216",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v4e291\"}",
+      "call_id": "call_3v3Vt5i8O6PysAykSWkiLWYk",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df36e82c87d08eb5c72a1f3e0c29",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df35fff487d081308c251e4f4357",
+     "created_at": 1797316406.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df35fff487d081308c251e4f4357",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v4e291"
+      },
+      "id": "call_3v3Vt5i8O6PysAykSWkiLWYk",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3024,
+     "output_tokens": 22,
+     "total_tokens": 3046,
+     "input_token_details": {
+      "cache_creation": 303,
+      "cache_read": 2718
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Rare footage of a forest that GLOWS at night ✨\" by @asmr.nature (1:10).\nBioluminescent fungi glowing softly on a dark forest floor.\n3.2K views · 90 likes · 4 comments\n⏱ 2:57 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_5acbbb2b-2cc1-4f9b-8e9c-15e68140a89c",
+    "tool_call_id": "call_3v3Vt5i8O6PysAykSWkiLWYk",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v4e291\"}",
+      "call_id": "call_wdJ4QAYLrY65fhSKNspsBlLP",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df39b52087d08bea05bc920800f6",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df38a33487d08735a3534134d0f0",
+     "created_at": 1797316409.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df38a33487d08735a3534134d0f0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v4e291"
+      },
+      "id": "call_wdJ4QAYLrY65fhSKNspsBlLP",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3122,
+     "output_tokens": 22,
+     "total_tokens": 3144,
+     "input_token_details": {
+      "cache_creation": 98,
+      "cache_read": 3021
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v4e291].\n⏱ 2:56 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_2b945de2-7c91-4ef2-8807-72514d997df8",
+    "tool_call_id": "call_wdJ4QAYLrY65fhSKNspsBlLP",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"query\":\"quiet nature ambience\"}",
+      "call_id": "call_faGU3SxffA6VvkAmDtSQyHIh",
+      "name": "search",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df3c7b8c87d09ff8325224d4d157",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df3b925c87d0a8bed317157ae3e2",
+     "created_at": 1797316411.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df3b925c87d0a8bed317157ae3e2",
+    "tool_calls": [
+     {
+      "name": "search",
+      "args": {
+       "query": "quiet nature ambience"
+      },
+      "id": "call_faGU3SxffA6VvkAmDtSQyHIh",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3172,
+     "output_tokens": 19,
+     "total_tokens": 3191,
+     "input_token_details": {
+      "cache_creation": 50,
+      "cache_read": 3119
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Results for 'quiet nature ambience':\n1. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest · 0:15 · 158.4K views · 8K likes · #nature #peaceful\n2. [v8d5f7] \"Why forests are quieter after snowfall\" — @asmr.nature · 0:20 · 6.7M views · 308.3K likes · #relaxing #nature\n3. [va4c1f] \"Birdsong in a spring forest 🐦\" — @asmr.nature · 0:32 · 63.2K views · 2.6K likes · #nature #relaxing\n4. [v6f006] \"Ocean waves at sunset (no music)\" — @oceanbreath · 1:26 · 2.7M views · 92K likes · #nature #calm\n5. [v8b089] \"The most SATISFYING video on the internet (watch till the end) 😌\" — @quiet.forest · 0:58 · 23K views · 1.6K likes · #asmr #calm\n⏱ 2:46 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "search",
+    "id": "lc_04da8887-bb39-435f-a2bc-ee12736e02b2",
+    "tool_call_id": "call_faGU3SxffA6VvkAmDtSQyHIh",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v6f006\"}",
+      "call_id": "call_Fy7KYKh7V0h7yUFDQJNPF2Vc",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df3f519c87d0b747d9888a9de43e",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df3e6a2887d0a876801b0a9a7e4f",
+     "created_at": 1797316414.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df3e6a2887d0a876801b0a9a7e4f",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v6f006"
+      },
+      "id": "call_Fy7KYKh7V0h7yUFDQJNPF2Vc",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3475,
+     "output_tokens": 22,
+     "total_tokens": 3497,
+     "input_token_details": {
+      "cache_creation": 303,
+      "cache_read": 3169
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Ocean waves at sunset (no music)\" by @oceanbreath (1:26).\nGentle waves roll onto a sandy beach as the sky turns orange.\n2.7M views · 92K likes · 4.1K comments\n⏱ 1:20 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_3ab99ff8-c636-4ddb-adae-06382c50e65c",
+    "tool_call_id": "call_Fy7KYKh7V0h7yUFDQJNPF2Vc",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v6f006\"}",
+      "call_id": "call_PEi9bd57GLs7X9hdMsfVZJJK",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df424aa887d0a171cc16ca7091dd",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df4137b487d0ae84663d985d518c",
+     "created_at": 1797316417.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df4137b487d0ae84663d985d518c",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v6f006"
+      },
+      "id": "call_PEi9bd57GLs7X9hdMsfVZJJK",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3571,
+     "output_tokens": 22,
+     "total_tokens": 3593,
+     "input_token_details": {
+      "cache_creation": 96,
+      "cache_read": 3472
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v6f006].\n⏱ 1:19 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_61cedcaf-659b-4897-983b-1b9482b7e974",
+    "tool_call_id": "call_PEi9bd57GLs7X9hdMsfVZJJK",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_967LmUU3KcbIU9TDQxtJKtm1",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df45375087d0a98c01912fd8f23b",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df44417887d08c836ba0163523e0",
+     "created_at": 1797316420.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df44417887d08c836ba0163523e0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_967LmUU3KcbIU9TDQxtJKtm1",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3621,
+     "output_tokens": 14,
+     "total_tokens": 3635,
+     "input_token_details": {
+      "cache_creation": 50,
+      "cache_read": 3568
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [ve8e65] \"This experiment should be IMPOSSIBLE 🤯\" — @labnotes · 0:29 · 1M views · 61.6K likes · #physics #astronomy\n2. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n3. [vcc319] \"Wartime pen pals meet for the first time after 70 years\" — @historyshorts · 1:08 · 27K views · 980 likes · #history #ancient\n4. [vd5beb] \"A morning stretch you can do in bed (5 min) 🌅\" — @coach.reps · 1:08 · 364.3K views · 7.6K likes · #gym #wellness\n5. [v2bf3f] \"Town comes together to rebuild a flooded library 📚\" — @newsin60 · 0:24 · 6.6M views · 407K likes · #debate #breaking\n⏱ 1:04 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_312e4eb9-9d70-4fb1-bccf-565aceba0fd2",
+    "tool_call_id": "call_967LmUU3KcbIU9TDQxtJKtm1",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v75573\"}",
+      "call_id": "call_Xhf4RNCMRQ1ffQgdE9IBGFSI",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df481cf487d0907f396d6c53c2e5",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df470aa487d0a5b30770e9e382c4",
+     "created_at": 1797316423.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df470aa487d0a5b30770e9e382c4",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v75573"
+      },
+      "id": "call_Xhf4RNCMRQ1ffQgdE9IBGFSI",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3902,
+     "output_tokens": 21,
+     "total_tokens": 3923,
+     "input_token_details": {
+      "cache_creation": 281,
+      "cache_read": 3618
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Painting a watercolor sunset in 5 minutes 🎨\" by @paintpour (0:22).\nRelaxing brush strokes blend orange and purple.\n24.2K views · 484 likes · 19 comments\n⏱ 0:42 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_ee3f2df2-16c8-40d9-85e5-c8a2d57dba46",
+    "tool_call_id": "call_Xhf4RNCMRQ1ffQgdE9IBGFSI",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_TpW1sM63cixPfxCR0BuYBK0u",
+      "name": "close_app",
+      "type": "function_call",
+      "id": "fc_0d0d46a26d558977006b20df4afa1487d0878d0bc584f65ff2",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_0d0d46a26d558977006b20df49f85487d0be8e1735b19dfb7b",
+     "created_at": 1797316426.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_0d0d46a26d558977006b20df49f85487d0be8e1735b19dfb7b",
+    "tool_calls": [
+     {
+      "name": "close_app",
+      "args": {},
+      "id": "call_TpW1sM63cixPfxCR0BuYBK0u",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3989,
+     "output_tokens": 14,
+     "total_tokens": 4003,
+     "input_token_details": {
+      "cache_creation": 87,
+      "cache_read": 3899
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "You closed the app.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "close_app",
+    "id": "lc_3836f7f3-0e68-46da-8d2b-f245996f8611",
+    "tool_call_id": "call_TpW1sM63cixPfxCR0BuYBK0u",
+    "artifact": null,
+    "status": "success"
+   }
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 225,
+    "completion_tokens": 14,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 507,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 37.0,
+   "usage": {
+    "prompt_tokens": 604,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 38.0,
+   "usage": {
+    "prompt_tokens": 656,
+    "completion_tokens": 35,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 50.0,
+   "usage": {
+    "prompt_tokens": 721,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 52.0,
+   "usage": {
+    "prompt_tokens": 768,
+    "completion_tokens": 14,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 67.0,
+   "usage": {
+    "prompt_tokens": 1059,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 117.0,
+   "usage": {
+    "prompt_tokens": 1163,
+    "completion_tokens": 22,
+    "cached_tokens": 1056,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 118.0,
+   "usage": {
+    "prompt_tokens": 1213,
+    "completion_tokens": 36,
+    "cached_tokens": 1160,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 130.0,
+   "usage": {
+    "prompt_tokens": 1278,
+    "completion_tokens": 21,
+    "cached_tokens": 1210,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 132.0,
+   "usage": {
+    "prompt_tokens": 1325,
+    "completion_tokens": 14,
+    "cached_tokens": 1275,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 147.0,
+   "usage": {
+    "prompt_tokens": 1615,
+    "completion_tokens": 22,
+    "cached_tokens": 1322,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 193.0,
+   "usage": {
+    "prompt_tokens": 1705,
+    "completion_tokens": 22,
+    "cached_tokens": 1612,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 14,
+   "t": 194.0,
+   "usage": {
+    "prompt_tokens": 1755,
+    "completion_tokens": 14,
+    "cached_tokens": 1702,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 15,
+   "t": 209.0,
+   "usage": {
+    "prompt_tokens": 2038,
+    "completion_tokens": 22,
+    "cached_tokens": 1752,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 16,
+   "t": 229.0,
+   "usage": {
+    "prompt_tokens": 2128,
+    "completion_tokens": 22,
+    "cached_tokens": 2035,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 17,
+   "t": 230.0,
+   "usage": {
+    "prompt_tokens": 2178,
+    "completion_tokens": 20,
+    "cached_tokens": 2125,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 18,
+   "t": 232.0,
+   "usage": {
+    "prompt_tokens": 2223,
+    "completion_tokens": 14,
+    "cached_tokens": 2175,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 19,
+   "t": 247.0,
+   "usage": {
+    "prompt_tokens": 2522,
+    "completion_tokens": 22,
+    "cached_tokens": 2220,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 20,
+   "t": 290.0,
+   "usage": {
+    "prompt_tokens": 2620,
+    "completion_tokens": 24,
+    "cached_tokens": 2519,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 21,
+   "t": 338.0,
+   "usage": {
+    "prompt_tokens": 2721,
+    "completion_tokens": 14,
+    "cached_tokens": 2617,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 22,
+   "t": 353.0,
+   "usage": {
+    "prompt_tokens": 3024,
+    "completion_tokens": 22,
+    "cached_tokens": 2718,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 23,
+   "t": 423.0,
+   "usage": {
+    "prompt_tokens": 3122,
+    "completion_tokens": 22,
+    "cached_tokens": 3021,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 24,
+   "t": 424.0,
+   "usage": {
+    "prompt_tokens": 3172,
+    "completion_tokens": 19,
+    "cached_tokens": 3119,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 25,
+   "t": 434.0,
+   "usage": {
+    "prompt_tokens": 3475,
+    "completion_tokens": 22,
+    "cached_tokens": 3169,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 26,
+   "t": 520.0,
+   "usage": {
+    "prompt_tokens": 3571,
+    "completion_tokens": 22,
+    "cached_tokens": 3472,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 27,
+   "t": 521.0,
+   "usage": {
+    "prompt_tokens": 3621,
+    "completion_tokens": 14,
+    "cached_tokens": 3568,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 28,
+   "t": 536.0,
+   "usage": {
+    "prompt_tokens": 3902,
+    "completion_tokens": 21,
+    "cached_tokens": 3618,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 29,
+   "t": 558.0,
+   "usage": {
+    "prompt_tokens": 3989,
+    "completion_tokens": 14,
+    "cached_tokens": 3899,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

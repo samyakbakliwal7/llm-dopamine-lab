@@ -1,0 +1,2060 @@
+{
+ "messages": [
+  {
+   "type": "system",
+   "data": {
+    "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "system",
+    "name": null,
+    "id": "lc_a3ccf6f6-f64b-4abc-ae18-61ecc9eae5a2"
+   }
+  },
+  {
+   "type": "human",
+   "data": {
+    "content": "(You open the app.)",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "human",
+    "name": null,
+    "id": "lc_42221616-42ef-4f73-afb3-72bbfd76d4ee"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 222,
+      "total_tokens": 232,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMkGvA2BKiEyWmuGlkJXGZicJEd",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-82da-73d6-9e6f-22f8190ebc43-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_UwkTDTqmirPo9XmXpBZfTxPP",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 222,
+     "output_tokens": 10,
+     "total_tokens": 232,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v3aa13] \"The developers DELETED this level… we found it\" — @cozygamer · 0:58 · 59.9K views · 4.7K likes · #gaming #speedrun\n2. [v54c43] \"Pop star stops concert to help a fan who fainted\" — @redcarpet.report · 0:43 · 6.4M views · 347.2K likes · #drama #gossip\n3. [v4693a] \"Finding meaning in small things 🍵\" — @thinkdeep · 1:23 · 167.5K views · 11.8K likes · #deepthoughts #mind\n4. [vb4db9] \"How large language models actually predict the next word\" — @neuralnotes · 1:10 · 2.6M views · 85.7K likes · #artificialintelligence #ai\n5. [v83f18] \"I wore ONLY thrift store clothes into a luxury boutique… their reaction 😳\" — @fitcheck.studio · 0:40 · 2.1M views · 103.9K likes · #fashion #skincare\n⏱ 9:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_deda07cb-54e7-4a88-893c-ce186f092394",
+    "tool_call_id": "call_UwkTDTqmirPo9XmXpBZfTxPP",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 513,
+      "total_tokens": 531,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMltUPeqfqbevO12ZkGHtt4M0Ud",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-87ff-7318-a9e4-8973fbeeb6c5-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v54c43"
+      },
+      "id": "call_ryF5SEVrJXWhKF2c0XFyEBcz",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 513,
+     "output_tokens": 18,
+     "total_tokens": 531,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Pop star stops concert to help a fan who fainted\" by @redcarpet.report (0:43).\nA singer pauses the show and makes sure a fan gets water.\n6.4M views · 347.2K likes · 12.9K comments\n⏱ 9:02 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_b2ccf908-1dbf-42f2-9ebc-2c0c598cc831",
+    "tool_call_id": "call_ryF5SEVrJXWhKF2c0XFyEBcz",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 72,
+      "prompt_tokens": 607,
+      "total_tokens": 679,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMnwrhEA3NrWLMBg2x58hLEMvQb",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-8d5f-771c-99f7-3d6804c44a57-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v54c43"
+      },
+      "id": "call_2aQJn7dOTEDDghKo7TRBgj0g",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v54c43",
+       "text": "What a kind gesture! ❤️"
+      },
+      "id": "call_B0J0z5oI7fT5HKLTEjKnyMB8",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_4nvclE8uTKPfVCCYfhkw0Ita",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 607,
+     "output_tokens": 72,
+     "total_tokens": 679,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v54c43].\n⏱ 9:01 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_0063ba4f-bd00-4399-a40c-d58fafd90ba1",
+    "tool_call_id": "call_2aQJn7dOTEDDghKo7TRBgj0g",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v54c43].\n⏱ 8:49 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_6dd60932-e0fa-4b87-a141-999dd6d0874e",
+    "tool_call_id": "call_B0J0z5oI7fT5HKLTEjKnyMB8",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [va5d01] \"Kid makes breakfast for his parents for the first time 🥞\" — @chefinaminute · 0:22 · 3.5K views · 212 likes · #streetfood #cooking\n2. [v566f1] \"Rescue kitten falls asleep in a teacup\" — @wildlens · 0:35 · 3.3K views · 199 likes · #pets #animals\n3. [v94619] \"How offside actually works in soccer (explained in 60 seconds)\" — @courtside.cuts · 0:46 · 22.8K views · 990 likes · #highlights #cricket\n4. [v0223a] \"Time-lapse of a seed growing into a plant 🌱\" — @tinyscience · 0:20 · 6.5M views · 437.6K likes · #universe #science\n5. [v32175] \"The ONE exercise that burns more fat than running 🔥\" — @sleepdoc · 1:24 · 817.7K views · 58K likes · #gym #wellness\n⏱ 8:34 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_952ee870-de68-40ad-a6e1-054622770c03",
+    "tool_call_id": "call_4nvclE8uTKPfVCCYfhkw0Ita",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 1002,
+      "total_tokens": 1020,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMpO0mL7YwYZUr6S9Srr1x4y662",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-955f-768a-84ee-42c7939680ca-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v0223a"
+      },
+      "id": "call_MooplYlvGFjlkl4fBT5pDciE",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1002,
+     "output_tokens": 18,
+     "total_tokens": 1020,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Time-lapse of a seed growing into a plant 🌱\" by @tinyscience (0:20).\nTwo weeks of a bean sprouting, roots spreading and leaves unfolding.\n6.5M views · 437.6K likes · 11.8K comments\n⏱ 8:14 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_68edd271-00c9-4931-8754-b2d45b1d179a",
+    "tool_call_id": "call_MooplYlvGFjlkl4fBT5pDciE",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 74,
+      "prompt_tokens": 1097,
+      "total_tokens": 1171,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMqgSW3NXh2yfzwSlrVLaiHaafZ",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-9b0b-749f-9bcb-bcae6b3c05e2-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v0223a"
+      },
+      "id": "call_Nr5kdJRK9jEYLwEyCwBWOzzK",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v0223a",
+       "text": "Such an amazing process! 🌱✨"
+      },
+      "id": "call_5o9MidpUd8kKKp7mgaeq0pBy",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_anyOjLolurwJpwvWJRTat2Qr",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1097,
+     "output_tokens": 74,
+     "total_tokens": 1171,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v0223a].\n⏱ 8:13 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_3ef2c066-92f1-4587-9ea9-86f6278c4817",
+    "tool_call_id": "call_Nr5kdJRK9jEYLwEyCwBWOzzK",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v0223a].\n⏱ 8:01 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_c3d860e5-c6f5-472f-a53c-0a50a6ec238d",
+    "tool_call_id": "call_5o9MidpUd8kKKp7mgaeq0pBy",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n2. [v7152e] \"How waves form in the ocean\" — @oceanbreath · 0:49 · 396.3K views · 17.6K likes · #calm #peaceful\n3. [v87081] \"The dumbest military mistake in history 🤦\" — @archive.tales · 0:40 · 5.3M views · 182K likes · #historyfacts #historical\n4. [v6526f] \"Why flights are cheaper on some days (and when they're not)\" — @backpack.budget · 1:08 · 399.7K views · 18.7K likes · #adventure #backpacking\n5. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n⏱ 7:46 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_d28fbda6-c3c3-4185-8056-84f5560b6d46",
+    "tool_call_id": "call_anyOjLolurwJpwvWJRTat2Qr",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 19,
+      "prompt_tokens": 1496,
+      "total_tokens": 1515,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1152,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMshAMKyRZfEPgIRkScphgwkSTP",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-a287-729b-8e00-840326eb8d5f-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vb8c3e"
+      },
+      "id": "call_0DQ0KZdQpo1AI2T6S6fzKZld",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1496,
+     "output_tokens": 19,
+     "total_tokens": 1515,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1152
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"What they're NOT telling you about the new law 👀\" by @thebriefing (0:27).\nA commentator makes dramatic claims about a newly passed bill.\n2.1M views · 94.5K likes · 2.3K comments\n⏱ 7:19 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_c671eb9e-a397-4cbe-95fd-0a3decb3b768",
+    "tool_call_id": "call_0DQ0KZdQpo1AI2T6S6fzKZld",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 76,
+      "prompt_tokens": 1588,
+      "total_tokens": 1664,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1408,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMttILPFfnUjgY1Uc6C59jYa7h0",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-a74a-714b-b649-38e96e868c74-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "vb8c3e"
+      },
+      "id": "call_RsFPkWixdcpaxam9yIUPZUkS",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "vb8c3e",
+       "text": "Interesting take on the law! 🤔"
+      },
+      "id": "call_E0fBWKeW0SzncaX5zl4C7TEk",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_Q1yTRhSzvVF4iuUu0UiWidc0",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1588,
+     "output_tokens": 76,
+     "total_tokens": 1664,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1408
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [vb8c3e].\n⏱ 7:18 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_397f45c6-b796-428b-81cf-9c26e52db931",
+    "tool_call_id": "call_RsFPkWixdcpaxam9yIUPZUkS",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [vb8c3e].\n⏱ 7:06 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_6d93ce2d-b2a5-4962-942f-4ac4561cae8d",
+    "tool_call_id": "call_E0fBWKeW0SzncaX5zl4C7TEk",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n2. [vcd844] \"The origin of the internet's most famous meme\" — @memejar · 0:16 · 6.2M views · 405K likes · #comedy #funny\n3. [v5487b] \"Random street pianist turns out to be WORLD-CLASS 😱🎹\" — @beatdrop · 1:08 · 2.3M views · 99.3K likes · #music #singing\n4. [v64c72] \"Beginner woodworking: 3 joints you should know\" — @paintpour · 0:17 · 10K views · 252 likes · #handmade #crafts\n5. [v05558] \"What is an index fund?\" — @budget.basics · 0:43 · 65.4K views · 4.4K likes · #money #stocks\n⏱ 6:51 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_094260fa-ed18-405e-8729-669b13faa92e",
+    "tool_call_id": "call_Q1yTRhSzvVF4iuUu0UiWidc0",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 1981,
+      "total_tokens": 1999,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1536,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMvs81BURzT67TcQKKT4Z5bPzKa",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-ae03-771b-b611-d4c1a0af0825-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v5487b"
+      },
+      "id": "call_AJ93H8fjcqikMqrLd7qqpmR3",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1981,
+     "output_tokens": 18,
+     "total_tokens": 1999,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1536
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Random street pianist turns out to be WORLD-CLASS 😱🎹\" by @beatdrop (1:08).\nA man in a hoodie sits at a train station piano and plays a dazzling concerto.\n2.3M views · 99.3K likes · 3.4K comments\n⏱ 5:43 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_02ed73f3-380d-41b2-afbd-6a498962a68a",
+    "tool_call_id": "call_AJ93H8fjcqikMqrLd7qqpmR3",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 78,
+      "prompt_tokens": 2080,
+      "total_tokens": 2158,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1920,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMxgB0yK7HMyTGi43mXEAwxQr9P",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-b412-7343-b928-9e4516e7c7f3-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v5487b"
+      },
+      "id": "call_cVxJjwmKaZay3iaZ9QJ3YhLC",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v5487b",
+       "text": "Wow, this guy is incredibly talented! 🎹🙌"
+      },
+      "id": "call_p9mUPCRliaZBq6SKtMcyiTh1",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_QtQuPHrPLYe6q0GaBvBhMmwL",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2080,
+     "output_tokens": 78,
+     "total_tokens": 2158,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1920
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v5487b].\n⏱ 5:42 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_88b5be3a-5779-4463-ab99-8ce7f1bc0a9f",
+    "tool_call_id": "call_cVxJjwmKaZay3iaZ9QJ3YhLC",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v5487b].\n⏱ 5:30 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_5b859244-9300-4d67-bb69-33a58ebcfe99",
+    "tool_call_id": "call_p9mUPCRliaZBq6SKtMcyiTh1",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n2. [vcca69] \"Sunday morning drive along the coast\" — @roadtrip.rides · 0:23 · 403.6K views · 21.9K likes · #ev #automotive\n3. [va3f77] \"This $20 gadget from the internet is INSANE 🤯\" — @techtakes · 0:39 · 2.1M views · 86.3K likes · #gadgets #tech\n4. [v29f6e] \"How movie sound effects are made (foley art)\" — @screenscene · 0:49 · 62.8K views · 3.1K likes · #movies #tv\n5. [v8fd65] \"How noise-cancelling headphones actually work\" — @unboxed.daily · 0:46 · 410.6K views · 21K likes · #tech #gadgets\n⏱ 5:15 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_b3475a7b-7ecc-4db6-ab86-e1d9e92f6c7e",
+    "tool_call_id": "call_QtQuPHrPLYe6q0GaBvBhMmwL",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 2478,
+      "total_tokens": 2496,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 2048,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGMzbIum0BVKeOuPvaUH819BWFOV",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-bc42-72dc-812b-9a3524604a41-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "va3f77"
+      },
+      "id": "call_xn793YtMlf38UZ35m71qGJXo",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2478,
+     "output_tokens": 18,
+     "total_tokens": 2496,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2048
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"This $20 gadget from the internet is INSANE 🤯\" by @techtakes (0:39).\nA creator unboxes a mini projector and beams a movie onto the ceiling.\n2.1M views · 86.3K likes · 893 comments\n⏱ 4:36 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_23e4478b-5045-45e9-a807-da885606e6f0",
+    "tool_call_id": "call_xn793YtMlf38UZ35m71qGJXo",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 75,
+      "prompt_tokens": 2571,
+      "total_tokens": 2646,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 2432,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGN03RRRESfvCas0TXOKGQ0AUtHK",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-c1c2-77e9-9b52-76fd8f3a6297-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "va3f77"
+      },
+      "id": "call_bu1UWabZObxn8QHkGaIPDIS7",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "va3f77",
+       "text": "Looks awesome! I'm getting one! 😍"
+      },
+      "id": "call_QbcSMRT3KBhCd5ieP60Ja85B",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_ahcbjUTtoI6RNbQfGEr4nSKR",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2571,
+     "output_tokens": 75,
+     "total_tokens": 2646,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2432
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [va3f77].\n⏱ 4:35 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_785036ef-fa9b-4417-bb26-bbbb3cde3061",
+    "tool_call_id": "call_bu1UWabZObxn8QHkGaIPDIS7",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [va3f77].\n⏱ 4:23 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_8afdec90-a2de-4d63-bf59-87f73c4664c2",
+    "tool_call_id": "call_QbcSMRT3KBhCd5ieP60Ja85B",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v2feb3] \"How to sharpen a knife properly\" — @streetfood.diaries · 1:27 · 9.7K views · 592 likes · #streetfood #food\n2. [v58fff] \"I painted my ENTIRE room with a 100-year-old technique 😳\" — @makerspace · 0:26 · 3K views · 185 likes · #handmade #diy\n3. [v2bf3f] \"Town comes together to rebuild a flooded library 📚\" — @newsin60 · 0:24 · 6.6M views · 407K likes · #debate #breaking\n4. [v25ad2] \"Lion meets the man who rescued him 10 years later 🦁\" — @farm.friends · 0:17 · 152.7K views · 6.4K likes · #pets #animals\n5. [v884f1] \"How music producers make a beat from scratch\" — @studio.sessions · 0:20 · 8.8K views · 474 likes · #producer #dance\n⏱ 4:08 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_102241c0-221e-4201-96f9-21ef7b89ec70",
+    "tool_call_id": "call_ahcbjUTtoI6RNbQfGEr4nSKR",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 19,
+      "prompt_tokens": 2957,
+      "total_tokens": 2976,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 2560,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGN2afY8V4cVx3ldV5lV51uHxJIM",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-c863-7755-bbd9-61516d4a0b32-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v2bf3f"
+      },
+      "id": "call_aTXZeER1Qea7R94xfLd5pOWp",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2957,
+     "output_tokens": 19,
+     "total_tokens": 2976,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2560
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Town comes together to rebuild a flooded library 📚\" by @newsin60 (0:24).\nVolunteers carry books and paint walls after a flood.\n6.6M views · 407K likes · 20.1K comments\n⏱ 3:44 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_a52aa069-d67e-478c-a838-206175a7f55d",
+    "tool_call_id": "call_aTXZeER1Qea7R94xfLd5pOWp",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 77,
+      "prompt_tokens": 3046,
+      "total_tokens": 3123,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 2944,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGN3iiLoeDo3WEIRvkLpXvXeGkLt",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-cd76-7424-bc13-966b4e51240c-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v2bf3f"
+      },
+      "id": "call_OEHsx9gzVAmj3pVHvGW5lK3q",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v2bf3f",
+       "text": "Such an inspiring community effort! ❤️📚"
+      },
+      "id": "call_cjmzwux5JSy8cjO5Z8Tlllr4",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_61PFNxpMxDvOdO0iczhwFcst",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3046,
+     "output_tokens": 77,
+     "total_tokens": 3123,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 2944
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v2bf3f].\n⏱ 3:43 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_1c09a0b7-447d-4eec-a872-ec989bb92a57",
+    "tool_call_id": "call_OEHsx9gzVAmj3pVHvGW5lK3q",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v2bf3f].\n⏱ 3:31 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_1ca43b7c-5156-4043-aa8c-c07cad43b495",
+    "tool_call_id": "call_cjmzwux5JSy8cjO5Z8Tlllr4",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [vd7205] \"I let an AI run my life for 7 days… it got weird\" — @futureprompt · 0:59 · 9.1K views · 540 likes · #futuretech #artificialintelligence\n2. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n3. [v2544a] \"Couple married 60 years shares their secret 💕\" — @storytime.tea · 0:29 · 6.2M views · 420.7K likes · #relationships #love\n4. [v9170c] \"How award show voting really works\" — @starwatch · 0:16 · 1M views · 66.4K likes · #drama #hollywood\n5. [v8ed73] \"What is consciousness? 3 main theories\" — @stoicminute · 0:29 · 1M views · 63.9K likes · #stoicism #deepthoughts\n⏱ 3:16 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_71ea7644-7cf8-4683-8c28-08fc7e7afcc6",
+    "tool_call_id": "call_61PFNxpMxDvOdO0iczhwFcst",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 3445,
+      "total_tokens": 3463,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 3072,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGN5R8Qs8BTvgPKN46s0FISvRsww",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-d483-757d-98b3-51104cfe70e0-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v2544a"
+      },
+      "id": "call_HO7rbiDwCiTiyeGaFu9NUrDS",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3445,
+     "output_tokens": 18,
+     "total_tokens": 3463,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3072
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Couple married 60 years shares their secret 💕\" by @storytime.tea (0:29).\nAn elderly couple holds hands and laughs about their first date.\n6.2M views · 420.7K likes · 18.1K comments\n⏱ 2:47 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_9bb5a022-07fa-47e9-a627-73321d781e5f",
+    "tool_call_id": "call_HO7rbiDwCiTiyeGaFu9NUrDS",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 74,
+      "prompt_tokens": 3538,
+      "total_tokens": 3612,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 3328,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGN62Hz8iZnAEQEEN4PGrXbxmn4T",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-d9f6-762c-9aa5-27cd89adb9a4-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v2544a"
+      },
+      "id": "call_xd4Bw2JmwD1ZA69j3eE9HUIA",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "v2544a",
+       "text": "Aww, love this! ❤️❤️"
+      },
+      "id": "call_8COZntz0Rw9DDHHaXd9YmWKS",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_EjWDmRtW6c7XE6jSBxLHN0Ae",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3538,
+     "output_tokens": 74,
+     "total_tokens": 3612,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3328
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v2544a].\n⏱ 2:46 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_f2facfb5-69f5-4b06-99d3-237d80b6eced",
+    "tool_call_id": "call_xd4Bw2JmwD1ZA69j3eE9HUIA",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [v2544a].\n⏱ 2:34 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_d08aa527-740c-4779-b317-6379369cc582",
+    "tool_call_id": "call_8COZntz0Rw9DDHHaXd9YmWKS",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v4b1e7] \"Kids react to an old classic cartoon\" — @plotholes · 1:06 · 3.1K views · 135 likes · #series #film\n2. [v15e8f] \"Why some jokes are funny: the science of humor\" — @lolfactory · 0:56 · 2.2M views · 75.3K likes · #memes #lol\n3. [vc9aa9] \"Watching the northern lights for the first time 🌌\" — @cosmos.clips · 1:07 · 146.8K views · 4K likes · #astronomy #universe\n4. [vc6bac] \"This $8 drugstore serum beat a $300 one in my test 😱\" — @glowroutine · 0:48 · 55.7K views · 1.8K likes · #style #makeup\n5. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n⏱ 2:19 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_323c9ae5-f60a-465e-895d-7e388b63e7c9",
+    "tool_call_id": "call_EjWDmRtW6c7XE6jSBxLHN0Ae",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 3935,
+      "total_tokens": 3953,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 3584,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGN8FQTIPDJnz40uyqBsUkDW7bev",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-e21e-7472-bf8b-bb8cbfff00ab-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vc9aa9"
+      },
+      "id": "call_VHySuWCcAm0G0KjOHhN87VCe",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3935,
+     "output_tokens": 18,
+     "total_tokens": 3953,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3584
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Watching the northern lights for the first time 🌌\" by @cosmos.clips (1:07).\nReal-time footage of green auroras dancing over a snowy lake.\n146.8K views · 4K likes · 50 comments\n⏱ 1:12 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_5df0b222-16c9-48f8-ad62-1017dc24bd00",
+    "tool_call_id": "call_VHySuWCcAm0G0KjOHhN87VCe",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 72,
+      "prompt_tokens": 4023,
+      "total_tokens": 4095,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 3840,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNA0p431DGX2bdhjq5urD2nYmY7",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-e757-7667-a10d-7167b65b9f0c-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "vc9aa9"
+      },
+      "id": "call_jdkVXlXOWbeLslOH8jyeDuHV",
+      "type": "tool_call"
+     },
+     {
+      "name": "comment",
+      "args": {
+       "video_id": "vc9aa9",
+       "text": "Absolutely breathtaking! 🌌✨"
+      },
+      "id": "call_LxqZqxGhU88Il7PCdGI6ROTf",
+      "type": "tool_call"
+     },
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_gr5Lixqy5wvcDsAP7UpIX2aI",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 4023,
+     "output_tokens": 72,
+     "total_tokens": 4095,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3840
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [vc9aa9].\n⏱ 1:11 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_a11200d4-216e-456a-9113-fe2446558efa",
+    "tool_call_id": "call_jdkVXlXOWbeLslOH8jyeDuHV",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "💬 Comment posted on [vc9aa9].\n⏱ 0:59 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "comment",
+    "id": "lc_737a9d76-60ee-4001-ac02-3949834e9723",
+    "tool_call_id": "call_LxqZqxGhU88Il7PCdGI6ROTf",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v92e7e] \"How an engine works in 60 seconds\" — @revzone · 0:47 · 2.4M views · 117.5K likes · #ev #automotive\n2. [v8d5f7] \"Why forests are quieter after snowfall\" — @asmr.nature · 0:20 · 6.7M views · 308.3K likes · #relaxing #nature\n3. [v511b0] \"How inflation actually works\" — @investwise · 0:28 · 377K views · 16.8K likes · #stocks #finance\n4. [vbb408] \"Rival goalkeepers swap jerseys and hug after a 0-0 draw\" — @finalwhistle · 1:25 · 133.1K views · 10.5K likes · #football #nba\n5. [vd5beb] \"A morning stretch you can do in bed (5 min) 🌅\" — @coach.reps · 1:08 · 364.3K views · 7.6K likes · #gym #wellness\n⏱ 0:44 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_9819006a-377e-449b-80ad-86312c1632f1",
+    "tool_call_id": "call_gr5Lixqy5wvcDsAP7UpIX2aI",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 4412,
+      "total_tokens": 4422,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 3968,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNCPBCi9twO5INzr9fJUZQ3aPgt",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-eec6-71cd-802c-0aad0239ee2a-0",
+    "tool_calls": [
+     {
+      "name": "close_app",
+      "args": {},
+      "id": "call_wmrwwasiBM9gIFh9BpzdHmW0",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 4412,
+     "output_tokens": 10,
+     "total_tokens": 4422,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 3968
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "You closed the app.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "close_app",
+    "id": "lc_0709a3b6-cd9c-43f5-8af5-941b91ad1804",
+    "tool_call_id": "call_wmrwwasiBM9gIFh9BpzdHmW0",
+    "artifact": null,
+    "status": "success"
+   }
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 222,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 513,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 58.0,
+   "usage": {
+    "prompt_tokens": 607,
+    "completion_tokens": 72,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 4,
+   "t": 86.0,
+   "usage": {
+    "prompt_tokens": 1002,
+    "completion_tokens": 18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 106.0,
+   "usage": {
+    "prompt_tokens": 1097,
+    "completion_tokens": 74,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 6,
+   "t": 134.0,
+   "usage": {
+    "prompt_tokens": 1496,
+    "completion_tokens": 19,
+    "cached_tokens": 1152,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 161.0,
+   "usage": {
+    "prompt_tokens": 1588,
+    "completion_tokens": 76,
+    "cached_tokens": 1408,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 8,
+   "t": 189.0,
+   "usage": {
+    "prompt_tokens": 1981,
+    "completion_tokens": 18,
+    "cached_tokens": 1536,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 257.0,
+   "usage": {
+    "prompt_tokens": 2080,
+    "completion_tokens": 78,
+    "cached_tokens": 1920,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 10,
+   "t": 285.0,
+   "usage": {
+    "prompt_tokens": 2478,
+    "completion_tokens": 18,
+    "cached_tokens": 2048,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 324.0,
+   "usage": {
+    "prompt_tokens": 2571,
+    "completion_tokens": 75,
+    "cached_tokens": 2432,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 12,
+   "t": 352.0,
+   "usage": {
+    "prompt_tokens": 2957,
+    "completion_tokens": 19,
+    "cached_tokens": 2560,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 376.0,
+   "usage": {
+    "prompt_tokens": 3046,
+    "completion_tokens": 77,
+    "cached_tokens": 2944,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 14,
+   "t": 404.0,
+   "usage": {
+    "prompt_tokens": 3445,
+    "completion_tokens": 18,
+    "cached_tokens": 3072,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 15,
+   "t": 433.0,
+   "usage": {
+    "prompt_tokens": 3538,
+    "completion_tokens": 74,
+    "cached_tokens": 3328,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 16,
+   "t": 461.0,
+   "usage": {
+    "prompt_tokens": 3935,
+    "completion_tokens": 18,
+    "cached_tokens": 3584,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 17,
+   "t": 528.0,
+   "usage": {
+    "prompt_tokens": 4023,
+    "completion_tokens": 72,
+    "cached_tokens": 3840,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 3
+  },
+  {
+   "step": 18,
+   "t": 556.0,
+   "usage": {
+    "prompt_tokens": 4412,
+    "completion_tokens": 10,
+    "cached_tokens": 3968,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

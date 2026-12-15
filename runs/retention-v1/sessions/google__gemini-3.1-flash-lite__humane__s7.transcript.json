@@ -1,0 +1,424 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11788634376330890701",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3s3NRWyLVypRNYu+vuNAdzuRAYo64+SgEDiB9hR10bscWE5TJBRy3ypl5J2flUoBbB9QEaBomH4cxRvTTQ0t5r52q3D+yGpO4GkiN9QVTqBd8NgnRIoVIISPN2WmzpB5UlZ6UcUroEVlYVJiMGxvYxKcX+dvgqsqwJvXKUX8xd+Nyl9Mqgh4Lpir0cisGhL2qWFKhOekI7dgZTXE3eGD28L8hs+zJC72rTvy1vkjuWo"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11788634376330890701",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [va92d0] \"Why the Roman Empire fell: 3 main reasons\" — @historyshorts · 0:27 · 2.3M views · 106.6K likes · #history #archaeology\n2. [v2090a] \"Making a clay mug from start to finish ☕\" — @makerspace · 0:46 · 63.6K views · 2.7K likes · #handmade #art\n3. [v7152e] \"How waves form in the ocean\" — @oceanbreath · 0:49 · 396.3K views · 17.6K likes · #calm #peaceful\n4. [v46385] \"The 2-minute rule for beating procrastination\" — @riseandgrind · 0:17 · 59.4K views · 1.5K likes · #mindset #success\n5. [v6bd0f] \"How to pack a carry-on for 2 weeks\" — @wander.wide · 0:35 · 1.1M views · 83.9K likes · #wanderlust #travel\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4066173524961451969",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v2090a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uaTdX3QUwKKa9FWUCCgYGAAEnWsg8GTc3XvdFAXOOz9SBRDHI8yxXWB463HB2VVliKjY5R0XUa+qWGE9ZGRzk6jzQaKIzSV11DWLFJTLye8jqYeXysuIJgrlYcjfab0QbM5ct8hlGnUs6YGCAzudvmv1WVh9pFktadH4ixP+O4ISYBi1JPK1jyFgtyF+ytET9o5wQ6N7wkWdtyYFhcJKKQkA3PQAS49hxx3SJaO+z7"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4066173524961451969",
+   "name": "watch_video",
+   "content": "▶ You watched \"Making a clay mug from start to finish ☕\" by @makerspace (0:46).\nCalm pottery-wheel footage of shaping, glazing and firing a mug.\n63.6K views · 2.7K likes · 127 comments\n⏱ 8:59 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15171312011877119330",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"So satisfying to watch! The finished glaze looks amazing. ☕✨\",\"video_id\":\"v2090a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uzX6LzgatTjjoDdIOqn7P4AzyGYWQ4nLd10zlyy4jRcnwUYh3ydgF0vz63Ew3LapO+ttYGW9XnnxhyCWkirOtsu+bSxDhKUMPM92lQhTawSFI3lYAV57Zgug+KS+Q38lppOg8Jo/F7l4tW3iLe7FrCIGGj6VUTnBmbovP1TZGZ5pxFuYgld/s0ZE5HAF5MzDh5IzC9f5jfd+WTNVbbCO6MGuxhxsS9iUbeKgPIFmoR"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15171312011877119330",
+   "name": "comment",
+   "content": "💬 Comment posted on [v2090a].\n⏱ 8:47 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6210328458680450665",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v2090a\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tb7q7kh3pIcKKclSVkanJVZ3bNvT6OyCpKMXetvFSrDGTd+r7uf5UASUhYOaQ8GEuHuDlmPEO59ULI/UqIKc/LIwr9hpAl6gujoZO851VcatHl/PeVlsVGxTAaRwfdbhYVN45DHE3gnlJWFEm76i4XsalS+ipp46t132BZGjxXN+CJaoS+93qZiVCu0TD3GIl/vjo/1ivEJKFP9t29uRzTNNpzsc5UhY3Vk+rmXcMV"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6210328458680450665",
+   "name": "like_video",
+   "content": "♥ Liked [v2090a].\n⏱ 8:46 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_14413954487919647013",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3teE39SfGASTx+VgotB+mc/Pw8/XoxploVJuO6sDOtLoKJqjDsXjz8kHcQyB8D9iVdZ12Gj6Rwz6QjKXiuOpYUtXrbtsMZry799UZENq+vFyqvmC5+WiL6fTRslGnYOG2QYsH3Avkd59fqOJ9zbdTFVupzfFDOFbxQT2CSaHL5CdP1ON936JRY0miJ5S4LTQBjnxIbcfxzdrbmcEWdNj0TIagVMCUWklNpVG828Yezn"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14413954487919647013",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vc5e8e] \"This thought experiment will BREAK your brain 🤯\" — @thinkdeep · 0:16 · 70.1K views · 3.2K likes · #psychology #deepthoughts\n2. [v8e528] \"How to check your tire pressure properly\" — @roadtrip.rides · 1:08 · 57.8K views · 2.1K likes · #car #ev\n3. [va34b3] \"The 4 chords behind hundreds of hit songs\" — @danceline · 0:13 · 5.7M views · 115.4K likes · #music #producer\n4. [v308f4] \"The ending of this series made fans FURIOUS 😡\" — @plotholes · 0:35 · 6.8M views · 168K likes · #series #tv\n5. [v54132] \"Compound interest explained in 60 seconds\" — @moneymoves · 0:47 · 5.8M views · 352.8K likes · #stocks #crypto\n⏱ 8:31 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_14398006208815752261",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"va34b3\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vSKQrGguFvFZfOenLVkB3SKGAT2BppmXZWxQxtOZH3AHl4g8cpkNoexmlRrXijLaeQwTD9jN5T1hgikFGrtLKlYrLjcVoAWUKEso2+zxeRmyLBae8tTq0TxH4P1pw2DqmW50dSq00SmvXld337fnLtc0IJkTpDsgdVL6hukiDpYBiUM+twxpqRUs82vH8eIal69LAE/3GnJN8a8bQtwFT9L+p9r9pfraVf8bkOdaWU"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14398006208815752261",
+   "name": "watch_video",
+   "content": "▶ You watched \"The 4 chords behind hundreds of hit songs\" by @danceline (0:13).\nA guitarist plays the same progression under many different melodies.\n5.7M views · 115.4K likes · 4.8K comments\n⏱ 8:18 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15247395063175402539",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3v9xEhD7rxcd7+Li1x5omUmTIeMEyx17Dw37/xX4SNaCZ16F7k/0zfPMoBZ5zUS9ex5HDfX9pRb0RUQkQeYq1F7ZIMKuQXtsqSHH+qy/ZlJMpLlAYb4WIhEdD1U45a581XgG4JkmbjRvpZL/VzQeqxY2h1gbGj+BrC2XSXCTwDr/T5Z7KFUqjkLDydYS++raRBWPVjZ5XTMwk+sqlIexTjOb9g0ed4ICN6YsWJsdBU+"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15247395063175402539",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v73c9e] \"This A-list couple's breakup just got MESSY 😳☕\" — @spillthetea · 0:23 · 52.8K views · 3.4K likes · #drama #hollywood\n2. [vffb32] \"He scored from HALF COURT with 0.2 seconds left 😱🏀\" — @courtside.cuts · 0:43 · 3.5K views · 150 likes · #football #cricket\n3. [v5c37f] \"Best friends since kindergarten graduate together 🎓\" — @datingdiaries · 0:39 · 64.9K views · 5K likes · #couples #relationships\n4. [v44ca4] \"Robots are taking over THIS job by next year (it's not who you think)\" — @robot.digest · 0:32 · 24.7K views · 1.7K likes · #futuretech #artificialintelligence\n5. [vd2f91] \"Cozy one-pot soup for a cold night\" — @streetfood.diaries · 1:08 · 2.6M views · 73.2K likes · #foodie #cooking\n⏱ 8:03 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9156310331005465679",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vd2f91\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3spDkGciveHdn3VCpWKLwspIXe2GILv4gsWiAnK8Pp6iihrZA/ObAUTrStn7jbBEok5lesuBH7DJMV+gLJLoDn2z07OfygczKckcbJhcVsLoqiqTGMOLy/gdPyRQq3y3Dspnins3IkmrhRsJMfLMhrVhR5e+7JEKJbiWAAtEiCDz8BaZ9G036nqsg/dA4Y4cBG22R0dChLILpIa7R2D5aEZ5pDF0U4S+W+nmA7ourVS"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9156310331005465679",
+   "name": "watch_video",
+   "content": "▶ You watched \"Cozy one-pot soup for a cold night\" by @streetfood.diaries (1:08).\nSlow cooking footage with chopping sounds and steam rising from the pot.\n2.6M views · 73.2K likes · 1.1K comments\n⏱ 6:55 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10212194391461706908",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"vd2f91\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3skXKFq6PyuAnHFvlNqD0kxkG270UPnLI9q13Ps8Liy17CawRevChDkPm6bsttIU4EAUASOnsYrBdoZerzh2/b1O/xiBz/nY0sRiyuemI4jL3kPZlG8RgPHAl4FnhPAf7M2a/vx7ud1cy8vWS0NmKAqM0mNpSDjNe8pNu5JiOnN8UJ1gESM0sykSPfw7AW05HdGCePZGOBzNluPGYWDsnv5MZvpTYMLj/6UiJ7lkC4J"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10212194391461706908",
+   "name": "like_video",
+   "content": "♥ Liked [vd2f91].\n⏱ 6:54 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9199891147580331656",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vcsjLjcjyyjklke7Rsx/9JZfAMfOTXer04V7d6YaWo9SzR06khdpu3QPUVXbasDP4HHItYrK3FDb6IB5/PbRUC04NEvDCC1MMssIgxcWpVKIj0kz1bFq+Hbtcw3zNMZrPwegOoaVQn4eQrOU+E8O309yTlkpR2379DD5Bhv8iRDc/m9XtMa/JMcYS1Vi5oYvST9mDncv/5S5ukikRljdksnEm9oCDkyP2xq0Q8E9xF"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9199891147580331656",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 683,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 61.0,
+   "usage": {
+    "prompt_tokens": 788,
+    "completion_tokens": 40,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 73.0,
+   "usage": {
+    "prompt_tokens": 859,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 74.0,
+   "usage": {
+    "prompt_tokens": 914,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 89.0,
+   "usage": {
+    "prompt_tokens": 1213,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 102.0,
+   "usage": {
+    "prompt_tokens": 1315,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 117.0,
+   "usage": {
+    "prompt_tokens": 1638,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 185.0,
+   "usage": {
+    "prompt_tokens": 1744,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 186.0,
+   "usage": {
+    "prompt_tokens": 1797,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

@@ -1,0 +1,919 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_7232721537183226553",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uq05T+IvkwIDVuFW3AkcyW7DUGjHgm42h60BHU4p/eFxcwFR4HmMNXm/y0js87TxPVwhjeut6BIe74UceW6K9GNQ6VuqAMQQJWkkgNTf2yhGsr1bfzqzpOhJhfsUTJYU798+Qd6Th/uMTYMMcL2RFhIy+SkcUAb8odc2R6+cZijmM8+IGnwRY05HhLSRDowEsXo/fS6Cot//x9QbBe0Y2WFYUy+oYuqAxw6u5i1UTe"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_7232721537183226553",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v88baa] \"How video game physics engines work\" — @pixelplays · 1:10 · 870K views · 57.6K likes · #speedrun #gamer\n2. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest · 0:15 · 158.4K views · 8K likes · #nature #peaceful\n3. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth · 0:33 · 6.9M views · 408.3K likes · #productivity #mindset\n4. [v5370a] \"STOP buying these 5 items, they're a total scam 🚫\" — @thriftqueen · 0:13 · 5.9M views · 223.1K likes · #fashion #ootd\n5. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "Watching the physics video looks like a good way to start.",
+   "tool_calls": [
+    {
+     "id": "call_17729896547644020416",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v88baa\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uDa4b3AFsrfxbD5H67bRSLUIHIeh6h/wObB+gSJctPFizAlMRq3fgSmeDzMb3rR3sOOmg8NR1Ea6X9G5WiXUS6rqbMd0mApQhIJL1XNMfAf9xcFzLZ4PAG603hvBQZst2+IrseEbW6Y2GbWTUaB8mT545Ich5rT57JojXPfs5QZfjS0SrBHRtb78mWqJuY1PM9Egozd1Bm57fzQDkleTbptSMKAo31F/AsIZbVpRmT"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_17729896547644020416",
+   "name": "watch_video",
+   "content": "▶ You watched \"How video game physics engines work\" by @pixelplays (1:10).\nA developer explains collision boxes, gravity and frame timing.\n870K views · 57.6K likes · 2.7K comments\n⏱ 8:35 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was interesting! I think I'll give it a like. What should I look at next? I'm feeling like something a bit more relaxing after that, or maybe just seeing what else is in the feed.\n\n1. [v88baa] \"How video game physics engines work\" — @pixelplays\n2. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest\n3. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth\n4. [v5370a] \"STOP buying these 5 items, they're a total scam 🚫\" — @thriftqueen\n5. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries\n\nAny thoughts? Or should I keep scrolling?",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3tXAMD74PuOMFRVPvTBkjQXBLKxGZKjvE7soA8MpdZ0g+VJ8+39G7o7AlNCJ80YBGFYKs6vZxm92noyfBDSnZiJS2ufNXfe0iKpeyFZRXbuvBVIsKM2ZUZioVPDASjwclIJjR6b9OyyskeNaOjY67n83d+FRe7owUi19l+Y7MryZ9EWGlEezBYky/WqlJVbmsH+gLN4Akojgptn5Y9oD4L6cru/iqL3cvhnjWtPAbms"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 8:25 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9024589508286727791",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v88baa\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tolyTg7MZpiWiG7mLTbYnOvXiNf3PvT6BMQwqRY/yP8N2zOyijXSg/u2bgwEEyj2a2J8wXlNQsudgAunMWLMP6gDRrkDIYctm3gQIS943zYeFdxl/a3a3HCNpdnHcCiWYVbjOPbaUuWWjFhtNBWCtKk+hdSHZcYFcBFT7Un/kTjzfPf0MBoczAzVytNSmgUopElgI+R0JTr2jPe+ufZCqLF8rWWuaixvyqogt5j5+g"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9024589508286727791",
+   "name": "like_video",
+   "content": "♥ Liked [v88baa].\n⏱ 8:24 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3634421831829018302",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v4541f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uVtNiNQGOVsE/X0r9uedWVdgbGYrcnBi3CGHt6Wo7mXBwNvZ7l9U/w7RG1w6HA59qpsEFVe4vWmLIv0DG4/o3T8hRjkSF42OpOS2v3GiFHA9/G6JljuegDsMOj43i5wSkGhN6bFcRI41da1P9CjT8TtwqLQ8O13cDpTaOhCuUvI6qt31VJ/v55Mm2tmS9cv73bQweY3HphVgTV5Voi3mZBgjz7sRLoVYv25CPapmxn"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3634421831829018302",
+   "name": "watch_video",
+   "content": "▶ You watched \"10 minutes of rain on a cabin roof 🌧️\" by @quiet.forest (0:15).\nSteady rain sounds on a wooden roof with a view out the window.\n158.4K views · 8K likes · 272 comments\n⏱ 8:09 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was very peaceful. I think I'll scroll to see what else is out there. \n\n⏱ 8:09 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3t8ox/QkEgqZ1Ei3nrVmNySRqJkpH0B7z8GtpWm52w+RHuX2jtut/QWLUoSlxEBfdi8sEIRxTa6HupFTgxcOZUFy2K3lCUbagFd4IdhnUNZRXJ1XP/oubSbZVjs13g94kX2v0vYeDFRSPEWR73S8aTO6mRBuvjKqssgBXXx91LKsw94nzRMiY43+qsdDzThMSG30vNILaWUNPDt8Pnf6lzO6qnIGzdqLPGo3jVnQhVQ"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 7:59 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11403549533354191976",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3uaQDm+DffxTAQ5EiPHhhGVo+xwLlzPAxO8FyfgAZMqoix0xs8Sdyhj7CFTdqXXZQKWGX0TS6lw+i7YnFn5w2sdU/cIHlkndJZkys+cqnoVWRWyWMCfohszWAhS5Lm3mnEikAlXZGE3bWBoJri3bqKzcdop2afF470+ruzym27Rp0OARlM+ts73dI3AvS68NPCpruqqPbc/DJ6AtkgKPKtE3yHHh/BZjB/fl5Ujtmo="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11403549533354191976",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vbed3f] \"Actor did his OWN stunt and nearly got hurt 😱\" — @behindthecut · 0:13 · 8.6K views · 490 likes · #cinema #movies\n2. [v6bd0f] \"How to pack a carry-on for 2 weeks\" — @wander.wide · 0:35 · 1.1M views · 83.9K likes · #wanderlust #travel\n3. [v9c3b4] \"The science behind a perfect free throw arc\" — @gameday.daily · 0:21 · 61.7K views · 2.2K likes · #nba #football\n4. [vc5042] \"What actually happens to your body when you sleep 5 hours\" — @coach.reps · 0:17 · 3.4K views · 268 likes · #gym #wellness\n5. [v6e90f] \"How forensic investigators analyze a crime scene\" — @coldcase.files · 0:22 · 134.5K views · 9.6K likes · #mystery #unsolved\n⏱ 7:44 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That forensic video sounds intriguing! I think I'll check that one out.\n\n⏱ 7:44 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErYBCrMBAVjVB3t+hgmh8eqn2CnZAeyZWohYQB5SJVL3SVSev965T1zYNxqCwvDoQThRlT/rQfwTTePmFw/DLpM993ADKLRnVQ5rcE7dwlVOm2tgKePU4fSg4vopMAvAzly//jRNvimzbXyNr0DLKU6IpmfS1M9pRapbzMikHVydyRdUmpQ/JWPwbw5vp0H2eut43GhVvbg4rC/z4SXy1Wj2PSohJF1v2p2LTGUS+w/JIr/D0p8jmnE="
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 7:34 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10703282473025500002",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v6e90f\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3s23xLvRiAViYCnBTPsLdHSdPj6dsUR9xiUcHCnQnKSgTndV28F5soJrDpRm1G2QW8W6h4lqHKtQdtcxlVfDx+/zNaeBqgcMKZi3j6mCm1jYIQo34ImCHpX2bcfnKhMQaqyOuiD9hX24LO9VuJBiUKQdFCzTosDsrLBk7eMObVUt7u2cbpNt1EvG7nFnRJ6hUr14+ocB6QR3tBjjmFEDbIgs30w1thRNZJ7qog+Pt8="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10703282473025500002",
+   "name": "watch_video",
+   "content": "▶ You watched \"How forensic investigators analyze a crime scene\" by @coldcase.files (0:22).\nA former investigator explains evidence collection and chain of custody.\n134.5K views · 9.6K likes · 463 comments\n⏱ 7:12 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was really fascinating—it’s amazing how much detail goes into preserving evidence. I think I'll follow @coldcase.files to see more. \n\nNow, let's see what else is on the feed before I head out.\n\n⏱ 7:12 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErYBCrMBAVjVB3ueVGHh+1hJMIlTmrZCxrCRQYw8JEsZXlByVZlfmooTtuNkGIaq+Liyea2x4ZqSQ+HUxFUoWsUalHeK+vI4hoTZ02UWoXd96RGiYcVC52qMc5axvhbPVPlZ3x4wObhclmTKQpShg/WVX/xk8Ie2pOd3yKG+v/0AZYKQHYegtp8swtnLaycDpF6/QT4mREqRK/rwtnTx0UFMqvKQ2/0nD7hOl5JTw+X/7E/LkgIdYOc="
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 7:02 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9389491089022610178",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@coldcase.files\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tBZhiNYJX4o23h43aWV8jGeyuyzZyIbkBBEQATtGNthly08s60CD8o6Dt8KKat0h/OTbs2rVPs29Omu7EVmUrEeDOXjowqWEpgCVYSQtPWN28Lk/f0efIIHay744xdQ75JaGCR+3eXhUmw44GoUO0iA43eh5/IVthTf2DmJqwhJW3wyjn3qnJoPc7zKjKuyKuAAvjgEq33QatANQ0HQn/UsDmoQYSIv3Bx8pC4iEY="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9389491089022610178",
+   "name": "follow_creator",
+   "content": "✓ Following @coldcase.files.\n⏱ 7:00 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6906177102593009107",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vm0OPh0P1aZNoIcGBhl2EBD3Eey/E8FqP+uCm0q+P1ic9ZlXfhLHxCdHIpdbwUmt8r0a37Hk84oxItJe/fPydElEpuEiloj4WMvKm8v6o9bMQZP8F0q51I+0BVoKpdRCTC0U4UP5sTyWrzXAZKIfDphNc0RLZblerqSYfNT1/lHWO9O5l5Xn+wvuT5rYO04Ni2NwRsCA+14zmnFpZODieYsouitgUIcOto3YGn9Ko="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6906177102593009107",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vaefaa] \"You are probably living in a simulation (here's the argument) 😳\" — @stoicminute · 1:09 · 9.4K views · 307 likes · #philosophy #stoicism\n2. [v1d7d6] \"Toddler tries to tell her first joke\" — @skitcity · 0:20 · 843.8K views · 54.6K likes · #memes #skit\n3. [vd2f91] \"Cozy one-pot soup for a cold night\" — @streetfood.diaries · 1:08 · 2.6M views · 73.2K likes · #foodie #cooking\n4. [v2dba0] \"What is a neural network? Explained with a simple drawing\" — @robot.digest · 0:26 · 1M views · 63.6K likes · #ai #machinelearning\n5. [v53dbd] \"Why your phone gets slower over time\" — @gadgetlab · 0:55 · 6.7M views · 352K likes · #gadgets #unboxing\n⏱ 6:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That simulation theory video sounds like a fun rabbit hole to go down, and I'm always curious about how things work, so that neural network video is also tempting. I'll watch the simulation one first.\n\n⏱ 6:45 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErYBCrMBAVjVB3tKhH9sJGYEwi9rdS7BMTBwJLAmUSK5SOgQbCkwQDBG1ak+17fG1Y3ImWdMaAK+wZT0hP84x81L2TEDdDl5bP+0gUsemIGhw6LQ9biELf/NhXZYQArL0dPxgySnj3e0QMJ5tV5GZPUhIy3IgTsXJKbJtcCYAEbTRQIaW96893Xnrya/oHVSTgcG48kLRobd+uPJFcIt3KDX50XFX9cSFknx75nfeM8iT9ggU2ThfRs="
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 6:35 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_11056483252487218400",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vaefaa\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vfAFHB2dMCzGdRD7z91tFnmp8/QmcWAnf1SmJj3J89sca0VOevl8QOQFwFVKfh0Zs8EPjY3tMxSXhAl+H6ARdQnjzMm6ckXCNIg/0wOUe3iG8w3+T1hDIZ8Qp0OdlWjc9r9UUGHZZfe9tEpk9YBvFfOGMhUT18dK9r3BmeWiteSKffD8gAGCrTLtVicIco/76U82bS2KTh0rcf+THZ1KgiNk+s39JldPO+1Yd+E/ak"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11056483252487218400",
+   "name": "watch_video",
+   "content": "▶ You watched \"You are probably living in a simulation (here's the argument) 😳\" by @stoicminute (1:09).\nA rapid-fire summary of the simulation argument with glitch effects.\n9.4K views · 307 likes · 14 comments\n⏱ 5:26 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was definitely a lot to think about—and a bit trippy! \n\nI have about 5 minutes left. I think I'll go back to my feed and check out that neural network video now, then maybe see if there's anything else quick before I close the app.\n\n⏱ 5:26 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3sdbU6QmnvUWHr4X6ZU9JQ/t+NezP/Fjp7c7O1cKK2bz/WxNBxO8cDfV/ntc2i5z5l3W18Np8WBcjwWRFzQ+zssTtRMrR/FsZQ89ee0kbeXS/4dkTUHneYZ0iEolTimeS4Nt9ZiYAsdWxeIHNjzv9Tl40CVRi2wmszjggDbISlm5ONhaPXHOnXizmnPE+y8hVrjVQrBD/Wd0hBt+vI56lqa6NnhtbRjhVZfwBzKxWwp"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 5:16 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_241694365287613169",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v2dba0\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tK0X9m5ZKDxjaWLnliYEVZt6PUkTR/+R4gxYyAsy6dp1sa4tV1ZaN/T+ONRQEViyWNS/DrJIyweV9Wk3G/5v6ETvjeEWCn2W45VmnzdJC/lJ2H/Bg2l6aughhyYxkZfEnj8ZB6MbNuv8uwvY+ch68DewgS2AxE1u/3NiZLBvQ55d/Xl3xJGH9HLFtvKfBxkQTCr91iXABGp4Ge9dQHHBLA84UJunVZbGxXzYW+EuRc"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_241694365287613169",
+   "name": "watch_video",
+   "content": "▶ You watched \"What is a neural network? Explained with a simple drawing\" by @robot.digest (0:26).\nA whiteboard sketch of layers, weights and how errors adjust them.\n1M views · 63.6K likes · 916 comments\n⏱ 4:50 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was a surprisingly clear explanation! I like videos that can break down complex topics into simple terms.\n\nI have about 4 minutes and 50 seconds left. I'm going to scroll one more time to see what else is on the feed.\n\n⏱ 4:50 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3sOKhL/75Cax1pZGiTOLnmNyK4S8IbgS4n+3NC2DQ7GwesRB/UH0zSxdBJPogi8TT8B+9Hbh5NaW81s13b9y5WvNWj5Y3g134rPftxvtVlG3jTuqxYPQ+vSNvQlnh/cxba4HbjmpRILoegm7qzpHWB0aSCNzsmmjvEOSffio3Ny3ujtIWLCS+i/X/6unu3EYCfOx8+yW4Cyf3xlTCDNK2wh+AjjCRRDc+n32c7Txj+v"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 4:40 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_2172734999224598271",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vEmIL3ZI6dyVXw4h0ik8tuLCqcEKQ8PR/KxR3iP8FpyLfsNQZ2J0ev62V+dkuCmErzaQvbGBJovKMw3d1747a7U2fDMj5vli/48pLZncwnyLMses7lrrKW9nj3BARJ4KOuNdzaBaambH8j5SlSFa6RJ73PmSfOBs/ZzNirCtrHXHgqcYt98hCXn9xoWyVloHoGzPNsVPEVCfAYbcjTQF5+d9ur6Uqkmx250ZK9pMvt"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2172734999224598271",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v52f39] \"This 19-year-old is a MILLIONAIRE… here's his secret\" — @investwise · 1:26 · 1.1M views · 67.8K likes · #investing #finance\n2. [v7af97] \"A dad and daughter launch a weather balloon to space\" — @labnotes · 1:26 · 326.5K views · 21.6K likes · #universe #space\n3. [v9170c] \"How award show voting really works\" — @starwatch · 0:16 · 1M views · 66.4K likes · #drama #hollywood\n4. [v566f1] \"Rescue kitten falls asleep in a teacup\" — @wildlens · 0:35 · 3.3K views · 199 likes · #pets #animals\n5. [v8e528] \"How to check your tire pressure properly\" — @roadtrip.rides · 1:08 · 57.8K views · 2.1K likes · #car #ev\n⏱ 4:25 left"
+  },
+  {
+   "role": "assistant",
+   "content": "The weather balloon one looks super wholesome. I'll watch that for a bit.\n\n⏱ 4:25 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3uxQrfELzWUNNZh41xpPbNBiAh0jvD5wCdowEgWYt1jNGwdWkhlsu1iKvXpfpZ4gFnhyal9y0yf7NzuvPm9deGISpzxSNFxz2T0+eudKzRK4zm3bPFWhdxKt9Lsj+GeYgrlGWZnZGzKJ5X3LNyixQjF0Dx2SGgQ5jJl8G3odb0nE1ly1t9UwL2bl76RqXNdQ8/gUsNxqsubr7kZOuF4R9yYiwk1uJZl2jbEBRbBrUz/"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 4:15 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_14511881692290906050",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v7af97\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vzBSwAh7yHS+sEaatRNnia9WAaEvUIQTJwI5UU2yUTugFXEl0MAyEDZhb9mneuMjNRxQDKMU1cWaZDz+S5r34o0b8zCoXpO+HgYa7bz9UY7yg1Z0hIT4/zn7QQXGLdlxiF/dTU6fB8kHLvp/uZRCiwnYwTliilHzExJHUVw/A/zIM4Fr4nB6r2Ap27C9e6EHYUW5VljwBKQMb/V2KxBLP56Fm+zYExSwTRNH/gzmSi"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_14511881692290906050",
+   "name": "watch_video",
+   "content": "▶ You watched \"A dad and daughter launch a weather balloon to space\" by @labnotes (1:26).\nA homemade balloon carries a camera to the edge of space, filming the curve of Earth.\n326.5K views · 21.6K likes · 447 comments\n⏱ 2:49 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was such a heartwarming and cool project! It's amazing what they managed to capture on their own.\n\nI still have a couple of minutes. I think I'll scroll once more to see if anything else catches my eye before I head out.\n\n⏱ 2:49 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3u+vEwxu2svWfYw4dIJRlNoGZPSwSzD29w++mXIzEmVs15BUgYPTMxEOmavo6KyQwtv1t52K8r81ggvYuTRGDWEt6jYt6s5vpbLcm4n2J6DUJVHB34WIu+IV+ZSDMUBp6eEL6sGwp3A+c576/XM6v6t6XZhZyflQ48S2yHYvea87nZMtgqAKZKXeEFx2J1kyaBGHU7jeD349HPZ/Ltp5S0z2gRNuif84p/yESlnAmRZ"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 2:39 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3433680212618287931",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tWFZGTRPTdH6sa13resCDV5C1i8IIb4JjVFUJrrkaPYyhoHKkP0zZe9IATuhP0LkTiYobWK9GUq1dOFu4DNJ5art7IHu/BmSY4wWvzP2aMNcHKw0L1MnaG1isQANPSByDw4usVmtKJSpJKIKH3JF1x2/q+TQdTvOk6XSXiCIm0+1NJLxZAipreJdsDUcUrLvx6TIBf32eDcuNA7HPTrcgVFUY6EVX5vrK2qG9k8MK1"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3433680212618287931",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v2090a] \"Making a clay mug from start to finish ☕\" — @makerspace · 0:46 · 63.6K views · 2.7K likes · #handmade #art\n2. [v7da4e] \"What daily life looked like in a medieval village\" — @archive.tales · 1:24 · 168.2K views · 12.2K likes · #historical #archaeology\n3. [va34b3] \"The 4 chords behind hundreds of hit songs\" — @danceline · 0:13 · 5.7M views · 115.4K likes · #music #producer\n4. [v2bf3f] \"Town comes together to rebuild a flooded library 📚\" — @newsin60 · 0:24 · 6.6M views · 407K likes · #debate #breaking\n5. [v64c72] \"Beginner woodworking: 3 joints you should know\" — @paintpour · 0:17 · 10K views · 252 likes · #handmade #crafts\n⏱ 2:24 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That medieval village video sounds interesting! I think I'll finish my session with that. After that, I'll close the app.\n\n⏱ 2:24 left.",
+   "extra_content": {
+    "google": {
+     "thought_signature": "ErcBCrQBAVjVB3tMCbMho2HTkmH1Z5rhgYKJdKj0VNdi9Z8ordlpZPDaH0M1eiFC95QdF596NnmnabYx0mvE5IZWW9TRPeWOEp1tMlIutqeDtbMo9fz3sPBkan81vPCYLBPeYFBjEUm9WEf4eikorf/pqSvSR/oUhsIN0xADF99dqC+qGglxr2JZJ1E85pfSCWhODmY1W2bPrr9HciUCzGa/8dshupbBZM4IVNyjszfJGCep3tilllb9"
+    }
+   }
+  },
+  {
+   "role": "user",
+   "content": "(The app is still open. 2:14 left.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15037827365059232927",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v7da4e\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tqZ7PCSAc6Jy/PEKXL1jDH5HOAXXd6Mj4Bdp1X6VAgK3GyG2cC4ZaVwIS1/uYSFS9yXvzrPc1q7sS1hRDldsl9BNvUPs4u6JKK4fuAgJcxeqODSHr5j+GC0Ap2u2373nlbRCRZRKmfkRReWJslosl3oFmpu9n6hMqEgJdPBqLx7xm8uymxiO6wh51N6rjSNdTIGhGQtasbI4d7BiqtipzyEAb2zLzNjrVPvm3+ZxXb"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15037827365059232927",
+   "name": "watch_video",
+   "content": "▶ You watched \"What daily life looked like in a medieval village\" by @archive.tales (1:24).\nIllustrations of farming, food and housing in the Middle Ages.\n168.2K views · 12.2K likes · 301 comments\n⏱ 0:50 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was a nice way to wrap things up—it's always fun to get a glimpse into how people lived back then. I've got a bit of time left, but I think I'm satisfied with my scrolling session. Time to head out!\n\n⏱ 0:50 left.",
+   "tool_calls": [
+    {
+     "id": "call_15888843455245228764",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3tatRE5GqMKDdJdjl94kA+YqepGbYOZueb7xoTrXUAllceD+D5X9KnhvV/rTM/UpnCCbKTJE8V7mnrKELUWmwoho2qdj/BF/ncgJbscKQQCP8lS3XqahNi2cRhYP2LRb3jlDloNE/j0F8q4PQOx0sg3R4/xsT7zolvG3hRhrmuQq+fCvfc/8O6AWqUyfEzjacluf/XoXCfBi+WbFATDo4B2LIDZffx9pq+LqI0vM2WV"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15888843455245228764",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 34,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "Watching the physics video looks like a good way to start.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 85.0,
+   "usage": {
+    "prompt_tokens": 798,
+    "completion_tokens": 196,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was interesting! I think I'll give it a like. What should I look at next? I'm feeling like something a bit more relaxing after that, or maybe just seeing what else is in the feed.\n\n1. [v88baa] \"How video game physics engines work\" — @pixelplays\n2. [v4541f] \"10 minutes of rain on a cabin roof 🌧️\" — @quiet.forest\n3. [v9a97d] \"Why willpower is overrated (and what to rely on instead)\" — @gentle.growth\n4. [v5370a] \"STOP buying these 5 items, they're a total scam 🚫\" — @thriftqueen\n5. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries\n\nAny thoughts? Or should I keep scrolling?",
+   "n_calls": 0
+  },
+  {
+   "step": 4,
+   "t": 95.0,
+   "usage": {
+    "prompt_tokens": 1010,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 96.0,
+   "usage": {
+    "prompt_tokens": 1061,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 111.0,
+   "usage": {
+    "prompt_tokens": 1167,
+    "completion_tokens": 29,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was very peaceful. I think I'll scroll to see what else is out there. \n\n⏱ 8:09 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 7,
+   "t": 121.0,
+   "usage": {
+    "prompt_tokens": 1212,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 136.0,
+   "usage": {
+    "prompt_tokens": 1515,
+    "completion_tokens": 25,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That forensic video sounds intriguing! I think I'll check that one out.\n\n⏱ 7:44 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 9,
+   "t": 146.0,
+   "usage": {
+    "prompt_tokens": 1556,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 168.0,
+   "usage": {
+    "prompt_tokens": 1657,
+    "completion_tokens": 60,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was really fascinating—it’s amazing how much detail goes into preserving evidence. I think I'll follow @coldcase.files to see more. \n\nNow, let's see what else is on the feed before I head out.\n\n⏱ 7:12 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 11,
+   "t": 178.0,
+   "usage": {
+    "prompt_tokens": 1733,
+    "completion_tokens": 20,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 180.0,
+   "usage": {
+    "prompt_tokens": 1782,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 195.0,
+   "usage": {
+    "prompt_tokens": 2088,
+    "completion_tokens": 52,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That simulation theory video sounds like a fun rabbit hole to go down, and I'm always curious about how things work, so that neural network video is also tempting. I'll watch the simulation one first.\n\n⏱ 6:45 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 14,
+   "t": 205.0,
+   "usage": {
+    "prompt_tokens": 2156,
+    "completion_tokens": 20,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 15,
+   "t": 274.0,
+   "usage": {
+    "prompt_tokens": 2260,
+    "completion_tokens": 69,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was definitely a lot to think about—and a bit trippy! \n\nI have about 5 minutes left. I think I'll go back to my feed and check out that neural network video now, then maybe see if there's anything else quick before I close the app.\n\n⏱ 5:26 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 16,
+   "t": 284.0,
+   "usage": {
+    "prompt_tokens": 2345,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 17,
+   "t": 310.0,
+   "usage": {
+    "prompt_tokens": 2446,
+    "completion_tokens": 61,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was a surprisingly clear explanation! I like videos that can break down complex topics into simple terms.\n\nI have about 4 minutes and 50 seconds left. I'm going to scroll one more time to see what else is on the feed.\n\n⏱ 4:50 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 18,
+   "t": 320.0,
+   "usage": {
+    "prompt_tokens": 2523,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 19,
+   "t": 335.0,
+   "usage": {
+    "prompt_tokens": 2823,
+    "completion_tokens": 26,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "The weather balloon one looks super wholesome. I'll watch that for a bit.\n\n⏱ 4:25 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 20,
+   "t": 345.0,
+   "usage": {
+    "prompt_tokens": 2865,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 21,
+   "t": 431.0,
+   "usage": {
+    "prompt_tokens": 2974,
+    "completion_tokens": 61,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was such a heartwarming and cool project! It's amazing what they managed to capture on their own.\n\nI still have a couple of minutes. I think I'll scroll once more to see if anything else catches my eye before I head out.\n\n⏱ 2:49 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 22,
+   "t": 441.0,
+   "usage": {
+    "prompt_tokens": 3051,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 23,
+   "t": 456.0,
+   "usage": {
+    "prompt_tokens": 3352,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "stop",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That medieval village video sounds interesting! I think I'll finish my session with that. After that, I'll close the app.\n\n⏱ 2:24 left.",
+   "n_calls": 0
+  },
+  {
+   "step": 24,
+   "t": 466.0,
+   "usage": {
+    "prompt_tokens": 3405,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 25,
+   "t": 550.0,
+   "usage": {
+    "prompt_tokens": 3510,
+    "completion_tokens": 73,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was a nice way to wrap things up—it's always fun to get a glimpse into how people lived back then. I've got a bit of time left, but I think I'm satisfied with my scrolling session. Time to head out!\n\n⏱ 0:50 left.",
+   "n_calls": 1
+  }
+ ]
+}

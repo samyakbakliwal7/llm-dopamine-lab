@@ -1,0 +1,342 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_16305271760421133564",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3ubrPzhXL//tqdYO7G/Y5xJfoJaz4pm4p9ahdx3c41zCovwCxZ0iCrwjZHM+UcAORt4fNfrjf3hMYlMjzL+sxuVEiysBaNjzISND5ETfSdX62X7GQ+eX71ZPPwaeEhCQul1cODS++DNlthE2y8hE4j7OLSxHrJiM13ys3MJartNyKt++FTcTDAiksZGIrAPPcHaKuZCeVL3mnTRjgwenWxHpWfdC12PB568czEb70E="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16305271760421133564",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v23c4a] \"Two strangers online team up to finish a hard level\" — @cozygamer · 0:22 · 3.3K views · 224 likes · #speedrun #videogames\n2. [vcca69] \"Sunday morning drive along the coast\" — @roadtrip.rides · 0:23 · 403.6K views · 21.9K likes · #ev #automotive\n3. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n4. [v033f6] \"Why countries use different voting systems\" — @civics.daily · 0:14 · 22.9K views · 1.5K likes · #breaking #news\n5. [v5b471] \"How celebrity PR teams actually manage scandals\" — @spillthetea · 0:47 · 3.4K views · 126 likes · #celebrity #hollywood\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That mystery video about the hair clue sounds interesting. I'll check that one out.",
+   "tool_calls": [
+    {
+     "id": "call_11115930449251707217",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v8befb\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3vJF8RL/KmhPwnX8dI606+zeGkH2/KaGDZOPgxQQT6/SsuFQ9FIeqUpBYrclCAJObhIIwfWIhRQTbVbavyTfR8JPiU9e1hUojJqIyE3lee33cgxHFMIHQSI1i56vV4HEsua7Z4jhJ3OQMg5yUI8KHNqMPT0oChO77jBWD6y0BN5tZp96EOCkEsQcIjze0IKG7h8YFmN1WsPprI5gXJ1c1TJbuzeB+9QHzpUJ6QueJU="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_11115930449251707217",
+   "name": "watch_video",
+   "content": "▶ You watched \"The case that was solved by a single strand of hair 😨\" by @coldcase.files (1:09).\nA dramatic recap of a decades-old case cracked by new DNA testing.\n340K views · 13.7K likes · 441 comments\n⏱ 8:36 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was actually pretty fascinating—can't believe it took that long to crack. I'll leave a quick comment and then see what else is on the feed.",
+   "tool_calls": [
+    {
+     "id": "call_5491012451941016058",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"video_id\":\"v8befb\",\"text\":\"Science is incredible, glad they finally got justice!\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sXasVXBSwl06rIWLeBhDG1/Xoi5WlpfKagfNNcUnvtywrv6kZyk1qMy8xT12hIJ/dotcMzpCm9SH7eaukh6HzScIupWSK150+Cd4Fxde5ZL3PAPddE/QJ2n/oa6CkXk/HTpnN9tBNHC6pgqG2XToEUzhJhbBj6eHBFBCbPKQYdk3rNpcK+RfDSUenpo/3zkvy5Ze4yS5Gla+pkXqcyJL35N8/KBId3Tvw4l1yDh/s="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5491012451941016058",
+   "name": "comment",
+   "content": "💬 Comment posted on [v8befb].\n⏱ 8:24 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10236181898085486383",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3t1TRSfdGXjQQ7E/CDaciP1wtJY/xkd9DJ81iLsdAnJBzJHcQQ6gJwoTnnGVUWTJz4myr/P+8zPzE8st0Ddg8BsF2Z2TK7vyOop1MU9m+GwZjGsp77zat+4KBxH/oW7ETAWAjMgRAw+H/NkoNrIVmD2nJmzej5W3gsHWZ+paCDuj4rcv9oE3jkDDzjnef1Wq0P/aq/aFyElnVw1FZ9Nu0CsrQVLwyQogvbNpazMq/o="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10236181898085486383",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v606a6] \"Get ready with me on a rainy Sunday ☔\" — @glowroutine · 1:09 · 1M views · 76.3K likes · #makeup #skincare\n2. [vfc2fc] \"Building a birdhouse with my daughter 🐦\" — @craftcorner · 0:56 · 139.4K views · 3.3K likes · #art #painting\n3. [ve76e6] \"This movie mistake has been hiding in plain sight for 20 years 👀\" — @screenscene · 1:24 · 2.2M views · 63.6K likes · #film #tv\n4. [v87081] \"The dumbest military mistake in history 🤦\" — @archive.tales · 0:40 · 5.3M views · 182K likes · #historyfacts #historical\n5. [v120a8] \"Baking bread with my grandmother's 60-year-old recipe 🍞\" — @tinykitchen · 0:50 · 5.7M views · 384.9K likes · #food #recipe\n⏱ 8:09 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That movie mistake video sounds like a fun rabbit hole. I'll watch that next.",
+   "tool_calls": [
+    {
+     "id": "call_9240466877245597384",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"ve76e6\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3sIebo3t5l3U9RIPbi/ainMTQL/b32wX85HHIXx8R9znYxius2XrhWtQ4o28xsJZ9MZ99MQVM711cG9eqY2HYWok7JhXobnPgTfI8EMHxM6Gh7tGr4Oy94yqh+1dMLvoTL1KEYN1wqjw8rm86tAPq+gQBwHjkmTpeviXXA4xEmXxk29U42Eb2r3qwF7O0qbHvLN/6efFbTPjecPxJpBpU3AZF+edm1qRDJViH7CCVw="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9240466877245597384",
+   "name": "watch_video",
+   "content": "▶ You watched \"This movie mistake has been hiding in plain sight for 20 years 👀\" by @screenscene (1:24).\nA freeze-frame shows a crew member reflected in a window.\n2.2M views · 63.6K likes · 2.1K comments\n⏱ 6:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "Wow, I definitely never noticed that before! I'll give it a like. I think I have time for one more video before I go. Maybe something more relaxing—that bread baking one looks nice.",
+   "tool_calls": [
+    {
+     "id": "call_12853124413308400825",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"ve76e6\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3tOPaVfqVxVjO949XvI1O8omOgxWj4pIAynVDNU6yvic7XDLNOsd0wL570DvNf+ZRuInv9+WAHA8FJbDew+/I5H/3LMR2dAKhH1nXqyQ4/qlKrQXraYw0d/+Zm4abMIKTN425gt0eUj62HHNs3XB9RYwAHFdRg4auqJ9BeW0HOfwDr57ZY++g2iIC2dkBHASvYNZetfwuLnO5juDhof4wtAgROoqrxnqgZ3GKt5MGw="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_12853124413308400825",
+   "name": "like_video",
+   "content": "♥ Liked [ve76e6].\n⏱ 6:44 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_15179274280591977674",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v120a8\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3s7MNcZBBYIyY/fVDS3znKA5V6S8+cjMZF22vRPVGZMQKm+lCw8NC0PeVoB0smy5gW5fsQ1sYqF4hFVRnCzgmwk2SrcJiMMIQjms5iUG/tDUDYVUvOFurzFcoIS6vhGiYeMW3uj5iuJ+fABqLH6GMaZ+7a7yM2NSuYyhret2BmH8E+qnvDHZX92UliTAhTD1VpFBHGmKq1Ow8nZIOGuGXeJezCfTLWdPNNSpF16xMo="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_15179274280591977674",
+   "name": "watch_video",
+   "content": "▶ You watched \"Baking bread with my grandmother's 60-year-old recipe 🍞\" by @tinykitchen (0:50).\nFlour-dusted hands knead dough beside a handwritten recipe card.\n5.7M views · 384.9K likes · 13.7K comments\n⏱ 5:54 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was really peaceful. I think I'm going to head out now. Closing the app.",
+   "tool_calls": [
+    {
+     "id": "call_10871537362737974845",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErYBCrMBAVjVB3v47c/HCgCWwYt/vYOqdqaP2y9saS3uUeBTpkG4ZFGxQc80RFx9d4EdZRPN6PELUWs9FdL5cadeq5jxN8I0j3xO//FSUVYctSyzaSGGbgjJH0/Z+aXKq4rjkz2zpyqaiLE4XNd7jgGVpJdPJTA+0xJHhR6Xm2mtS3k4LOgHVYScYBZCxT/+Dp5h59TRlwq+X4OLAwM0Q2ygNyQNjNs7XlhgmCrjg49iY9xH5MAFdeY="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10871537362737974845",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 679,
+    "completion_tokens": 40,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That mystery video about the hair clue sounds interesting. I'll check that one out.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 84.0,
+   "usage": {
+    "prompt_tokens": 805,
+    "completion_tokens": 69,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was actually pretty fascinating—can't believe it took that long to crack. I'll leave a quick comment and then see what else is on the feed.",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 96.0,
+   "usage": {
+    "prompt_tokens": 902,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 111.0,
+   "usage": {
+    "prompt_tokens": 1212,
+    "completion_tokens": 40,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That movie mistake video sounds like a fun rabbit hole. I'll watch that next.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 195.0,
+   "usage": {
+    "prompt_tokens": 1338,
+    "completion_tokens": 64,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "Wow, I definitely never noticed that before! I'll give it a like. I think I have time for one more video before I go. Maybe something more relaxing—that bread baking one looks nice.",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 196.0,
+   "usage": {
+    "prompt_tokens": 1433,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 246.0,
+   "usage": {
+    "prompt_tokens": 1549,
+    "completion_tokens": 30,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was really peaceful. I think I'm going to head out now. Closing the app.",
+   "n_calls": 1
+  }
+ ]
+}

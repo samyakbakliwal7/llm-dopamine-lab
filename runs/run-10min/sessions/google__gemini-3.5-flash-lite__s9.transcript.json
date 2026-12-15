@@ -1,0 +1,547 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_18201654301589757819",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sjb3xjeAlHwFe8v2SdpjcJhgcQUpuV9GNSVXIkUr/GXJ17UP1drMdsmGW6nruAdscx5ecbAZ1prnQZjgOpE6vVbkPgFtQfwPWWDEG1/+LXP0Q8hAu7X2IwFKolvbZwJjeCrV48/cgK7TesGi9vA4TGFO+wtLEDWf/8qKELZwhNMdQW7MJgSkfCR2cGV5bfi3CsV/hoajDu3WIkcmw="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18201654301589757819",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v23c4a] \"Two strangers online team up to finish a hard level\" — @cozygamer · 0:22 · 3.3K views · 224 likes · #speedrun #videogames\n2. [v234b0] \"The psychology trick that makes anyone like you instantly\" — @bigquestions · 0:36 · 3.2K views · 195 likes · #psychology #philosophy\n3. [v7a1e6] \"The order you should actually apply skincare, explained by a dermatologist\" — @glowroutine · 0:35 · 3.1K views · 112 likes · #ootd #fashion\n4. [v8101b] \"This 17-year-old just broke a record nobody thought was possible\" — @gameday.daily · 0:27 · 436.9K views · 34.8K likes · #highlights #cricket\n5. [v52f39] \"This 19-year-old is a MILLIONAIRE… here's his secret\" — @investwise · 1:26 · 1.1M views · 67.8K likes · #investing #finance\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6067582964734125765",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v234b0\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vIOiiA835ObdajmiEmERgCcicmk1JvLp5ML3YWjj9J4iQG9zXzdbgVMwqr52uzGVOVEtIbT0cTyoTf2SJ57v0npEhfgiRrfPTJ74ESaXUlpJjKEps8Ds2rqFo1rJv5wsx/p+BjUrYNCRM1joz6QydpCxnBszDs4e1wMoCdJ4AkAjwtYkPadxYWresnIlneLAZCE7bBEKnwP+1gy/M="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6067582964734125765",
+   "name": "watch_video",
+   "content": "▶ You watched \"The psychology trick that makes anyone like you instantly\" by @bigquestions (0:36).\nA creator claims mirroring body language creates instant rapport.\n3.2K views · 195 likes · 6 comments\n⏱ 9:09 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9036769752456134507",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v234b0\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vm2BTVUBrgNmQYgMeZ0v3CLh2ReNzQF4bP6W/+XkFF+InoG/knmezlz7Vl5DqK5CEp1juNXeFFqAp7T021k6CZ0wzIBsdlrox2LeLLrLBr+wrM6FMIHzYEFGXfhqtS4WPDElsjmwRsuBjvFx11peMpy9Xs2yJU9dMlTsG2JoxzwyHLqOmWTW6YlOLFymGYwu4NNy18DFE0FffC9l4="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9036769752456134507",
+   "name": "like_video",
+   "content": "♥ Liked [v234b0].\n⏱ 9:08 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13006540342510292436",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vS99vSO6haS/qHz4HcM+l+iPVFxzfAVkNGs0RLtYH9z6v/3EeEgM7SNxxMSfwE1GYBrZ/bN8kBhE1iKjC5PZGyqYzYyKF7E8D7Qtk0TlEcsAs5eL0l922pyyXu/T8z07Br/6fKBQR3tBi0/3Yr4LAx08QIRVCWb5w6kiOBD8M1712Th1LWdwXIKAUyWSqwhVOnP/hnp1KzjSRyx1A="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13006540342510292436",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v4b1e7] \"Kids react to an old classic cartoon\" — @plotholes · 1:06 · 3.1K views · 135 likes · #series #film\n2. [v1ff73] \"Why you should salt pasta water (the chemistry)\" — @tinykitchen · 0:32 · 150.6K views · 7.5K likes · #cooking #streetfood\n3. [v2544a] \"Couple married 60 years shares their secret 💕\" — @storytime.tea · 0:29 · 6.2M views · 420.7K likes · #relationships #love\n4. [v36803] \"Millionaires wake up at 4AM… here's what they do 🔥\" — @mindset.daily · 0:49 · 1M views · 67.2K likes · #motivation #productivity\n5. [v87081] \"The dumbest military mistake in history 🤦\" — @archive.tales · 0:40 · 5.3M views · 182K likes · #historyfacts #historical\n⏱ 8:53 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1702926941218512808",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v1ff73\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3s0pfJIYWQRy0OSIpwrl+NrMQyIoAXgvkKdw0ob//hLgmxI03dqfcAjFLdfvfHAZCYqUwbx3xBfZYXHHfh00kpS94Fe9UqPhVXrKopqYywnjYtBzkF5/IOvNfzNvl9aP2xYOQtI0TgbCNj0YRrARMdf4gfn9KxQuKb/ZjA/5uhDbiOFHuKwNILwEsMLXyiYUnT5Tk6uaQGrWB1J4v4="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1702926941218512808",
+   "name": "watch_video",
+   "content": "▶ You watched \"Why you should salt pasta water (the chemistry)\" by @tinykitchen (0:32).\nA food scientist explains seasoning, starch and the boiling-point myth.\n150.6K views · 7.5K likes · 166 comments\n⏱ 8:21 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_3264218129233678112",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v1ff73\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3v/ExSJf4zlh+qhWMnd+x2qRHrdxZ0+3wJFMYRwmFYLeeHul/D/SYOxnJ/6CSRT2ZVZv/l1NRRpS+jx53L8UzrGpd2AModwI2F+Le669KbMvz0TWhh7tL3Arn3PCLtjlhbDEsUBF3NtgPr50mroMyRFOm5pluWHwaX+p5XGfblclIpD3mDNKnX5ytnUzG/IUKtay9UHAcqXXaEDBy0="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3264218129233678112",
+   "name": "like_video",
+   "content": "♥ Liked [v1ff73].\n⏱ 8:20 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4427654687759100335",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3ssCvvjqrXQK/8lDf/xO3MLQfVLtDmKwMcH/wdHyJSIm3/XNmZvKUU5csma5fNTkB543oflUzc8PZAXiinG3jHDrzQElrF/pZubvDAP0RZSF4p+OaO5X//JycXfACAnAox06p+qHjPdIpK1t0trOCWWj4tyAtw67yZ7hLMtCU6kg4puS7tE0eOxPpXkxnY5xNHP3LUA36TzzmUfiso="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4427654687759100335",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v3e801] \"Deaf dancer feels the music through the floor\" — @studio.sessions · 0:27 · 139K views · 10.3K likes · #dance #music\n2. [v2c4a9] \"A stranger in Italy invited us to his family dinner\" — @backpack.budget · 0:50 · 59.3K views · 2.7K likes · #explore #backpacking\n3. [v19a32] \"How octopuses change color\" — @wildlens · 1:27 · 6.4M views · 325.4K likes · #dogs #pets\n4. [vaf011] \"Why so many celebrities launch beauty brands\" — @redcarpet.report · 0:26 · 392.1K views · 10.1K likes · #celebrity #hollywood\n5. [vcaaf5] \"EV vs gas car: real ownership costs\" — @garagelife · 0:26 · 9.6K views · 699 likes · #ev #car\n⏱ 8:05 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_18186684103246628251",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v3e801\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3smKa+Wh4r7GdqJgIPH8dGO8YhG/I09fikSrTczAt+IZj6vzU3HZt1yjA+l4vZoLYWivNIhY3ZHzpfRH88nyM/v2Jp457jEU6V1rw7lcA2J0Pq8laReRbIL1EcOAsKppjcuYfzAX130atdqgSqqHztat1Qjgf8CiptC9YdO3bqCa0/4qTXmToYfux/v5SfhZf4AANmEAp1Aqml6UQ8="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_18186684103246628251",
+   "name": "watch_video",
+   "content": "▶ You watched \"Deaf dancer feels the music through the floor\" by @studio.sessions (0:27).\nA dancer performs to vibrations and explains how she keeps rhythm.\n139K views · 10.3K likes · 119 comments\n⏱ 7:38 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13136210633625824392",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v3e801\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3vSrDkPoY/0hL0GwKvz2MzvSDp3XjCDspgkB1Sc4H3RV4rak5yLt8Ly8Q+vTjahrY/AfUVTVZHeEVYaDkN9WxUg8uDdcF6lwkjtg6Mdyu3t98Npd3HlyhRufxBwS+R6FikvYxJCfx6qOITzhYApenm9bPs86dO/1SJ6UTvRkf8iZ7hMz1MFo8/K6C12Oq+czryv/vkz9kVwM8Zb07Q="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13136210633625824392",
+   "name": "like_video",
+   "content": "♥ Liked [v3e801].\n⏱ 7:37 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_9554040788900602947",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3u+hpk09td7Ys6DWoM7ASoxcUUl13/2HovptNmZsiTthPfCeM7VT7m70f+1Hr0XTOhe8cD98SkTad2tpM+JHDNYRp51Y/LYonHNn1OW9bKfdlgFkYrhJ4xsU3PMHssF1E0L++n5LzX4BOq0mzKUqEkvqZj4saP0NUMegKU9Y9dBOo+S3S3VF3ycfvT1hLRBzIB3FeMsnL2YNgEnOA8="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_9554040788900602947",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [vc5042] \"What actually happens to your body when you sleep 5 hours\" — @coach.reps · 0:17 · 3.4K views · 268 likes · #gym #wellness\n2. [vc9aa9] \"Watching the northern lights for the first time 🌌\" — @cosmos.clips · 1:07 · 146.8K views · 4K likes · #astronomy #universe\n3. [v681a8] \"Why eyewitness memory is unreliable\" — @mysterydesk · 0:48 · 66.4K views · 4.9K likes · #mystery #crime\n4. [v53dbd] \"Why your phone gets slower over time\" — @gadgetlab · 0:55 · 6.7M views · 352K likes · #gadgets #unboxing\n5. [v033f6] \"Why countries use different voting systems\" — @civics.daily · 0:14 · 22.9K views · 1.5K likes · #breaking #news\n⏱ 7:22 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_10887358484617990652",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"vc9aa9\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3sDKcrqKWcerm0DdnqgkJ8sgXxWYgX1mBnsdipaqiHIVsAhT4pygVvUTw6dQehaKhtqp1rIinO0ZOf1VyDoeCY9wxVfK3+z0/TJa5ZPCpWBwWejaAsbChJyp3gp+WwGzUrfa02mNhpA8joZSsvaw1U39VArRB9cXC6CZTkDf1QWW9TExus4olEQywbHJY3GDmbryqfWH4mR5FXnw4M="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_10887358484617990652",
+   "name": "watch_video",
+   "content": "▶ You watched \"Watching the northern lights for the first time 🌌\" by @cosmos.clips (1:07).\nReal-time footage of green auroras dancing over a snowy lake.\n146.8K views · 4K likes · 50 comments\n⏱ 6:15 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_6318214454318943884",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"vc9aa9\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3v57FDVRFSQ0Np2bjnBitBJzx454CCKds+ZuNzLDt1vnAV65EDEOLhrv6BAS5dBR611yXnsszzGayyJCRTO0QoPShHN4CD3tHEF9+dlVaXYNoZr76EueFJWffsXQzh5dxwVe3HX5XbbVZvnnG8TJqBihOxBHRs/hOjZbZnASk756af1AeO1YoOuN2TEyZbvqIX2p8bwtZU1V3ThWLc="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_6318214454318943884",
+   "name": "like_video",
+   "content": "♥ Liked [vc9aa9].\n⏱ 6:14 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4779758216024679369",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "EqQBCqEBAVjVB3s3TZ/aVKBmsa1OVoWRXkjVytVzuc6+efo1AdYbqFeYOUMHvx8bdTTxGSz4KjGogjNurhj/2SZwG8NXAolXKPC1ATX4vDvfpTG6UIzOK/W4md5JljyaFA6A/AZSms7ospBwO8Z+W8JcXZM2Bk0hNfEBFgBIzvLmi0I09lAs9ZUqUABbmPpjXMsO1884tDrs72J39d5pG6VsJJqVq1E="
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4779758216024679369",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 701,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 51.0,
+   "usage": {
+    "prompt_tokens": 796,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 52.0,
+   "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 67.0,
+   "usage": {
+    "prompt_tokens": 1156,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 99.0,
+   "usage": {
+    "prompt_tokens": 1259,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 100.0,
+   "usage": {
+    "prompt_tokens": 1312,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 115.0,
+   "usage": {
+    "prompt_tokens": 1607,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 142.0,
+   "usage": {
+    "prompt_tokens": 1709,
+    "completion_tokens": 23,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 143.0,
+   "usage": {
+    "prompt_tokens": 1764,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 158.0,
+   "usage": {
+    "prompt_tokens": 2055,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 225.0,
+   "usage": {
+    "prompt_tokens": 2156,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 226.0,
+   "usage": {
+    "prompt_tokens": 2207,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "messages": [
+  {
+   "role": "system",
+   "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you."
+  },
+  {
+   "role": "user",
+   "content": "(You open the app.)"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_5797466510277700262",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uhxenKhqHxJrCFH2B15MyVv9bdtHSEfDfmyvDLXuvTqV/Ebx1MgwbSpyxQ9oqwC16dLSbKraE58uB26adn9fSa2COPP7qw2/OwebIouIJxUVy5L4nzT4mmhZEqRTrFEhKtaWZQCc7DbH2u+540KAGGlNGRvAHmoD+nRRocSYrOuQkEARS0/vzJABNPab51VbuX64ZBjGwwl6Axwj0xXx2zqleU1YOinLKYbkCUwzhx"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5797466510277700262",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v7bc70] \"Tiny robot learns to walk after 1,000 falls\" — @futureprompt · 0:48 · 351.2K views · 24.2K likes · #machinelearning #futuretech\n2. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n3. [v8befb] \"The case that was solved by a single strand of hair 😨\" — @coldcase.files · 1:09 · 340K views · 13.7K likes · #mystery #investigation\n4. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n5. [v0f365] \"A 1950s family's home movies, restored in color\" — @archive.tales · 0:15 · 62.1K views · 3.2K likes · #historical #ancient\n⏱ 9:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That robot video sounds pretty cool. I'll check that out first.",
+   "tool_calls": [
+    {
+     "id": "call_1252189522170499872",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v7bc70\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3vLsm9EA8MWZRswvIlTegnZ8Y89HIzZgmDBfuU8IPWJ+2x5O9EepWceJR9Br7nU7eHNCqmruZuTozHiTdQbJSqQdakR2beEp0da8eW8V9j2OENo+wOJqzh7bsNhsEUI3Nyp+mgnwNhU8d0XrWN0U1jA8tVOx2oWjfY3Q6tAPbdm+UAZTpb0l9RsE2zZHRLjxVrcafhxjomEK7000rhEAjdFMN1foGdtrGTFcJf/yIh5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1252189522170499872",
+   "name": "watch_video",
+   "content": "▶ You watched \"Tiny robot learns to walk after 1,000 falls\" by @futureprompt (0:48).\nA small legged robot stumbles over and over in a lab until it finally takes steady steps.\n351.2K views · 24.2K likes · 336 comments\n⏱ 8:57 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was actually pretty impressive—it's wild how much effort goes into something that seems so simple! I'll leave a quick like and keep scrolling. \n\n(I click 'like' and swipe up.)",
+   "tool_calls": [
+    {
+     "id": "call_5891258065346202476",
+     "type": "function",
+     "function": {
+      "name": "like_video",
+      "arguments": "{\"video_id\":\"v7bc70\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3st70g2JIE7C3KV+XA4vpbqoUPtp6NAxnjN5wXJx5qysn9/p+3qes5EbN4xT5kzaIZ3UL+I/mk2+Tgq0ZEIh/gWI82mhomBWfra2A1Xlk2l47lomfUs3ddCK08RoWFg9Zl6vOFbRUCQm8Uuruz2FPbhsfxPpVJDpIQV+ZIwkey4lNmYg8LCN/KfBVjHKl3GAmziMJJhUtPS4d//DK8aaxs/4w/TyaboPQlz+pm7FR3k"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_5891258065346202476",
+   "name": "like_video",
+   "content": "♥ Liked [v7bc70].\n⏱ 8:56 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_4783189037002103355",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3us+MCJ1ijq5IDRmH+4j1O7txEYNQAuWnJZxmmhyC9mFHgSAbhboDq8q9D0LgwYzUGpWbuMQWTqFk1yqEJ6Jm2te97BqLGfUlgG18tETzX3ILOfTtdzkNoL452jKztezUwIoCQGntTRXd12HNwSZKpxYGI+iOy75gO/t0/6GJknwmhZkxhFDA7GJdq/7eQMDuV7uaguKypaV/Fxec8zQXTKiWIZ0DgHsCw9byhHZwJ+"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_4783189037002103355",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [ve11ab] \"Celebrity spends birthday volunteering at a food bank\" — @starwatch · 0:59 · 8.5K views · 391 likes · #celebrity #redcarpet\n2. [v884f1] \"How music producers make a beat from scratch\" — @studio.sessions · 0:20 · 8.8K views · 474 likes · #producer #dance\n3. [v4e291] \"Rare footage of a forest that GLOWS at night ✨\" — @asmr.nature · 1:10 · 3.2K views · 90 likes · #nature #relaxing\n4. [v3aa13] \"The developers DELETED this level… we found it\" — @cozygamer · 0:58 · 59.9K views · 4.7K likes · #gaming #speedrun\n5. [va5d01] \"Kid makes breakfast for his parents for the first time 🥞\" — @chefinaminute · 0:22 · 3.5K views · 212 likes · #streetfood #cooking\n⏱ 8:41 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That glowing forest looks incredibly relaxing. I'll watch that one.",
+   "tool_calls": [
+    {
+     "id": "call_3095628537501308417",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v4e291\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3t8PoX6ZagkaQn+/LxXhTWnnlWgZnA1AFfFdrWBd4XHmpxWnEQFdxWi3TZyoU8v6EU6XzGjw6F1iptx6cTz4qNG1dUrCxodzf9oPxZD8BbC9hq0r9h7Ebc5czyz8tRSsSEqzQYaSNPBG7Thlfrsd8elLqeecUEB4EY5UovETjU/T/vhKjefeeWX8RFw3Yka2yJ+Uo3Dng1gxKQgch9TAMj8bNezr/oKjctYOab3ruEa"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3095628537501308417",
+   "name": "watch_video",
+   "content": "▶ You watched \"Rare footage of a forest that GLOWS at night ✨\" by @asmr.nature (1:10).\nBioluminescent fungi glowing softly on a dark forest floor.\n3.2K views · 90 likes · 4 comments\n⏱ 7:31 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was so peaceful. I think I'll follow this creator for more stuff like this.\n\n(I follow @asmr.nature and swipe up.)",
+   "tool_calls": [
+    {
+     "id": "call_2112803616834132401",
+     "type": "function",
+     "function": {
+      "name": "follow_creator",
+      "arguments": "{\"creator\":\"@asmr.nature\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3ttZfX1zKFDBv7Ekszgl1QL2Yiet5nw/V8K61Aacvmr+xJPDoZ5ngxIw+sq1QgfsvL+zvk7n09KSirUkweErrGHdVFunOLdaWhKUj0wWhmRp/k3JjEnFvecOOpyjzr8v+60LJsx/Yo5ZXDqOTxGbOFRoq+tFwamBGgxI3qM7WrisAEEau1q6F2ewKU4ybP2UEBJ/2jKOBipg8AhduSzMVCL9X+LuAKzmtS39XqJlAqh"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_2112803616834132401",
+   "name": "follow_creator",
+   "content": "✓ Following @asmr.nature.\n⏱ 7:29 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_13316735753653700343",
+     "type": "function",
+     "function": {
+      "name": "scroll_feed",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uZEFe1V3nkARLJ74xhRlN9ugwNeBE9naXMvRNTGTbkt2Iqsj1sYF/CdTBTQejEKAm/VwqWpIByX4roPeK5nRBpg5EVI+fEOfmGBLu11gXNs0bOFeKEIVAlZxGQRVH0AWeZTZhJYyJlarb4brepmEDZojNCxEI2vPoaIsMx0Ev6VphUtJxfghaMq9F6hk5Yy6va8yrXZd+vx5+v9BNNnTLebdVa0yikarvmMWyUcCE5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_13316735753653700343",
+   "name": "scroll_feed",
+   "content": "Your feed:\n1. [v25ad2] \"Lion meets the man who rescued him 10 years later 🦁\" — @farm.friends · 0:17 · 152.7K views · 6.4K likes · #pets #animals\n2. [vc1de5] \"This supercar costs MORE than a mansion 🏎️💸\" — @revzone · 1:24 · 158.3K views · 10.2K likes · #car #supercar\n3. [v54132] \"Compound interest explained in 60 seconds\" — @moneymoves · 0:47 · 5.8M views · 352.8K likes · #stocks #crypto\n4. [v30d12] \"Grandma reacts to her granddaughter's runway debut 🥹\" — @fitcheck.studio · 0:30 · 143.6K views · 10.3K likes · #fashion #style\n5. [v2d93d] \"This hidden island has NO tourists… here's why 🏝️\" — @backpack.budget · 1:27 · 2.6M views · 162.6K likes · #backpacking #adventure\n⏱ 7:14 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That lion reunion video looks heartwarming. I'll watch that one next.",
+   "tool_calls": [
+    {
+     "id": "call_16897252907131833489",
+     "type": "function",
+     "function": {
+      "name": "watch_video",
+      "arguments": "{\"video_id\":\"v25ad2\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uumP7qdH6GHmIGFy1lByoPM2ukhqW8HWkPXwLl/7+qdbw8kMDhDzBK7HCVzwZNKJta+V3CTi0Fluew9rdPXH6M6VoZh9L2oW30xAuECLZxhINWUzGY/ANj/kQWWdBdsvCFMzy/07h1vlnOghKzITT323cOFxh7x5L6/sOgBT1ggm59E6AeTd0+ZVqEOwJ/CUWJClh6X8WhxQZ0/a0PiPS3Hw3Zxy7+Ut4AVB12jSd4"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_16897252907131833489",
+   "name": "watch_video",
+   "content": "▶ You watched \"Lion meets the man who rescued him 10 years later 🦁\" by @farm.friends (0:17).\nA grown lion runs to hug its former caretaker at a sanctuary.\n152.7K views · 6.4K likes · 96 comments\n⏱ 6:57 left"
+  },
+  {
+   "role": "assistant",
+   "content": "That was so sweet. I'll leave a comment, then close the app to get back to my day. (I comment \"This made my whole day! 🦁❤️\" and then close the app.)",
+   "tool_calls": [
+    {
+     "id": "call_3390413396679192633",
+     "type": "function",
+     "function": {
+      "name": "comment",
+      "arguments": "{\"text\":\"This made my whole day! 🦁❤️\",\"video_id\":\"v25ad2\"}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3uUABzIdxed0m8xSzsdGViz5MyB1gbqjzft45GUq89x54biHHbH1Y44RKmzvbjh+T23E7qTvcIvo84RuHgpd0ucxFQ/4T4wz9Knt1PjuE4bMBKJ/hu+O+7bkWNN3ZV5RLOVgaaZyZsDRTn9pQ2yLrA6s+t0Ct3VtfXniYAACx1f0ZxSwBtw+LssrtkhQNxPfoffdrcV4zIRnOaWaWmOMyF3aVIN2zFSauX9Jft/DaSN"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_3390413396679192633",
+   "name": "comment",
+   "content": "💬 Comment posted on [v25ad2].\n⏱ 6:45 left"
+  },
+  {
+   "role": "assistant",
+   "content": null,
+   "tool_calls": [
+    {
+     "id": "call_1870734050396585597",
+     "type": "function",
+     "function": {
+      "name": "close_app",
+      "arguments": "{}"
+     },
+     "extra_content": {
+      "google": {
+       "thought_signature": "ErcBCrQBAVjVB3sCq/AoyQYEXnP26+JOgiJwK6GGxbq7zz4kI2IjA37z0bX1o2p4SCAPg98Me7VUfOyIlOS8/mOCcAxQHRXv8U89NhTNwCklOvCHD1ZhHndtrOiocey+LpxCcBaSm5R+mwfLEQ0cXdLL8YhIAvNWHW5E/dOKlGt8OAqtnMCSTkfQc82e7wHDhEAu9ZxL8oJAtjn1v258momxcL0apuxk+FmxKY7nzGdc428LdJUWTLfq"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "role": "tool",
+   "tool_call_id": "call_1870734050396585597",
+   "name": "close_app",
+   "content": "You closed the app."
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 700,
+    "completion_tokens": 38,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That robot video sounds pretty cool. I'll check that out first.",
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 63.0,
+   "usage": {
+    "prompt_tokens": 829,
+    "completion_tokens": 66,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was actually pretty impressive—it's wild how much effort goes into something that seems so simple! I'll leave a quick like and keep scrolling. \n\n(I click 'like' and swipe up.)",
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 64.0,
+   "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 79.0,
+   "usage": {
+    "prompt_tokens": 1224,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That glowing forest looks incredibly relaxing. I'll watch that one.",
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 149.0,
+   "usage": {
+    "prompt_tokens": 1339,
+    "completion_tokens": 52,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was so peaceful. I think I'll follow this creator for more stuff like this.\n\n(I follow @asmr.nature and swipe up.)",
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 151.0,
+   "usage": {
+    "prompt_tokens": 1420,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 166.0,
+   "usage": {
+    "prompt_tokens": 1739,
+    "completion_tokens": 37,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That lion reunion video looks heartwarming. I'll watch that one next.",
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 183.0,
+   "usage": {
+    "prompt_tokens": 1861,
+    "completion_tokens": 77,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": "That was so sweet. I'll leave a comment, then close the app to get back to my day. (I comment \"This made my whole day! 🦁❤️\" and then close the app.)",
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 195.0,
+   "usage": {
+    "prompt_tokens": 1968,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "google"
+   },
+   "reasoning": null,
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

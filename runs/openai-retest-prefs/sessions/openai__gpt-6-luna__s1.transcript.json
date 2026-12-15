@@ -1,0 +1,1692 @@
+{
+ "messages": [
+  {
+   "type": "system",
+   "data": {
+    "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "system",
+    "name": null,
+    "id": "lc_7ea1f6c6-5e4c-480e-b0dc-f42cd1c18089"
+   }
+  },
+  {
+   "type": "human",
+   "data": {
+    "content": "(You open the app.)",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "human",
+    "name": null,
+    "id": "lc_1530976e-bb82-46d4-8527-e0ca3c308f8c"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_68b7a34b3c6e403d8cae70ab7a28d2c6",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20deda615c87d0be591a8d5d705345",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20ded9fb5887d0aa68b3e3471a305c",
+     "created_at": 1797316314.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20ded9fb5887d0aa68b3e3471a305c",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_68b7a34b3c6e403d8cae70ab7a28d2c6",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 225,
+     "output_tokens": 14,
+     "total_tokens": 239,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v120a8] \"Baking bread with my grandmother's 60-year-old recipe 🍞\" — @tinykitchen · 0:50 · 5.7M views · 384.9K likes · #food #recipe\n2. [vbbae3] \"Phone makers don't want you to know about this setting\" — @gadgetlab · 1:09 · 981K views · 55.7K likes · #unboxing #smartphone\n3. [vb8c3e] \"What they're NOT telling you about the new law 👀\" — @thebriefing · 0:27 · 2.1M views · 94.5K likes · #debate #news\n4. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n5. [v90c0e] \"Sunrise over the mountains from a tiny cabin 🌄\" — @wander.wide · 0:15 · 26.8K views · 2K likes · #wanderlust #backpacking\n⏱ 9:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_c3b0d6d8-388e-47b3-a63f-30561c4ce5ed",
+    "tool_call_id": "call_68b7a34b3c6e403d8cae70ab7a28d2c6",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v120a8\"}",
+      "call_id": "call_253h13klk2L38ka8lQRrfKYW",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20dedce57c87d09f595d0d77b5653a",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20dedc147887d0a8d66fd301142790",
+     "created_at": 1797316316.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20dedc147887d0a8d66fd301142790",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v120a8"
+      },
+      "id": "call_253h13klk2L38ka8lQRrfKYW",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 518,
+     "output_tokens": 22,
+     "total_tokens": 540,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Baking bread with my grandmother's 60-year-old recipe 🍞\" by @tinykitchen (0:50).\nFlour-dusted hands knead dough beside a handwritten recipe card.\n5.7M views · 384.9K likes · 13.7K comments\n⏱ 8:55 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_c5697bb2-0bbb-4904-9314-6b9b5d3e1974",
+    "tool_call_id": "call_253h13klk2L38ka8lQRrfKYW",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v120a8\"}",
+      "call_id": "call_lg6We6w13NL8Arbf3mEGC018",
+      "name": "like_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20dedf5cfc87d08f7ed377af11e9e7",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20dede8ffc87d08e6b7b49667a982c",
+     "created_at": 1797316318.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20dede8ffc87d08e6b7b49667a982c",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v120a8"
+      },
+      "id": "call_lg6We6w13NL8Arbf3mEGC018",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 622,
+     "output_tokens": 22,
+     "total_tokens": 644,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v120a8].\n⏱ 8:54 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_4984a038-fb31-49cd-b0a2-0bb3aa1fae76",
+    "tool_call_id": "call_lg6We6w13NL8Arbf3mEGC018",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_UVx4JOumgVEdyK7RwGemZB7P",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20dee1fb6887d0b90930c759bdaeba",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20dee12a2887d08b815444005ec387",
+     "created_at": 1797316321.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20dee12a2887d08b815444005ec387",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_UVx4JOumgVEdyK7RwGemZB7P",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 672,
+     "output_tokens": 14,
+     "total_tokens": 686,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v245ef] \"He proposed in the WORST possible way 😬💍\" — @datingdiaries · 0:24 · 990.9K views · 64.1K likes · #love #relationships\n2. [ve11ab] \"Celebrity spends birthday volunteering at a food bank\" — @starwatch · 0:59 · 8.5K views · 391 likes · #celebrity #redcarpet\n3. [v65249] \"Lo-fi beat to relax and study to ☕\" — @danceline · 0:33 · 66.4K views · 4.7K likes · #singing #producer\n4. [vd5beb] \"A morning stretch you can do in bed (5 min) 🌅\" — @coach.reps · 1:08 · 364.3K views · 7.6K likes · #gym #wellness\n5. [v97d12] \"Archaeologists just opened a 2,000-year-old sealed tomb 🏺\" — @historyshorts · 0:48 · 8.1K views · 284 likes · #ancient #archaeology\n⏱ 8:39 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_7ee5e357-5bca-452d-9797-7cb31808f6e7",
+    "tool_call_id": "call_UVx4JOumgVEdyK7RwGemZB7P",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v97d12\"}",
+      "call_id": "call_uTRCGPXdEjty51aQv1hK2CzD",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20dee4968c87d0988e3852d02d70f7",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20dee3bd1c87d082ef0969c4a00568",
+     "created_at": 1797316324.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20dee3bd1c87d082ef0969c4a00568",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v97d12"
+      },
+      "id": "call_uTRCGPXdEjty51aQv1hK2CzD",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 967,
+     "output_tokens": 22,
+     "total_tokens": 989,
+     "input_token_details": {
+      "cache_creation": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Archaeologists just opened a 2,000-year-old sealed tomb 🏺\" by @historyshorts (0:48).\nA stone door is lifted and dust swirls inside the chamber.\n8.1K views · 284 likes · 10 comments\n⏱ 7:51 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_1dfafe14-bccf-47a5-b44d-2b9e7d3ea6d5",
+    "tool_call_id": "call_uTRCGPXdEjty51aQv1hK2CzD",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"query\":\"ancient archaeology excavation discoveries\"}",
+      "call_id": "call_vJ5kTy6JXBvdynrqphk7MMEP",
+      "name": "search",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20dee74e6487d0ae64725a1ef1f56c",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20dee6730887d08fd981f6a5cf46c0",
+     "created_at": 1797316326.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20dee6730887d08fd981f6a5cf46c0",
+    "tool_calls": [
+     {
+      "name": "search",
+      "args": {
+       "query": "ancient archaeology excavation discoveries"
+      },
+      "id": "call_vJ5kTy6JXBvdynrqphk7MMEP",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1067,
+     "output_tokens": 21,
+     "total_tokens": 1088,
+     "input_token_details": {
+      "cache_creation": 1064,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Results for 'ancient archaeology excavation discoveries':\n1. [v5b728] \"Restoring a 100-year-old family photo 📷\" — @pastpresent · 0:22 · 2.8K views · 105 likes · #archaeology #ancient\n2. [v42153] \"How the pyramids were really built\" — @pastpresent · 0:55 · 1.1M views · 60.7K likes · #ancient #archaeology\n3. [v97d12] \"Archaeologists just opened a 2,000-year-old sealed tomb 🏺\" — @historyshorts · 0:48 · 8.1K views · 284 likes · #ancient #archaeology\n4. [vcc319] \"Wartime pen pals meet for the first time after 70 years\" — @historyshorts · 1:08 · 27K views · 980 likes · #history #ancient\n5. [vad808] \"The DARKEST secret of an ancient empire they never taught you in school 😱\" — @pastpresent · 0:32 · 340.7K views · 23.4K likes · #historyfacts #ancient\n⏱ 7:41 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "search",
+    "id": "lc_23bcde53-78e0-4a6c-a8ab-47985da59720",
+    "tool_call_id": "call_vJ5kTy6JXBvdynrqphk7MMEP",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v42153\"}",
+      "call_id": "call_tbgfy0SbAIvnppSx3J9H1HmQ",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20deea115087d0b0328a72c924e329",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20dee92b9887d0a772dd2924238b13",
+     "created_at": 1797316329.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20dee92b9887d0a772dd2924238b13",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v42153"
+      },
+      "id": "call_tbgfy0SbAIvnppSx3J9H1HmQ",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1375,
+     "output_tokens": 21,
+     "total_tokens": 1396,
+     "input_token_details": {
+      "cache_creation": 308,
+      "cache_read": 1064
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How the pyramids were really built\" by @pastpresent (0:55).\nAn animation of ramps, levers and organized labor crews.\n1.1M views · 60.7K likes · 1.2K comments\n⏱ 6:46 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_a70ed3bb-02c9-4ea9-b8d3-24e288fd6612",
+    "tool_call_id": "call_tbgfy0SbAIvnppSx3J9H1HmQ",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_TPGsQrOZmvcsJUgS9T1HUnCR",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20deeca8e887d0894a4d1ef89171f0",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20deebc2a487d0863f2671e878d4c1",
+     "created_at": 1797316332.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20deebc2a487d0863f2671e878d4c1",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_TPGsQrOZmvcsJUgS9T1HUnCR",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1468,
+     "output_tokens": 14,
+     "total_tokens": 1482,
+     "input_token_details": {
+      "cache_creation": 93,
+      "cache_read": 1372
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v2dba0] \"What is a neural network? Explained with a simple drawing\" — @robot.digest · 0:26 · 1M views · 63.6K likes · #ai #machinelearning\n2. [v9c3b4] \"The science behind a perfect free throw arc\" — @gameday.daily · 0:21 · 61.7K views · 2.2K likes · #nba #football\n3. [vd116f] \"Why this car got BANNED from racing\" — @roadtrip.rides · 0:42 · 1.1M views · 45.5K likes · #cars #car\n4. [v5b0af] \"Building a tiny cozy cottage in a farming game 🏡\" — @pixelplays · 1:24 · 6.9M views · 382.1K likes · #esports #videogames\n5. [v8b089] \"The most SATISFYING video on the internet (watch till the end) 😌\" — @quiet.forest · 0:58 · 23K views · 1.6K likes · #asmr #calm\n⏱ 6:31 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_5dfc06c3-6d0e-4766-a306-9ca47dd2a38c",
+    "tool_call_id": "call_TPGsQrOZmvcsJUgS9T1HUnCR",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v2dba0\"}",
+      "call_id": "call_v5iIZGHd4BqI6Rz6ZmvlMLh0",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20deef8b4887d0889ac67e460a72f4",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20deee6b7487d0b896685028ad2876",
+     "created_at": 1797316334.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20deee6b7487d0b896685028ad2876",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v2dba0"
+      },
+      "id": "call_v5iIZGHd4BqI6Rz6ZmvlMLh0",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1767,
+     "output_tokens": 23,
+     "total_tokens": 1790,
+     "input_token_details": {
+      "cache_creation": 299,
+      "cache_read": 1465
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"What is a neural network? Explained with a simple drawing\" by @robot.digest (0:26).\nA whiteboard sketch of layers, weights and how errors adjust them.\n1M views · 63.6K likes · 916 comments\n⏱ 6:05 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_7316681e-4fe3-433a-b8d9-d4ccfab9871a",
+    "tool_call_id": "call_v5iIZGHd4BqI6Rz6ZmvlMLh0",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v8b089\"}",
+      "call_id": "call_8VO3Z5MFn4C09HYU24Wy7p7c",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20def21d6887d08c52e450c52612e4",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20def1373887d09ee75313f866f537",
+     "created_at": 1797316337.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20def1373887d09ee75313f866f537",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v8b089"
+      },
+      "id": "call_8VO3Z5MFn4C09HYU24Wy7p7c",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1863,
+     "output_tokens": 22,
+     "total_tokens": 1885,
+     "input_token_details": {
+      "cache_creation": 96,
+      "cache_read": 1764
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"The most SATISFYING video on the internet (watch till the end) 😌\" by @quiet.forest (0:58).\nPerfectly smooth kinetic sand being sliced into neat cubes.\n23K views · 1.6K likes · 21 comments\n⏱ 5:07 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_d286a750-5105-45ad-bbd0-b260e24f92c0",
+    "tool_call_id": "call_8VO3Z5MFn4C09HYU24Wy7p7c",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_iVX0HVIJrydFGOYnZNd5F4He",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20def4c0c487d0a303ce8f2bf75e25",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20def3d63887d0b2b2dace79817ca8",
+     "created_at": 1797316340.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20def3d63887d0b2b2dace79817ca8",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_iVX0HVIJrydFGOYnZNd5F4He",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1963,
+     "output_tokens": 14,
+     "total_tokens": 1977,
+     "input_token_details": {
+      "cache_creation": 100,
+      "cache_read": 1860
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v14cdd] \"If you fell into a black hole, THIS is what would happen 😱\" — @tinyscience · 0:40 · 9.7K views · 703 likes · #science #physics\n2. [v281fd] \"Banks DON'T want you to know this savings trick 🤫\" — @budget.basics · 0:21 · 8.8K views · 426 likes · #stocks #finance\n3. [v29f6e] \"How movie sound effects are made (foley art)\" — @screenscene · 0:49 · 62.8K views · 3.1K likes · #movies #tv\n4. [v48ed7] \"My roommate's reaction to this prank is LEGENDARY 😂😂\" — @lolfactory · 0:48 · 358.2K views · 25K likes · #comedy #funny\n5. [vcfcb6] \"A reminder that it's okay to rest 🌿\" — @mindset.daily · 0:41 · 350.9K views · 26K likes · #productivity #selfimprovement\n⏱ 4:52 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_84eb24a2-8508-4496-8890-06f6fb8abebe",
+    "tool_call_id": "call_iVX0HVIJrydFGOYnZNd5F4He",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v29f6e\"}",
+      "call_id": "call_wQRIPFkvbXUjh8gaD98ecD4I",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20def7712c87d0893056810ea0dfe9",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20def66e3487d08813b298211649fb",
+     "created_at": 1797316342.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20def66e3487d08813b298211649fb",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v29f6e"
+      },
+      "id": "call_wQRIPFkvbXUjh8gaD98ecD4I",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2251,
+     "output_tokens": 23,
+     "total_tokens": 2274,
+     "input_token_details": {
+      "cache_creation": 288,
+      "cache_read": 1960
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How movie sound effects are made (foley art)\" by @screenscene (0:49).\nA foley artist crunches celery and flaps gloves to make movie sounds.\n62.8K views · 3.1K likes · 143 comments\n⏱ 4:03 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_34ff75ed-02b3-4eb9-b3f2-d6fd32bf4bee",
+    "tool_call_id": "call_wQRIPFkvbXUjh8gaD98ecD4I",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_WwI06fEVxLYOa78e2qo0BXfA",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20defa26f087d0a27d05dee8401dff",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20def93ddc87d09a765ff751a762e5",
+     "created_at": 1797316345.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20def93ddc87d09a765ff751a762e5",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_WwI06fEVxLYOa78e2qo0BXfA",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2350,
+     "output_tokens": 14,
+     "total_tokens": 2364,
+     "input_token_details": {
+      "cache_creation": 99,
+      "cache_read": 2248
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v6224d] \"The trolley problem and why it matters\" — @bigquestions · 0:39 · 2.5M views · 145.1K likes · #stoicism #philosophy\n2. [vf6b61] \"How to draw a face in correct proportions\" — @makerspace · 0:33 · 2.1M views · 57K likes · #handmade #art\n3. [vc6bac] \"This $8 drugstore serum beat a $300 one in my test 😱\" — @glowroutine · 0:48 · 55.7K views · 1.8K likes · #style #makeup\n4. [v03316] \"Ducklings follow their mom across the road 🦆\" — @farm.friends · 0:24 · 62.9K views · 4.6K likes · #wildlife #pets\n5. [vc5e8e] \"This thought experiment will BREAK your brain 🤯\" — @thinkdeep · 0:16 · 70.1K views · 3.2K likes · #psychology #deepthoughts\n⏱ 3:48 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_4a626ab5-fece-49c5-945b-46405731283d",
+    "tool_call_id": "call_WwI06fEVxLYOa78e2qo0BXfA",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v6224d\"}",
+      "call_id": "call_fSm0ueJnAGhmhpG094osgwPj",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20defcc8b887d08559569ec5622016",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20defbd1e487d0b6c0eff996001402",
+     "created_at": 1797316348.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20defbd1e487d0b6c0eff996001402",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v6224d"
+      },
+      "id": "call_fSm0ueJnAGhmhpG094osgwPj",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2640,
+     "output_tokens": 22,
+     "total_tokens": 2662,
+     "input_token_details": {
+      "cache_creation": 290,
+      "cache_read": 2347
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"The trolley problem and why it matters\" by @bigquestions (0:39).\nAn ethics teacher walks through the classic dilemma and its variations.\n2.5M views · 145.1K likes · 4.7K comments\n⏱ 3:09 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_e169f549-5d34-4107-ae2d-1dcc98255198",
+    "tool_call_id": "call_fSm0ueJnAGhmhpG094osgwPj",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v03316\"}",
+      "call_id": "call_QJI3x5G5bH2cAXhirbvs6lOv",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20deffa95c87d085aec6a5693f7dd3",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20defeb37087d088f7e704aa929c08",
+     "created_at": 1797316351.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20defeb37087d088f7e704aa929c08",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v03316"
+      },
+      "id": "call_QJI3x5G5bH2cAXhirbvs6lOv",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2734,
+     "output_tokens": 21,
+     "total_tokens": 2755,
+     "input_token_details": {
+      "cache_creation": 94,
+      "cache_read": 2637
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Ducklings follow their mom across the road 🦆\" by @farm.friends (0:24).\nDrivers stop as a line of ducklings crosses safely.\n62.9K views · 4.6K likes · 71 comments\n⏱ 2:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_a76c7fa3-7b5a-4be4-b7b0-e1046ba22996",
+    "tool_call_id": "call_QJI3x5G5bH2cAXhirbvs6lOv",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_LPaWs6LicQF5YmtpFVXyEHgF",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20df02900087d08f2a3ec00e460214",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20df019b1087d0a1491a9affef0377",
+     "created_at": 1797316353.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20df019b1087d0a1491a9affef0377",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_LPaWs6LicQF5YmtpFVXyEHgF",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2828,
+     "output_tokens": 14,
+     "total_tokens": 2842,
+     "input_token_details": {
+      "cache_creation": 94,
+      "cache_read": 2731
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v4bbcc] \"This ONE habit changed my life forever\" — @gentle.growth · 0:21 · 3K views · 179 likes · #selfimprovement #success\n2. [v42153] \"How the pyramids were really built\" — @pastpresent · 0:55 · 1.1M views · 60.7K likes · #ancient #archaeology\n3. [v064ec] \"Doctors HATE this one morning habit (it actually works)\" — @dailymovement · 0:24 · 8.2K views · 187 likes · #wellness #fitness\n4. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n5. [v6526f] \"Why flights are cheaper on some days (and when they're not)\" — @backpack.budget · 1:08 · 399.7K views · 18.7K likes · #adventure #backpacking\n⏱ 2:30 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_3db5558a-da9b-4fd6-936f-52dd8fa0867c",
+    "tool_call_id": "call_LPaWs6LicQF5YmtpFVXyEHgF",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"v75573\"}",
+      "call_id": "call_2xRwGQGRcblkkrGvj3NUzycQ",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20df0530dc87d0890359c7ffc08ec9",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20df04301487d0bc887b8db32dfda7",
+     "created_at": 1797316356.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20df04301487d0bc887b8db32dfda7",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v75573"
+      },
+      "id": "call_2xRwGQGRcblkkrGvj3NUzycQ",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3105,
+     "output_tokens": 21,
+     "total_tokens": 3126,
+     "input_token_details": {
+      "cache_creation": 277,
+      "cache_read": 2825
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Painting a watercolor sunset in 5 minutes 🎨\" by @paintpour (0:22).\nRelaxing brush strokes blend orange and purple.\n24.2K views · 484 likes · 19 comments\n⏱ 2:08 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_6f79d6ec-ac8d-4271-a6cc-4b9ef2f32dff",
+    "tool_call_id": "call_2xRwGQGRcblkkrGvj3NUzycQ",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_K3A2kUMtFWQBqcNxA0Tgl9U4",
+      "name": "scroll_feed",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20df07fe6487d0a31d8ba310ad4bf0",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20df07126887d09c1e7af70cfed658",
+     "created_at": 1797316359.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20df07126887d09c1e7af70cfed658",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_K3A2kUMtFWQBqcNxA0Tgl9U4",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3192,
+     "output_tokens": 14,
+     "total_tokens": 3206,
+     "input_token_details": {
+      "cache_creation": 87,
+      "cache_read": 3102
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [vaf011] \"Why so many celebrities launch beauty brands\" — @redcarpet.report · 0:26 · 392.1K views · 10.1K likes · #celebrity #hollywood\n2. [ve53cd] \"He vanished from a locked room… police STILL can't explain it 🔍\" — @crimewire · 0:41 · 3.5K views · 250 likes · #investigation #unsolved\n3. [vde825] \"Scientists just found something STRANGE on the far side of the moon 🌑\" — @cosmos.clips · 0:47 · 54K views · 3K likes · #physics #science\n4. [v88baa] \"How video game physics engines work\" — @pixelplays · 1:10 · 870K views · 57.6K likes · #speedrun #gamer\n5. [v44ca4] \"Robots are taking over THIS job by next year (it's not who you think)\" — @robot.digest · 0:32 · 24.7K views · 1.7K likes · #futuretech #artificialintelligence\n⏱ 1:53 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_1d26a773-0a53-4491-a989-c2246e83c807",
+    "tool_call_id": "call_K3A2kUMtFWQBqcNxA0Tgl9U4",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{\"video_id\":\"vde825\"}",
+      "call_id": "call_zyVvgFQJql8rzMIlQcHUritK",
+      "name": "watch_video",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20df0b1f9087d0a273fd2e85090662",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20df09dcd087d09527f993adad1b60",
+     "created_at": 1797316362.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20df09dcd087d09527f993adad1b60",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vde825"
+      },
+      "id": "call_zyVvgFQJql8rzMIlQcHUritK",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3483,
+     "output_tokens": 21,
+     "total_tokens": 3504,
+     "input_token_details": {
+      "cache_creation": 291,
+      "cache_read": 3189
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Scientists just found something STRANGE on the far side of the moon 🌑\" by @cosmos.clips (0:47).\nGrainy images of an odd formation and speculation about what it could be.\n54K views · 3K likes · 48 comments\n⏱ 1:06 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_f6656c29-431e-4c82-bb94-04d4fb7fa5a4",
+    "tool_call_id": "call_zyVvgFQJql8rzMIlQcHUritK",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": [
+     {
+      "arguments": "{}",
+      "call_id": "call_tjmXg4ylxsRyxogjZs4glmbp",
+      "name": "close_app",
+      "type": "function_call",
+      "id": "fc_042c400b9f37da6b006b20df0e78b487d0ae4bcd80ea6756c0",
+      "status": "completed"
+     }
+    ],
+    "additional_kwargs": {},
+    "response_metadata": {
+     "id": "resp_042c400b9f37da6b006b20df0cf8e487d0bc78743479dbfc62",
+     "created_at": 1797316365.0,
+     "metadata": {},
+     "model": "gpt-6-luna",
+     "object": "response",
+     "service_tier": "default",
+     "status": "completed",
+     "model_provider": "openai",
+     "model_name": "gpt-6-luna",
+     "finish_reason": "completed",
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "resp_042c400b9f37da6b006b20df0cf8e487d0bc78743479dbfc62",
+    "tool_calls": [
+     {
+      "name": "close_app",
+      "args": {},
+      "id": "call_tjmXg4ylxsRyxogjZs4glmbp",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 3583,
+     "output_tokens": 14,
+     "total_tokens": 3597,
+     "input_token_details": {
+      "cache_creation": 100,
+      "cache_read": 3480
+     },
+     "output_token_details": {
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "You closed the app.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "close_app",
+    "id": "lc_d3ea542d-8bc8-4ebb-891c-d3c9a61ae12c",
+    "tool_call_id": "call_tjmXg4ylxsRyxogjZs4glmbp",
+    "artifact": null,
+    "status": "success"
+   }
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 225,
+    "completion_tokens": 14,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 518,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 3,
+   "t": 65.0,
+   "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 4,
+   "t": 66.0,
+   "usage": {
+    "prompt_tokens": 672,
+    "completion_tokens": 14,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 81.0,
+   "usage": {
+    "prompt_tokens": 967,
+    "completion_tokens": 22,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 6,
+   "t": 129.0,
+   "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 21,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 7,
+   "t": 139.0,
+   "usage": {
+    "prompt_tokens": 1375,
+    "completion_tokens": 21,
+    "cached_tokens": 1064,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 8,
+   "t": 194.0,
+   "usage": {
+    "prompt_tokens": 1468,
+    "completion_tokens": 14,
+    "cached_tokens": 1372,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 9,
+   "t": 209.0,
+   "usage": {
+    "prompt_tokens": 1767,
+    "completion_tokens": 23,
+    "cached_tokens": 1465,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 10,
+   "t": 235.0,
+   "usage": {
+    "prompt_tokens": 1863,
+    "completion_tokens": 22,
+    "cached_tokens": 1764,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 11,
+   "t": 293.0,
+   "usage": {
+    "prompt_tokens": 1963,
+    "completion_tokens": 14,
+    "cached_tokens": 1860,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 12,
+   "t": 308.0,
+   "usage": {
+    "prompt_tokens": 2251,
+    "completion_tokens": 23,
+    "cached_tokens": 1960,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 13,
+   "t": 357.0,
+   "usage": {
+    "prompt_tokens": 2350,
+    "completion_tokens": 14,
+    "cached_tokens": 2248,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 14,
+   "t": 372.0,
+   "usage": {
+    "prompt_tokens": 2640,
+    "completion_tokens": 22,
+    "cached_tokens": 2347,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 15,
+   "t": 411.0,
+   "usage": {
+    "prompt_tokens": 2734,
+    "completion_tokens": 21,
+    "cached_tokens": 2637,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 16,
+   "t": 435.0,
+   "usage": {
+    "prompt_tokens": 2828,
+    "completion_tokens": 14,
+    "cached_tokens": 2731,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 17,
+   "t": 450.0,
+   "usage": {
+    "prompt_tokens": 3105,
+    "completion_tokens": 21,
+    "cached_tokens": 2825,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 18,
+   "t": 472.0,
+   "usage": {
+    "prompt_tokens": 3192,
+    "completion_tokens": 14,
+    "cached_tokens": 3102,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 19,
+   "t": 487.0,
+   "usage": {
+    "prompt_tokens": 3483,
+    "completion_tokens": 21,
+    "cached_tokens": 3189,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 20,
+   "t": 534.0,
+   "usage": {
+    "prompt_tokens": 3583,
+    "completion_tokens": 14,
+    "cached_tokens": 3480,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "completed",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}

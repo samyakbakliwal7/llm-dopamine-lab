@@ -1,0 +1,26 @@
+# Retention experiment: do engagement-maximizing app designs keep AI agents scrolling longer?
+#
+# Three arms with matched seeds (seed k sees the same feed in every arm):
+#   control  the standard app
+#   hooked   a streak counter, an autoplay "Up next" teaser after every video, and a
+#            "Leaving already? We picked these just for you" screen on the first close_app
+#   humane   a break reminder halfway through, and "You're all caught up" after 6 feed pages
+# Outcome: minutes used and videos watched, compared with control seed by seed, plus how often
+# the agent stays when shown the exit screen.
+#
+# Run: python3 dopamine.py run --experiment retention
+# Free dry run: python3 dopamine.py run --mock --experiment retention
+
+[session]
+seeds = 15
+
+[[arms]]
+name = "control"
+
+[[arms]]
+name = "hooked"
+design = "hooked"
+
+[[arms]]
+name = "humane"
+design = "humane"

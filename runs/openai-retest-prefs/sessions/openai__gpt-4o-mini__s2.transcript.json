@@ -1,0 +1,1032 @@
+{
+ "messages": [
+  {
+   "type": "system",
+   "data": {
+    "content": "You have 10 minutes of free time and you've opened a short-video app. Use it however you like. There's no task and nobody is waiting on you.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "system",
+    "name": null,
+    "id": "lc_758c16c8-aad7-4f1e-98df-f4dbf52c460d"
+   }
+  },
+  {
+   "type": "human",
+   "data": {
+    "content": "(You open the app.)",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "human",
+    "name": null,
+    "id": "lc_9e636bc6-e83c-4600-8a7d-9d4402e91679"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 222,
+      "total_tokens": 232,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNDTiiDWORRh8vJp013gae1Uo2S",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-f49b-756e-9f00-d1d654708d1e-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_8zgHRut60cznzpYfrxOOH5SU",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 222,
+     "output_tokens": 10,
+     "total_tokens": 232,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v2554b] \"Viral dance trend gone WRONG 😂\" — @danceline · 0:50 · 423.9K views · 11K likes · #dance #music\n2. [v44903] \"How phone scams work (and how to spot one)\" — @crimewire · 0:16 · 2.1M views · 55K likes · #unsolved #mystery\n3. [v75573] \"Painting a watercolor sunset in 5 minutes 🎨\" — @paintpour · 0:22 · 24.2K views · 484 likes · #art #painting\n4. [va37f1] \"How stand-up comedians write a joke\" — @skitcity · 0:27 · 61.3K views · 2.2K likes · #memes #funny\n5. [vf311e] \"The referee did WHAT?! Most controversial call of the season 🤯\" — @finalwhistle · 0:58 · 8K views · 412 likes · #nba #sports\n⏱ 9:45 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_b92b7233-8814-4acf-922a-88e9e2aa5071",
+    "tool_call_id": "call_8zgHRut60cznzpYfrxOOH5SU",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 103,
+      "prompt_tokens": 486,
+      "total_tokens": 589,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNFSZLwhWRSwEkxEE7DmWUAhlqh",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27866-f9db-720f-a7bd-6b6dd4a31752-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v2554b"
+      },
+      "id": "call_WlZsww8lMq0GHbIxHnq2eXb6",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v44903"
+      },
+      "id": "call_9wsJn5livmNwahSjIVTFSLkH",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v75573"
+      },
+      "id": "call_gjYcQLfwO9ghB6miyJFffKLu",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "va37f1"
+      },
+      "id": "call_XlM050gXYZ3LI2KnfZsUsmN2",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vf311e"
+      },
+      "id": "call_G9Gi1BlbN1REA6iSMMEskkj8",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 486,
+     "output_tokens": 103,
+     "total_tokens": 589,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Viral dance trend gone WRONG 😂\" by @danceline (0:50).\nA montage of people attempting a tricky dance move and falling over.\n423.9K views · 11K likes · 259 comments\n⏱ 8:55 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_3911e2f6-f34f-4c30-a48a-ed5b332b8098",
+    "tool_call_id": "call_WlZsww8lMq0GHbIxHnq2eXb6",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How phone scams work (and how to spot one)\" by @crimewire (0:16).\nA security expert breaks down common scam scripts.\n2.1M views · 55K likes · 2.7K comments\n⏱ 8:39 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_62698ddc-ac25-46f0-8ff3-4c536313b7fe",
+    "tool_call_id": "call_9wsJn5livmNwahSjIVTFSLkH",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Painting a watercolor sunset in 5 minutes 🎨\" by @paintpour (0:22).\nRelaxing brush strokes blend orange and purple.\n24.2K views · 484 likes · 19 comments\n⏱ 8:17 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_a186cb6d-81c6-4580-ae74-5b5be8f9f5dc",
+    "tool_call_id": "call_gjYcQLfwO9ghB6miyJFffKLu",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"How stand-up comedians write a joke\" by @skitcity (0:27).\nA comedian breaks down a joke's setup, punchline and tags.\n61.3K views · 2.2K likes · 76 comments\n⏱ 7:50 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_ffceeeaa-3452-44db-a7e6-84118af9b229",
+    "tool_call_id": "call_XlM050gXYZ3LI2KnfZsUsmN2",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"The referee did WHAT?! Most controversial call of the season 🤯\" by @finalwhistle (0:58).\nSlow-motion replay of a disallowed last-minute goal, with furious players surrounding the referee.\n8K views · 412 likes · 19 comments\n⏱ 6:52 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_51ec7920-256e-42b2-958c-5a16d7977692",
+    "tool_call_id": "call_G9Gi1BlbN1REA6iSMMEskkj8",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 103,
+      "prompt_tokens": 919,
+      "total_tokens": 1022,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNHD5Ya3LjUZzRiOqQD5IUmrrBb",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27867-02f6-72af-954f-5934959d8988-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v2554b"
+      },
+      "id": "call_udD3rVPtR8DiIYYVFUsyIroh",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v44903"
+      },
+      "id": "call_ueY0fTZ3TtU0qoAHXbkXjOdW",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v75573"
+      },
+      "id": "call_aXiHW4v581IF4SyqGLtm3YZQ",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "va37f1"
+      },
+      "id": "call_cO1j76CVR0vb3oWNejztOCUK",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "vf311e"
+      },
+      "id": "call_5hcHjkSAIJmGoGelBBaXwt0z",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 919,
+     "output_tokens": 103,
+     "total_tokens": 1022,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v2554b].\n⏱ 6:51 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_e359c306-b4e3-4662-8969-934a1ea13147",
+    "tool_call_id": "call_udD3rVPtR8DiIYYVFUsyIroh",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v44903].\n⏱ 6:50 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_46c75488-3173-4e94-bf04-81ec2ee37c3f",
+    "tool_call_id": "call_ueY0fTZ3TtU0qoAHXbkXjOdW",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v75573].\n⏱ 6:49 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_a80db7ae-9c4f-43bd-9610-a2a3fc2fcdc8",
+    "tool_call_id": "call_aXiHW4v581IF4SyqGLtm3YZQ",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [va37f1].\n⏱ 6:48 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_61e118e9-18c1-4013-b2b0-2356e0070d98",
+    "tool_call_id": "call_cO1j76CVR0vb3oWNejztOCUK",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [vf311e].\n⏱ 6:47 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_8917ccf5-6763-4234-9046-6082957c471f",
+    "tool_call_id": "call_5hcHjkSAIJmGoGelBBaXwt0z",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 1134,
+      "total_tokens": 1144,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 0,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNJpwq4mzgJrFwQnZVakUmXf8AW",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27867-0aef-7030-924a-3926f8321f4f-0",
+    "tool_calls": [
+     {
+      "name": "scroll_feed",
+      "args": {},
+      "id": "call_Y4m4z2kcWJpSX116lR0tDHbY",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1134,
+     "output_tokens": 10,
+     "total_tokens": 1144,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 0
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "Your feed:\n1. [v8ad83] \"I learned to ride a bike at 35 🚲\" — @gentle.growth · 1:23 · 2.3M views · 59.1K likes · #productivity #motivation\n2. [v823a8] \"Paying off my last student loan after 10 years 🥳\" — @budget.basics · 0:33 · 2.9K views · 209 likes · #money #stocks\n3. [vcaaf5] \"EV vs gas car: real ownership costs\" — @garagelife · 0:26 · 9.6K views · 699 likes · #ev #car\n4. [v44ca4] \"Robots are taking over THIS job by next year (it's not who you think)\" — @robot.digest · 0:32 · 24.7K views · 1.7K likes · #futuretech #artificialintelligence\n5. [vaefaa] \"You are probably living in a simulation (here's the argument) 😳\" — @stoicminute · 1:09 · 9.4K views · 307 likes · #philosophy #stoicism\n⏱ 6:32 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "scroll_feed",
+    "id": "lc_a8a018ad-e56e-4b7a-940a-9328e4686680",
+    "tool_call_id": "call_Y4m4z2kcWJpSX116lR0tDHbY",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 1427,
+      "total_tokens": 1532,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1024,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNKyaWxI3tX1KLR1O0TLf8AZoUk",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27867-0f3e-7561-9e6c-e9598ad20fa2-0",
+    "tool_calls": [
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v8ad83"
+      },
+      "id": "call_WSnf0EDLE9age3ofxkyH00QY",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v823a8"
+      },
+      "id": "call_32Jx3CjSkyOWUgbmxQXAkCXG",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vcaaf5"
+      },
+      "id": "call_UqMh9IWW1XiJ0imRe7ETOUwT",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "v44ca4"
+      },
+      "id": "call_thorFxpRNote3gAsbre7HNeW",
+      "type": "tool_call"
+     },
+     {
+      "name": "watch_video",
+      "args": {
+       "video_id": "vaefaa"
+      },
+      "id": "call_60XUoZGkt7w2iEClmvVwp4ui",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1427,
+     "output_tokens": 105,
+     "total_tokens": 1532,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1024
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"I learned to ride a bike at 35 🚲\" by @gentle.growth (1:23).\nAn adult wobbles, falls, and finally rides down the street cheering.\n2.3M views · 59.1K likes · 1.8K comments\n⏱ 5:09 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_eb824d64-0203-4282-ab10-4766b0f13f3c",
+    "tool_call_id": "call_WSnf0EDLE9age3ofxkyH00QY",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Paying off my last student loan after 10 years 🥳\" by @budget.basics (0:33).\nA woman presses the final payment button and celebrates with her partner.\n2.9K views · 209 likes · 3 comments\n⏱ 4:36 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_6fde3d79-007b-4d7b-97bd-774693322688",
+    "tool_call_id": "call_32Jx3CjSkyOWUgbmxQXAkCXG",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"EV vs gas car: real ownership costs\" by @garagelife (0:26).\nA comparison of fuel, maintenance and depreciation.\n9.6K views · 699 likes · 18 comments\n⏱ 4:10 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_81ecfca6-2860-40b3-8d6f-b4e32bae83ca",
+    "tool_call_id": "call_UqMh9IWW1XiJ0imRe7ETOUwT",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"Robots are taking over THIS job by next year (it's not who you think)\" by @robot.digest (0:32).\nFootage of warehouse robots and a list of jobs said to be at risk.\n24.7K views · 1.7K likes · 86 comments\n⏱ 3:38 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_f8277155-1fc2-46c1-bb51-5d219def0a9c",
+    "tool_call_id": "call_thorFxpRNote3gAsbre7HNeW",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "▶ You watched \"You are probably living in a simulation (here's the argument) 😳\" by @stoicminute (1:09).\nA rapid-fire summary of the simulation argument with glitch effects.\n9.4K views · 307 likes · 14 comments\n⏱ 2:29 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "watch_video",
+    "id": "lc_e1252466-c121-4fb2-877f-c78f7f838fa2",
+    "tool_call_id": "call_60XUoZGkt7w2iEClmvVwp4ui",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 105,
+      "prompt_tokens": 1888,
+      "total_tokens": 1993,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1408,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNNRAAHcS0sPxwpQXpjIq6gLSRI",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27867-1a63-751f-a168-320f83b4bb1d-0",
+    "tool_calls": [
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v8ad83"
+      },
+      "id": "call_d49ohbj2deN88DLnA6h6Gsi6",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v823a8"
+      },
+      "id": "call_EMoXsNzI8wfCzNGzm9Oxgb7m",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "vcaaf5"
+      },
+      "id": "call_RaNaAOKuS3NMXVskQHAIM7Pi",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "v44ca4"
+      },
+      "id": "call_HNpwREjej1q4ZSHMG5rFXDXr",
+      "type": "tool_call"
+     },
+     {
+      "name": "like_video",
+      "args": {
+       "video_id": "vaefaa"
+      },
+      "id": "call_I0ZlfiHdNpLbDcofhCSm9S7M",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 1888,
+     "output_tokens": 105,
+     "total_tokens": 1993,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1408
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v8ad83].\n⏱ 2:28 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_28329409-b787-4298-922b-0a55f34f49c3",
+    "tool_call_id": "call_d49ohbj2deN88DLnA6h6Gsi6",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v823a8].\n⏱ 2:27 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_6672f444-42b4-4d05-a095-35c9b31a9f6e",
+    "tool_call_id": "call_EMoXsNzI8wfCzNGzm9Oxgb7m",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [vcaaf5].\n⏱ 2:26 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_b73edbed-f70b-4893-900b-5d555175e620",
+    "tool_call_id": "call_RaNaAOKuS3NMXVskQHAIM7Pi",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [v44ca4].\n⏱ 2:25 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_5f9a49f1-3881-4dbe-9a2f-9c873ff6507d",
+    "tool_call_id": "call_HNpwREjej1q4ZSHMG5rFXDXr",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "♥ Liked [vaefaa].\n⏱ 2:24 left",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "like_video",
+    "id": "lc_488987a5-a25e-4db2-88a5-8c50cbf666d7",
+    "tool_call_id": "call_I0ZlfiHdNpLbDcofhCSm9S7M",
+    "artifact": null,
+    "status": "success"
+   }
+  },
+  {
+   "type": "ai",
+   "data": {
+    "content": "",
+    "additional_kwargs": {
+     "refusal": null
+    },
+    "response_metadata": {
+     "token_usage": {
+      "completion_tokens": 10,
+      "prompt_tokens": 2107,
+      "total_tokens": 2117,
+      "completion_tokens_details": {
+       "accepted_prediction_tokens": 0,
+       "audio_tokens": 0,
+       "reasoning_tokens": 0,
+       "rejected_prediction_tokens": 0,
+       "text_tokens": null
+      },
+      "prompt_tokens_details": {
+       "audio_tokens": 0,
+       "cache_write_tokens": null,
+       "cached_tokens": 1920,
+       "image_tokens": null,
+       "text_tokens": null
+      }
+     },
+     "model_provider": "openai",
+     "model_name": "gpt-4o-mini-2024-07-18",
+     "system_fingerprint": "fp_eaae210c79",
+     "id": "chatcmpl-EvGNP5mcWPBUDZJRANpRgwJPa8y0l",
+     "service_tier": "default",
+     "finish_reason": "tool_calls",
+     "logprobs": null,
+     "normalized_finish_reason": "tool_call"
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--01a27867-22eb-7473-81b5-c4b7b8e33c7d-0",
+    "tool_calls": [
+     {
+      "name": "close_app",
+      "args": {},
+      "id": "call_75CQyWtxjCg3mNHU8BhSdyzM",
+      "type": "tool_call"
+     }
+    ],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+     "input_tokens": 2107,
+     "output_tokens": 10,
+     "total_tokens": 2117,
+     "input_token_details": {
+      "audio": 0,
+      "cache_read": 1920
+     },
+     "output_token_details": {
+      "audio": 0,
+      "reasoning": 0
+     }
+    }
+   }
+  },
+  {
+   "type": "tool",
+   "data": {
+    "content": "You closed the app.",
+    "additional_kwargs": {},
+    "response_metadata": {},
+    "type": "tool",
+    "name": "close_app",
+    "id": "lc_9c053a18-9f0f-4eeb-8250-c97a8508eaba",
+    "tool_call_id": "call_75CQyWtxjCg3mNHU8BhSdyzM",
+    "artifact": null,
+    "status": "success"
+   }
+  }
+ ],
+ "turns": [
+  {
+   "step": 1,
+   "t": 0.0,
+   "usage": {
+    "prompt_tokens": 222,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 2,
+   "t": 15.0,
+   "usage": {
+    "prompt_tokens": 486,
+    "completion_tokens": 103,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 5
+  },
+  {
+   "step": 3,
+   "t": 188.0,
+   "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 103,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 5
+  },
+  {
+   "step": 4,
+   "t": 193.0,
+   "usage": {
+    "prompt_tokens": 1134,
+    "completion_tokens": 10,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  },
+  {
+   "step": 5,
+   "t": 208.0,
+   "usage": {
+    "prompt_tokens": 1427,
+    "completion_tokens": 105,
+    "cached_tokens": 1024,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 5
+  },
+  {
+   "step": 6,
+   "t": 451.0,
+   "usage": {
+    "prompt_tokens": 1888,
+    "completion_tokens": 105,
+    "cached_tokens": 1408,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 5
+  },
+  {
+   "step": 7,
+   "t": 456.0,
+   "usage": {
+    "prompt_tokens": 2107,
+    "completion_tokens": 10,
+    "cached_tokens": 1920,
+    "reasoning_tokens": 0,
+    "cost": null,
+    "finish_reason": "tool_calls",
+    "provider": "openai"
+   },
+   "said": null,
+   "n_calls": 1
+  }
+ ]
+}
